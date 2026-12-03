@@ -1,0 +1,22 @@
+{
+  "name": "day-trader-skill",
+  "description": "14 Claude skills for day trading with a small account: scan thousands of charts, track breaking news, time every entry and exit, replay every outcome before you risk a dollar, and journal every trade until the record earns a live one.",
+  "version": "2.2.0",
+  "author": {
+    "name": "Jake Schincariol",
+    "url": "https://opusjake.ai"
+  },
+  "homepage": "https://github.com/Jakeschincariol/day-trader-skill",
+  "repository": "https://github.com/Jakeschincariol/day-trader-skill",
+  "license": "MIT",
+  "keywords": [
+    "claude-code",
+    "claude-skills",
+    "day-trading",
+    "stock-market",
+    "backtesting",
+    "opening-range-breakout",
+    "paper-trading"
+  ],
+  "skills": "./"
+}

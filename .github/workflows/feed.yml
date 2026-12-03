@@ -1,0 +1,42 @@
+name: feed
+
+# Saves the Yahoo bars and headlines the pack needs, every 5 minutes while the
+# markets are open (Sunday 22:00 UTC to Friday 22:00 UTC), so a machine with no
+# Yahoo access can run the chain offline through feed/offline.py.
+
+on:
+  schedule:
+    - cron: "*/5 * * * 1-5"
+    - cron: "*/5 22,23 * * 0"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["feed/fetch.py", ".github/workflows/feed.yml"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: feed
+  cancel-in-progress: false
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Fetch
+        run: python3 feed/fetch.py
+      - name: Commit
+        run: |
+          git config user.name "feed-bot"
+          git config user.email "feed-bot@users.noreply.github.com"
+          git add feed/data
+          if git diff --cached --quiet; then echo "nothing new"; exit 0; fi
+          git commit -q -m "feed: $(date -u +%Y-%m-%dT%H:%MZ)"
+          git pull --rebase -q origin main || true
+          git push -q origin HEAD:main
