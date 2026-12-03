@@ -66,14 +66,70 @@ def parse_hhmm(s):
     return hh * 60 + mm
 
 
+def _nth_sunday(year, month, n):
+    d = datetime.date(year, month, 1)
+    d += datetime.timedelta(days=(6 - d.weekday()) % 7)
+    return d + datetime.timedelta(weeks=n - 1)
+
+
+def _last_sunday(year, month):
+    d = datetime.date(year, month + 1, 1) - datetime.timedelta(days=1) if month < 12 else datetime.date(year, 12, 31)
+    return d - datetime.timedelta(days=(d.weekday() + 1) % 7)
+
+
+def utc_offset_min(day, tz):
+    """Minutes to ADD to a local wall-clock time to get UTC, on that date. tz: utc, ny, london."""
+    if tz == "utc":
+        return 0
+    if tz == "ny":
+        dst = _nth_sunday(day.year, 3, 2) <= day < _nth_sunday(day.year, 11, 1)
+        return 240 if dst else 300
+    if tz == "london":
+        dst = _last_sunday(day.year, 3) <= day < _last_sunday(day.year, 10)
+        return -60 if dst else 0
+    raise SessionError("unknown tz %s" % tz)
+
+
+def sma(vals, n):
+    return sum(vals[-n:]) / float(n) if len(vals) >= n else None
+
+
+def hourly_closes(bars, before_ts):
+    """Closes of the last 5-minute bar of each UTC hour, before before_ts."""
+    out, cur_hour, last = [], None, None
+    for b in bars:
+        if b[0] >= before_ts:
+            break
+        h = b[0] // 3600
+        if cur_hour is not None and h != cur_hour:
+            out.append(last)
+        cur_hour, last = h, b[4]
+    return out
+
+
+def avg_daily_range(bars, before_day, n=20):
+    days = {}
+    for b in bars:
+        d = utc(b[0]).date()
+        if d >= before_day:
+            continue
+        hi, lo = days.get(d, (b[2], b[3]))
+        days[d] = (max(hi, b[2]), min(lo, b[3]))
+    rngs = [h - l for _, (h, l) in sorted(days.items())][-n:]
+    return sum(rngs) / len(rngs) if rngs else None
+
+
 def day_bars(bars, day):
     """Bars of one UTC date."""
     return [b for b in bars if utc(b[0]).date() == day]
 
 
-def play(bars_day, open_min, rng_min, window_min, hold_min, rr, now_min=None):
+def play(bars_day, open_min, rng_min, window_min, hold_min, rr, now_min=None, filters=None, all_bars=None):
     """The rule on one day's bars (minutes are UTC minutes of the day).
-    Returns a dict: status waiting/triggered/expired/no-data, the range, the plan, the outcome if known."""
+    filters: {"trend": 50 (hours of SMA; long only above, short only below), "min_range": 0.1, "max_range": 0.4
+    (the opening range as a fraction of the 20-day average daily range)}.
+    Returns a dict: status waiting/triggered/expired/no-data/filtered, the range, the plan, the outcome if known."""
+    f = filters or {}
     rng = [b for b in bars_day if open_min <= utc(b[0]).hour * 60 + utc(b[0]).minute < open_min + rng_min]
     if now_min is not None and now_min < open_min + rng_min:
         return {"status": "not open yet" if now_min < open_min else "range forming", "range": None}
@@ -83,7 +139,26 @@ def play(bars_day, open_min, rng_min, window_min, hold_min, rr, now_min=None):
     mid = round((hi + lo) / 2.0, 4)
     after = [b for b in bars_day if open_min + rng_min <= utc(b[0]).hour * 60 + utc(b[0]).minute
              and (now_min is None or utc(b[0]).hour * 60 + utc(b[0]).minute < now_min)]
-    out = {"status": "waiting", "range": (hi, lo, mid), "plan": None, "outcome": None}
+    out = {"status": "waiting", "range": (hi, lo, mid), "plan": None, "outcome": None, "filter": None}
+    day = utc(rng[0][0]).date()
+    if all_bars is not None and (f.get("min_range") or f.get("max_range")):
+        adr = avg_daily_range(all_bars, day)
+        if adr:
+            frac = (hi - lo) / adr
+            out["range_frac"] = round(frac, 3)
+            if f.get("min_range") and frac < f["min_range"]:
+                out.update(status="filtered", filter="range %.0f%% of the 20-day daily range, under %.0f%%"
+                           % (100 * frac, 100 * f["min_range"]))
+                return out
+            if f.get("max_range") and frac > f["max_range"]:
+                out.update(status="filtered", filter="range %.0f%% of the 20-day daily range, over %.0f%%"
+                           % (100 * frac, 100 * f["max_range"]))
+                return out
+    trend = None
+    if all_bars is not None and f.get("trend"):
+        hc = hourly_closes(all_bars, rng[0][0])
+        trend = sma(hc, int(f["trend"]))
+        out["trend_sma"] = round(trend, 4) if trend else None
     for i, b in enumerate(after):
         m = utc(b[0]).hour * 60 + utc(b[0]).minute
         if m >= open_min + rng_min + window_min:
@@ -93,6 +168,10 @@ def play(bars_day, open_min, rng_min, window_min, hold_min, rr, now_min=None):
         side = "buy" if c > hi else ("sell" if c < lo else None)
         if not side:
             continue
+        if trend is not None and ((side == "buy" and c < trend) or (side == "sell" and c > trend)):
+            out.update(status="filtered", filter="%s breakout against the %d-hour trend (SMA %.3f)"
+                       % ("long" if side == "buy" else "short", int(f["trend"]), trend))
+            return out
         entry = c
         stop = mid
         risk = abs(entry - stop)
@@ -131,9 +210,13 @@ def play(bars_day, open_min, rng_min, window_min, hold_min, rr, now_min=None):
     return out
 
 
-def replay(bars, open_min, rng_min, window_min, hold_min, rr, exclude_day=None):
+def replay(bars, open_local, rng_min, window_min, hold_min, rr, exclude_day=None, filters=None, tz="utc",
+           days_back=None):
     days = sorted({utc(b[0]).date() for b in bars})
-    hist = {"fired": 0, "target": 0, "stop": 0, "neither": 0, "sessions": 0, "long": 0, "short": 0}
+    if days_back:
+        days = days[-days_back:]
+    hist = {"fired": 0, "target": 0, "stop": 0, "neither": 0, "sessions": 0, "long": 0, "short": 0, "filtered": 0,
+            "trades": []}
     for d in days:
         if exclude_day and d == exclude_day:
             continue
@@ -141,18 +224,38 @@ def replay(bars, open_min, rng_min, window_min, hold_min, rr, exclude_day=None):
         if not bd:
             continue
         hist["sessions"] += 1
-        r = play(bd, open_min, rng_min, window_min, hold_min, rr)
-        if r["status"] == "triggered":
+        r = play(bd, open_local + utc_offset_min(d, tz), rng_min, window_min, hold_min, rr, None, filters, bars)
+        if r["status"] == "filtered":
+            hist["filtered"] += 1
+            hist["trades"].append({"date": d.isoformat(), "status": "filtered", "why": r["filter"]})
+        elif r["status"] == "triggered":
             hist["fired"] += 1
-            hist[r["outcome"]["result"]] += 1
+            res = r["outcome"]["result"]
+            hist[res] += 1
             hist["long" if r["plan"]["side"] == "buy" else "short"] += 1
+            pl = r["plan"]
+            risk = abs(pl["entry"] - pl["stop"])
+            if res == "target":
+                rmult = rr
+            elif res == "stop":
+                rmult = -1.0
+            else:
+                rmult = round((r["outcome"]["last"] - pl["entry"]) / risk * (1 if pl["side"] == "buy" else -1), 2) if risk else 0
+            hist["trades"].append({"date": d.isoformat(), "status": "trade", "side": pl["side"], "time": pl["time"],
+                                   "entry": pl["entry"], "stop": pl["stop"], "target": pl["target"], "result": res,
+                                   "r": rmult})
     return hist
 
 
 def main(argv=None):
     ap = argparse.ArgumentParser(description="opening-range breakout for any session, with its own 60-day replay")
     ap.add_argument("symbol")
-    ap.add_argument("--open", required=True, help="session open, HH:MM UTC (London 08:00, New York 13:30 in winter)")
+    ap.add_argument("--open", required=True, help="session open, HH:MM in --tz (London 08:00 london, New York 09:30 ny)")
+    ap.add_argument("--tz", default="utc", choices=["utc", "ny", "london"], help="clock of --open (handles DST)")
+    ap.add_argument("--trend", type=int, default=0, help="hours of SMA: long only above it, short only below (0 = off)")
+    ap.add_argument("--min-range", type=float, default=0.0, help="skip if the opening range is under this fraction of the 20-day daily range")
+    ap.add_argument("--max-range", type=float, default=0.0, help="skip if the opening range is over this fraction of the 20-day daily range")
+    ap.add_argument("--backtest", type=int, default=0, help="list every trade of the last N sessions")
     ap.add_argument("--name", default="session")
     ap.add_argument("--range", type=int, default=15, help="opening-range minutes")
     ap.add_argument("--window", type=int, default=120, help="minutes after the range in which a breakout counts")
@@ -166,13 +269,16 @@ def main(argv=None):
         bars = load_bars(a.symbol)
         now = (datetime.datetime.strptime(a.now, "%Y-%m-%d %H:%M") if a.now
                else datetime.datetime.now(datetime.timezone.utc).replace(tzinfo=None, microsecond=0))
-        open_min = parse_hhmm(a.open)
+        open_local = parse_hhmm(a.open)
         today = now.date()
+        open_min = open_local + utc_offset_min(today, a.tz)
         now_min = now.hour * 60 + now.minute
         last_bar = utc(bars[-1][0])
         age = (now - last_bar).total_seconds() / 60.0
-        hist = replay(bars, open_min, a.range, a.window, a.hold, a.rr, exclude_day=today)
-        todays = play(day_bars(bars, today), open_min, a.range, a.window, a.hold, a.rr, now_min)
+        filters = {"trend": a.trend or None, "min_range": a.min_range or None, "max_range": a.max_range or None}
+        hist = replay(bars, open_local, a.range, a.window, a.hold, a.rr, exclude_day=today, filters=filters, tz=a.tz,
+                      days_back=a.backtest or None)
+        todays = play(day_bars(bars, today), open_min, a.range, a.window, a.hold, a.rr, now_min, filters, bars)
     except SessionError as e:
         print("session.py: %s" % e, file=sys.stderr)
         return 2
@@ -184,23 +290,38 @@ def main(argv=None):
     if a.json:
         print(json.dumps(doc, indent=2, default=str))
     else:
-        print("%s %s session (open %s UTC, %d-min range): data to %s UTC (%.0f min ago)%s"
-              % (a.symbol, a.name, a.open, a.range, last_bar.strftime("%H:%M"), age, "  STALE" if age > 15 else ""))
-        print("Replay, last %d sessions: fired %d times (%d long, %d short); target first %d, stop first %d, "
-              "flat %d  ->  odds %s" % (hist["sessions"], hist["fired"], hist["long"], hist["short"], hist["target"],
-                                         hist["stop"], hist["neither"],
-                                         ("%.0f %% target-first of %d decided" % (100 * p_target, decided)) if p_target is not None else "n/a"))
+        fdesc = ", ".join(x for x in [("trend SMA%dh" % a.trend) if a.trend else "", ("range>=%.0f%%" % (100 * a.min_range)) if a.min_range else "",
+                                      ("range<=%.0f%%" % (100 * a.max_range)) if a.max_range else ""] if x) or "no filters"
+        print("%s %s session (open %s %s = %02d:%02d UTC today, %d-min range; %s): data to %s UTC (%.0f min ago)%s"
+              % (a.symbol, a.name, a.open, a.tz, open_min // 60, open_min % 60, a.range, fdesc, last_bar.strftime("%H:%M"), age,
+                 "  STALE" if age > 15 else ""))
+        net_r = sum(t["r"] for t in hist["trades"] if t["status"] == "trade")
+        print("Replay, last %d sessions: fired %d (%d long, %d short), filtered out %d; target first %d, stop first %d, "
+              "flat %d  ->  odds %s; net %+.1fR = %+.2fR a trade"
+              % (hist["sessions"], hist["fired"], hist["long"], hist["short"], hist["filtered"], hist["target"],
+                 hist["stop"], hist["neither"],
+                 ("%.0f %% target-first of %d decided" % (100 * p_target, decided)) if p_target is not None else "n/a",
+                 net_r, net_r / hist["fired"] if hist["fired"] else 0.0))
+        if a.backtest:
+            for t in hist["trades"]:
+                if t["status"] == "trade":
+                    print("  %s %s %s at %.3f  SL %.3f  TP %.3f  -> %-7s %+.2fR" % (t["date"], t["time"], t["side"].upper(),
+                                                                                    t["entry"], t["stop"], t["target"], t["result"], t["r"]))
+                else:
+                    print("  %s skipped: %s" % (t["date"], t["why"]))
         st = todays["status"]
         if todays.get("range"):
             hi, lo, mid = todays["range"]
             print("Today's range: high %.3f, low %.3f, mid %.3f" % (hi, lo, mid))
-        if st == "triggered":
+        if st == "filtered":
+            print("Status now: FILTERED, %s" % todays["filter"])
+        elif st == "triggered":
             pl = todays["plan"]
             print("TRIGGERED %s UTC: %s at %.3f, stop %.3f (range mid), target %.3f (%.1fR)"
                   % (pl["time"], pl["side"].upper(), pl["entry"], pl["stop"], pl["target"], a.rr))
             if todays.get("outcome") and todays["outcome"]["result"] != "neither":
                 print("  already resolved today: %s first" % todays["outcome"]["result"])
-        else:
+        elif st != "filtered":
             print("Status now: %s" % st.upper())
     if a.write and todays["status"] == "triggered":
         pl = todays["plan"]
@@ -211,7 +332,7 @@ def main(argv=None):
               "mc": {"p_target": hist["target"] / float(hist["fired"]) if hist["fired"] else 0.0,
                      "p_stop": hist["stop"] / float(hist["fired"]) if hist["fired"] else 0.0},
               "history": {"fired": hist["fired"], "target": hist["target"], "stop": hist["stop"], "neither": hist["neither"]},
-              "verdict": "%s session replay, %d sessions" % (a.name, hist["sessions"])}
+              "verdict": "%s session replay, %d sessions, %s" % (a.name, hist["sessions"], fdesc)}
         os.makedirs("trader", exist_ok=True)
         for p, d in (("trader/plan.json", plan), ("trader/timemachine.json", tm)):
             with open(p, "w", encoding="utf-8") as fh:

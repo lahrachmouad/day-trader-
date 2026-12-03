@@ -81,7 +81,17 @@ python3 trader-signal/signal.py card --balance 1000
 It prints the feed's age first; a feed older than 10 minutes is flagged STALE.
 
 `feed/session.py` is an opening-range breakout for any session with its own
-60-day replay, for the hours the pack's Time Machine does not cover (London,
+60-day replay, DST-aware session opens (`--tz ny|london`), a trend filter
+(`--trend 50`: long only above the 50-hour average, short only below), a
+range filter (`--min-range 0.1 --max-range 0.4` of the 20-day daily range)
+and `--backtest N` to list every trade of the last N sessions. Replay of
+3 Dec 2026 over 60 sessions: EUR/USD New York with the trend filter 54 %
+target-first, +0.35R a trade; S&P (ES=F) New York with the trend filter 57 %,
++0.42R; gold New York 44 to 46 %, about +0.1R; gold London 33 %, losing in
+every variant, so it is not traded. Small samples (25 to 30 trades each):
+the journal decides, not the replay.
+
+It is for the hours the pack's Time Machine does not cover (London,
 the New York afternoon): `python3 feed/session.py GC=F --open 08:00 --name london --write`
 then `trader-signal/signal.py card`. Spot gold is not on Yahoo, so gold is
 analysed on the futures (GC=F) and the card says how to shift the prices to the
