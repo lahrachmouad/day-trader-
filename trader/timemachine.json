@@ -1,0 +1,18 @@
+{
+  "created_by": "feed/session.py",
+  "data": {
+    "symbol": "EURUSD=X",
+    "last": 1.0822510719299316
+  },
+  "mc": {
+    "p_target": 0.4230769230769231,
+    "p_stop": 0.5384615384615384
+  },
+  "history": {
+    "fired": 26,
+    "target": 11,
+    "stop": 14,
+    "neither": 1
+  },
+  "verdict": "ny session replay, 66 sessions, orb, trend SMA50h, PENDING, range>=10%, range<=40%"
+}

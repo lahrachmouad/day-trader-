@@ -320,7 +320,7 @@ def build_card(plan, tm, cfg, now_utc, balance=None, max_loss=None, odds=None, p
         "balance": balance, "max_loss": max_loss, "lots": lots, "loss_at_stop": loss_at_stop,
         "gain_at_target": gain_at_target, "contract": sp["contract"],
         "events_today": evs, "gates_failed": gates, "trade": not gates,
-        "setup": plan.get("setup"), "flat_by": plan.get("flat_by"),
+        "setup": plan.get("setup"), "flat_by": plan.get("flat_by"), "pending": plan.get("pending"),
         "basis": basis, "basis_needed": bool(futures and basis is None),
         "analysis_last": _f((tm or {}).get("data", {}).get("last")) if tm else None,
     }
@@ -335,7 +335,14 @@ def render(card):
         pass
     P = lambda x: fmt_price(x, sp)  # noqa: E731
     L = []
-    if card["trade"]:
+    if card["trade"] and card.get("pending"):
+        kind = "STOP" if "STOP" in str(card["pending"]).upper() else "LIMIT"
+        L.append("SIGNAL  %s  %s %s %.2f lot at %s  |  SL %s  |  TP %s"
+                 % (card["symbol"], "BUY" if card["side"] == "buy" else "SELL", kind, card["lots"], P(card["entry"]),
+                    P(card["stop"]), P(card["target"])))
+        L.append("  pending order: %s. Place it with SL and TP in the same ticket; delete it if unfilled by then."
+                 % card["pending"])
+    elif card["trade"]:
         L.append("SIGNAL  %s  %s %.2f lot  |  SL %s  |  TP %s  |  entry ~%s"
                  % (card["symbol"], "BUY" if card["side"] == "buy" else "SELL", card["lots"], P(card["stop"]),
                     P(card["target"]), P(card["entry"])))

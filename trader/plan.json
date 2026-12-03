@@ -1,0 +1,12 @@
+{
+  "symbol": "EURUSD=X",
+  "side": "sell",
+  "setup": "orb-ny",
+  "date": "2026-12-02",
+  "entry_time": "15:01 UTC",
+  "entry": 1.0854,
+  "stop": 1.086,
+  "target": 1.0842,
+  "session": "ny",
+  "pending": "SELL STOP at the range low, good until 17:00 UTC"
+}
