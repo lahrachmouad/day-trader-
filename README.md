@@ -80,6 +80,13 @@ python3 trader-signal/signal.py card --balance 1000
 
 It prints the feed's age first; a feed older than 10 minutes is flagged STALE.
 
+`feed/session.py` is an opening-range breakout for any session with its own
+60-day replay, for the hours the pack's Time Machine does not cover (London,
+the New York afternoon): `python3 feed/session.py GC=F --open 08:00 --name london --write`
+then `trader-signal/signal.py card`. Spot gold is not on Yahoo, so gold is
+analysed on the futures (GC=F) and the card says how to shift the prices to the
+broker's spot quote (`--basis`).
+
 ## What v2.1 adds: the $20 mode
 
 Copy `trader-budget/config.small.example.json` to `trader/config.json`. Then:

@@ -20,7 +20,7 @@ import urllib.request
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(HERE, "data")
-SYMBOLS = ["XAUUSD=X", "XAGUSD=X", "GC=F", "SI=F", "EURUSD=X", "GBPUSD=X", "USDJPY=X", "ES=F", "NQ=F", "CL=F", "BTC-USD", "SPY", "QQQ", "IAU"]
+SYMBOLS = ["GC=F", "SI=F", "EURUSD=X", "GBPUSD=X", "USDJPY=X", "ES=F", "NQ=F", "CL=F", "BTC-USD", "SPY", "QQQ", "IAU"]
 WINDOWS = [("1d", "5m"), ("5d", "5m"), ("60d", "5m"), ("1y", "1d")]
 HOSTS = ("https://query2.finance.yahoo.com", "https://query1.finance.yahoo.com")
 UA = "Mozilla/5.0 (day-trader feed; github actions)"
@@ -53,6 +53,13 @@ def news(sym):
     return get(url)
 
 
+STOOQ = ["xauusd", "xagusd", "eurusd", "gbpusd"]   # spot, 5-minute CSV: Date,Time,Open,High,Low,Close,Volume
+
+
+def stooq(sym, interval=5):
+    return get("https://stooq.com/q/d/l/?s=%s&i=%d" % (sym, interval))
+
+
 def fname(sym, rng=None, interval=None):
     safe = sym.replace("/", "_")
     return "news__%s.xml" % safe if rng is None else "%s__%s__%s.json" % (safe, rng, interval)
@@ -75,6 +82,17 @@ def main(argv):
         name = fname(sym)
         try:
             raw = news(sym)
+            with open(os.path.join(OUT, name), "wb") as fh:
+                fh.write(raw)
+            manifest["files"][name] = len(raw)
+        except Exception as e:  # noqa: BLE001
+            manifest["errors"][name] = str(e)[:200]
+    for sym in STOOQ:
+        name = "stooq__%s__5.csv" % sym
+        try:
+            raw = stooq(sym)
+            if len(raw) < 200 or b"Open" not in raw[:200]:
+                raise RuntimeError("no CSV: %r" % raw[:80])
             with open(os.path.join(OUT, name), "wb") as fh:
                 fh.write(raw)
             manifest["files"][name] = len(raw)

@@ -234,7 +234,8 @@ def in_blackout(now_et, events, minutes):
 
 # ---------------------------------------------------------------- the card
 
-def build_card(plan, tm, cfg, now_utc, balance=None, max_loss=None, odds=None, prior_today=0, events_doc=None):
+def build_card(plan, tm, cfg, now_utc, balance=None, max_loss=None, odds=None, prior_today=0, events_doc=None,
+               basis=None):
     """Pure function: the card dict. gates_failed non-empty means NO TRADE."""
     c = dict(DEFAULT_GATES)
     c.update((cfg or {}).get("signal") or {})
@@ -247,6 +248,9 @@ def build_card(plan, tm, cfg, now_utc, balance=None, max_loss=None, odds=None, p
     entry, stop, target = _f(plan.get("entry")), _f(plan.get("stop")), _f(plan.get("target"))
     if not entry or not stop or not target:
         raise SignalError("the plan needs entry, stop and target (trader-exit)")
+    futures = sym_pack.endswith("=F")
+    if basis is not None:
+        entry, stop, target = entry + basis, stop + basis, target + basis
     long = side == "buy"
     if (long and not stop < entry < target) or (not long and not target < entry < stop):
         raise SignalError("entry %s, stop %s, target %s do not line up for a %s" % (entry, stop, target, side))
@@ -315,6 +319,8 @@ def build_card(plan, tm, cfg, now_utc, balance=None, max_loss=None, odds=None, p
         "gain_at_target": gain_at_target, "contract": sp["contract"],
         "events_today": evs, "gates_failed": gates, "trade": not gates,
         "setup": plan.get("setup"), "flat_by": plan.get("flat_by"),
+        "basis": basis, "basis_needed": bool(futures and basis is None),
+        "analysis_last": _f((tm or {}).get("data", {}).get("last")) if tm else None,
     }
 
 
@@ -349,6 +355,14 @@ def render(card):
                  % (card["lots"], "" if card["lots"] == 1 else "s",
                     money(card["balance"]) if card["balance"] else "no", money(card["max_loss"]),
                     money(card["loss_at_stop"]), money(card["gain_at_target"])))
+    if card.get("basis_needed"):
+        L.append("")
+        L.append("PRICES ARE %s (futures). Exness %s quotes spot, which sits a fixed amount away today. Before you "
+                 "enter: basis = your Exness %s price now MINUS %s now (read both at the same minute), then ADD the "
+                 "basis to the entry, SL and TP above. Or run: signal.py card --basis B."
+                 % (card["pack_symbol"], card["symbol"], card["symbol"], card["pack_symbol"]))
+    elif card.get("basis") is not None:
+        L.append("  (prices shifted by basis %+.3f from %s to %s spot)" % (card["basis"], card["pack_symbol"], card["symbol"]))
     if card["trade"]:
         L.append("")
         L.append("In MetaTrader (demo): %s %s, volume %.2f, SL %s, TP %s. Set SL and TP in the same order."
@@ -387,7 +401,7 @@ def cmd_card(a):
     today = to_eastern(now).date().isoformat()
     prior = len(_today_cards(doc, today))
     events = read_json(a.events, "events", required=False)
-    card = build_card(plan, tm, cfg, now, a.balance, a.max_loss, a.odds, prior, events)
+    card = build_card(plan, tm, cfg, now, a.balance, a.max_loss, a.odds, prior, events, a.basis)
     doc["cards"].append(card)
     doc["latest"] = card
     if not a.no_write:
@@ -499,6 +513,8 @@ def main(argv=None):
     s.add_argument("--odds", type=float, help="target-first probability 0..1 when there is no time machine file")
     s.add_argument("--balance", type=float, help="demo balance; max loss defaults to 1 %% of it")
     s.add_argument("--max-loss", type=float, help="most to lose on this trade, account currency")
+    s.add_argument("--basis", type=float, help="spot minus analysis price (e.g. -138.4 when the plan is on GC=F "
+                                                "and Exness XAUUSD trades 138.4 below it); shifts entry, SL and TP")
     s.add_argument("--no-write", action="store_true")
     s.add_argument("--json", action="store_true")
     s.set_defaults(fn=cmd_card)
