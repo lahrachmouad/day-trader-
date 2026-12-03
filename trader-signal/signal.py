@@ -65,7 +65,7 @@ MT5 = {
     "USOIL": {"contract": 1000, "spread": 0.03, "digits": 2, "pip": 0.01},
 }
 # pack symbol (Yahoo, analyse) -> MT5 symbol
-TO_MT5 = {"GC=F": "XAUUSD", "SI=F": "XAGUSD", "EURUSD=X": "EURUSD", "GBPUSD=X": "GBPUSD", "USDJPY=X": "USDJPY",
+TO_MT5 = {"XAUUSD=X": "XAUUSD", "XAGUSD=X": "XAGUSD", "GC=F": "XAUUSD", "SI=F": "XAGUSD", "EURUSD=X": "EURUSD", "GBPUSD=X": "GBPUSD", "USDJPY=X": "USDJPY",
           "AUDUSD=X": "AUDUSD", "USDCAD=X": "USDCAD", "USDCHF=X": "USDCHF", "BTC-USD": "BTCUSD", "ES=F": "US500",
           "NQ=F": "NAS100", "YM=F": "US30", "CL=F": "USOIL", "IAU": "XAUUSD", "GLD": "XAUUSD", "GLDM": "XAUUSD",
           "FXE": "EURUSD", "SLV": "XAGUSD", "SPY": "US500", "QQQ": "NAS100", "DIA": "US30", "USO": "USOIL",

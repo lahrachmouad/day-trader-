@@ -25,8 +25,17 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 DATA = os.path.join(HERE, "data")
 
 
+class _Headers(dict):
+    def get(self, k, d=None):
+        return dict.get(self, k, d)
+
+    def get_content_charset(self, failobj="utf-8"):
+        return failobj
+
+
 class _Resp(io.BytesIO):
     status = 200
+    headers = _Headers()
 
     def __enter__(self):
         return self
@@ -40,6 +49,9 @@ class _Resp(io.BytesIO):
 
     def getcode(self):
         return 200
+
+    def info(self):
+        return self.headers
 
 
 def _path_for(url):

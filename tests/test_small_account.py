@@ -176,7 +176,8 @@ class Journal(unittest.TestCase):
 class Instruments(unittest.TestCase):
     def test_resolve(self):
         g = instruments.resolve("gold")
-        self.assertEqual((g["analyse"], g["trade"], g["kind"]), ("GC=F", "IAU", "proxy"))
+        self.assertEqual((g["analyse"], g["trade"], g["kind"]), ("XAUUSD=X", "IAU", "proxy"))
+        self.assertEqual(instruments.resolve("gc=f")["analyse"], "GC=F")
         e = instruments.resolve("EUR/USD")
         self.assertEqual((e["analyse"], e["trade"]), ("EURUSD=X", "FXE"))
         self.assertEqual(instruments.resolve("IAU")["name"], "gold")

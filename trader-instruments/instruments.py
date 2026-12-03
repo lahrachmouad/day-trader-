@@ -32,9 +32,13 @@ import sys
 
 BUILTIN = [
     # name, aliases, analyse (Yahoo), trade (ETF / stock), market, note
-    {"name": "gold", "aliases": ["xau", "xauusd", "gc", "gold futures", "or"],
+    {"name": "gold", "aliases": ["xau", "xauusd", "gold spot", "or"],
+     "analyse": "XAUUSD=X", "trade": "IAU", "alt_trade": ["GLDM", "GLD"], "market": "forex",
+     "note": "Spot gold, the price MT5 quotes as XAUUSD. GC=F (the futures) trades $100+ above spot; "
+             "plan on XAUUSD=X so the stop and target are in the broker's own prices."},
+    {"name": "gold futures", "aliases": ["gc", "gc=f", "comex gold"],
      "analyse": "GC=F", "trade": "IAU", "alt_trade": ["GLDM", "GLD"], "market": "comex",
-     "note": "IAU and GLDM are cheap-per-share gold trusts; GLD is the big one. All track spot gold."},
+     "note": "The COMEX contract; its price sits above spot by the carry. For MT5 use 'gold' (spot)."},
     {"name": "silver", "aliases": ["xag", "xagusd", "si", "argent"],
      "analyse": "SI=F", "trade": "SLV", "alt_trade": ["SIVR"], "market": "comex", "note": ""},
     {"name": "euro", "aliases": ["eurusd", "eur/usd", "eur-usd", "eur usd", "euro dollar", "eur"],

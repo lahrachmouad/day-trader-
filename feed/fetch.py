@@ -20,7 +20,7 @@ import urllib.request
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(HERE, "data")
-SYMBOLS = ["GC=F", "SI=F", "EURUSD=X", "GBPUSD=X", "USDJPY=X", "ES=F", "NQ=F", "CL=F", "BTC-USD", "SPY", "QQQ", "IAU"]
+SYMBOLS = ["XAUUSD=X", "XAGUSD=X", "GC=F", "SI=F", "EURUSD=X", "GBPUSD=X", "USDJPY=X", "ES=F", "NQ=F", "CL=F", "BTC-USD", "SPY", "QQQ", "IAU"]
 WINDOWS = [("1d", "5m"), ("5d", "5m"), ("60d", "5m"), ("1y", "1d")]
 HOSTS = ("https://query2.finance.yahoo.com", "https://query1.finance.yahoo.com")
 UA = "Mozilla/5.0 (day-trader feed; github actions)"
