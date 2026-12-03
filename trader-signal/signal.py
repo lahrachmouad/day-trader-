@@ -325,53 +325,43 @@ def build_card(plan, tm, cfg, now_utc, balance=None, max_loss=None, odds=None, p
 
 
 def render(card):
+    """Short card, action first: pair, direction, lots, SL, TP. Then the why, in three lines."""
     sp = {"digits": 2}
     try:
         sp = spec(card["symbol"])
     except SignalError:
         pass
+    P = lambda x: fmt_price(x, sp)  # noqa: E731
     L = []
     if card["trade"]:
-        L.append("SIGNAL  %s  %s  (%s New York, %s)" % (card["symbol"], card["direction"], card["time_ny"], card["date"]))
+        L.append("SIGNAL  %s  %s %.2f lot  |  SL %s  |  TP %s  |  entry ~%s"
+                 % (card["symbol"], "BUY" if card["side"] == "buy" else "SELL", card["lots"], P(card["stop"]),
+                    P(card["target"]), P(card["entry"])))
+        L.append("  risk %s, gain %s, R:R %.2f after spread; odds %s%s"
+                 % (money(card["loss_at_stop"]), money(card["gain_at_target"]), card["reward_risk"],
+                    ("%.0f %%" % (100 * card["odds"])) if card["odds"] is not None else "n/a",
+                    (" (%s/%s hit target in %s fires)" % (card["history"].get("target"), card["history"].get("fired") and
+                     (card["history"].get("target", 0) + card["history"].get("stop", 0)), card["history"].get("fired")))
+                    if card.get("history", {}).get("fired") else ""))
+        L.append("  %s session, %s New York; flat by %s NY" % (card.get("setup") or "manual", card["time_ny"],
+                                                                 card.get("flat_by") or "15:55"))
     else:
-        L.append("NO TRADE  %s  (%s New York, %s)" % (card["symbol"], card["time_ny"], card["date"]))
+        L.append("NO TRADE  %s  (%s New York)" % (card["symbol"], card["time_ny"]))
         for g in card["gates_failed"]:
             L.append("  x " + g)
-        L.append("")
-        L.append("The plan, for the record:")
-    L.append("  entry  %s   stop  %s   target  %s   (%s setup%s)"
-             % (fmt_price(card["entry"], sp), fmt_price(card["stop"], sp), fmt_price(card["target"], sp),
-                card.get("setup") or "manual", (", flat by %s NY" % card["flat_by"]) if card.get("flat_by") else ""))
-    L.append("  reward:risk %.2f after a %s spread" % (card["reward_risk"], fmt_price(card["spread"], sp)))
-    if card["odds"] is not None:
-        L.append("  odds: %.0f %% target first in the replay (%s); expectancy %+.2fR"
-                 % (100 * card["odds"], card["odds_from"], card["expectancy_r"]))
-        h = card.get("history") or {}
-        if h.get("fired"):
-            L.append("  history: the setup fired %s times in the last 60 sessions, %s hit the target, %s the stop"
-                     % (h.get("fired"), h.get("target"), h.get("stop")))
-    if card["lots"] is not None:
-        L.append("  size: %.2f lot%s (%s balance, %s max loss): loss at the stop %s, gain at the target %s"
-                 % (card["lots"], "" if card["lots"] == 1 else "s",
-                    money(card["balance"]) if card["balance"] else "no", money(card["max_loss"]),
-                    money(card["loss_at_stop"]), money(card["gain_at_target"])))
+        L.append("  plan was: %s entry %s, SL %s, TP %s, R:R %.2f%s"
+                 % (card["direction"].split()[0], P(card["entry"]), P(card["stop"]), P(card["target"]),
+                    card["reward_risk"], (", odds %.0f %%" % (100 * card["odds"])) if card["odds"] is not None else ""))
     if card.get("basis_needed"):
-        L.append("")
-        L.append("PRICES ARE %s (futures). Exness %s quotes spot, which sits a fixed amount away today. Before you "
-                 "enter: basis = your Exness %s price now MINUS %s now (read both at the same minute), then ADD the "
-                 "basis to the entry, SL and TP above. Or run: signal.py card --basis B."
-                 % (card["pack_symbol"], card["symbol"], card["symbol"], card["pack_symbol"]))
+        L.append("  prices are %s (futures): basis = your Exness %s now - %s now; add it to SL, TP, entry"
+                 % (card["pack_symbol"], card["symbol"], card["pack_symbol"]))
     elif card.get("basis") is not None:
-        L.append("  (prices shifted by basis %+.3f from %s to %s spot)" % (card["basis"], card["pack_symbol"], card["symbol"]))
+        L.append("  (spot prices: basis %+.3f applied)" % card["basis"])
     if card["trade"]:
-        L.append("")
-        L.append("In MetaTrader (demo): %s %s, volume %.2f, SL %s, TP %s. Set SL and TP in the same order."
-                 % ("Buy" if card["side"] == "buy" else "Sell", card["symbol"], card["lots"],
-                    fmt_price(card["stop"], sp), fmt_price(card["target"], sp)))
-        L.append("Then: signal.py result --win | --loss | --flat, the same minute it closes.")
+        L.append("Type SL and TP yourself. Then: signal.py result --win | --loss | --flat --exit P")
     if card.get("events_today"):
-        L.append("News today (New York): " + "; ".join("%s %s" % (e["time"], e["name"]) for e in card["events_today"]))
-    L.append("Odds are a replay of the last 60 sessions, not a prediction. Demo account. Not financial advice.")
+        L.append("  news today (NY): " + "; ".join("%s %s" % (e["time"], e["name"]) for e in card["events_today"]))
+    L.append("  replay of 60 sessions, not a prediction. Demo. Not financial advice.")
     return "\n".join(L)
 
 

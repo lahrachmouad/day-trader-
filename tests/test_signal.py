@@ -51,7 +51,7 @@ class Card(unittest.TestCase):
         self.assertEqual(c["reward_risk"], 1.63)
         self.assertEqual((c["lots"], c["loss_at_stop"], c["gain_at_target"]), (0.01, 8.75, 14.25))
         self.assertEqual(c["max_loss"], 10.0)
-        self.assertIn("Buy XAUUSD, volume 0.01", signal.render(c))
+        self.assertIn("XAUUSD  BUY 0.01 lot", signal.render(c))
 
     def test_odds_gate(self):
         tm = dict(TM, mc={"p_target": 0.25, "p_stop": 0.25})
