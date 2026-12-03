@@ -91,6 +91,14 @@ target-first, +0.35R a trade; S&P (ES=F) New York with the trend filter 57 %,
 every variant, so it is not traded. Small samples (25 to 30 trades each):
 the journal decides, not the replay.
 
+`feed/walkforward.py` chooses the rules on the first 30 sessions and trades
+the rest blind. 3 Dec 2026: EUR/USD New York (30-min range, 2R, 50-hour
+trend, range filter) +0.36R a trade blind over 17 trades; gold New York
+(30-min range, 2R, range filter) +0.20R blind over 19; both London setups
+fail blind (-0.50R and -0.32R), so London is not traded. The gates are
+therefore expectancy-based (min_expectancy_r 0.15, min_odds 0.35), because a
+2R target wins 36 to 42 % of the time and still pays.
+
 It is for the hours the pack's Time Machine does not cover (London,
 the New York afternoon): `python3 feed/session.py GC=F --open 08:00 --name london --write`
 then `trader-signal/signal.py card`. Spot gold is not on Yahoo, so gold is

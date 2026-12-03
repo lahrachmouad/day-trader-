@@ -54,10 +54,14 @@ class Card(unittest.TestCase):
         self.assertIn("XAUUSD  BUY 0.01 lot", signal.render(c))
 
     def test_odds_gate(self):
-        tm = dict(TM, mc={"p_target": 0.25, "p_stop": 0.25})
+        tm = dict(TM, mc={"p_target": 0.15, "p_stop": 0.35})
         c = signal.build_card(GOLD, tm, {}, NOW, balance=1000)
         self.assertFalse(c["trade"])
-        self.assertTrue(any(g.startswith("odds 50 %") for g in c["gates_failed"]))
+        self.assertTrue(any(g.startswith("odds 30 %") for g in c["gates_failed"]))
+        tm = dict(TM, mc={"p_target": 0.40, "p_stop": 0.60})     # 40 % at 1.63 R = +0.05R, under the 0.15R gate
+        c = signal.build_card(GOLD, tm, {}, NOW, balance=1000)
+        self.assertFalse(c["trade"])
+        self.assertTrue(any("expectancy" in g for g in c["gates_failed"]))
 
     def test_no_odds_without_timemachine(self):
         c = signal.build_card(GOLD, None, {}, NOW, balance=1000)

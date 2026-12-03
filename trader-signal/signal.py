@@ -46,8 +46,8 @@ import math
 import os
 import sys
 
-DEFAULT_GATES = {"min_odds": 0.55, "min_reward_risk": 1.5, "max_per_day": 1, "news_blackout_min": 60,
-                 "max_loss_usd": None, "balance": None}
+DEFAULT_GATES = {"min_odds": 0.35, "min_reward_risk": 1.5, "min_expectancy_r": 0.15, "max_per_day": 1,
+                 "news_blackout_min": 60, "max_loss_usd": None, "balance": None}
 # contract: units per 1.00 lot; quote: what one unit of price move is worth per unit (1.0 = account currency)
 MT5 = {
     "XAUUSD": {"contract": 100, "spread": 0.25, "digits": 2, "pip": 0.01},
@@ -278,8 +278,9 @@ def build_card(plan, tm, cfg, now_utc, balance=None, max_loss=None, odds=None, p
         gates.append("odds %.0f %% target-first are under the %.0f %% gate" % (100 * p_win, 100 * float(c["min_odds"])))
     if rr < float(c["min_reward_risk"]):
         gates.append("reward:risk %.2f after the spread is under %.2f" % (rr, float(c["min_reward_risk"])))
-    if expectancy_r is not None and expectancy_r <= 0:
-        gates.append("expectancy %.2fR: at these odds and this reward:risk the trade loses on average" % expectancy_r)
+    min_e = float(c.get("min_expectancy_r") or 0)
+    if expectancy_r is not None and expectancy_r < min_e:
+        gates.append("expectancy %+.2fR at these odds and this reward:risk is under the %+.2fR gate" % (expectancy_r, min_e))
     if prior_today >= int(c["max_per_day"] or 0) > 0:
         gates.append("%d signal%s already today, the limit is %d" % (prior_today, "" if prior_today == 1 else "s",
                                                                       int(c["max_per_day"])))

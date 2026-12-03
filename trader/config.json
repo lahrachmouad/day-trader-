@@ -30,12 +30,13 @@
   "pdt_guard": false,
   "sec_user_agent": "Your Name you@example.com",
   "signal": {
-    "min_odds": 0.55,
+    "min_odds": 0.35,
     "min_reward_risk": 1.5,
     "max_per_day": 1,
     "news_blackout_min": 60,
     "balance": 1000,
-    "max_loss_usd": 10
+    "max_loss_usd": 10,
+    "min_expectancy_r": 0.15
   },
   "mt5": {
     "broker": "Exness Standard MT5 demo, leverage 1:100",
