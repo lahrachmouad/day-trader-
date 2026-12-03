@@ -22,14 +22,15 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import session as S  # noqa: E402
 
 
-def run(bars, days, open_local, tz, rng, window, hold, rr, trend, minr, maxr):
-    f = {"trend": trend or None, "min_range": minr or None, "max_range": maxr or None}
+def run(bars, days, open_local, tz, rng, window, hold, rr, trend, minr, maxr, setup="orb", delay=0, be=False, atr=0.0):
+    f = {"trend": trend or None, "min_range": minr or None, "max_range": maxr or None, "setup": setup,
+         "delay": delay or None, "breakeven": be, "stop_atr": atr or None}
     hist = {"fired": 0, "target": 0, "stop": 0, "neither": 0, "filtered": 0, "trades": []}
     for d in days:
         bd = S.day_bars(bars, d)
         if not bd:
             continue
-        r = S.play(bd, open_local + S.utc_offset_min(d, tz), rng, window, hold, rr, None, f, bars)
+        r = S.run_day(bd, open_local + S.utc_offset_min(d, tz), rng, window, hold, rr, None, f, bars)
         if r["status"] == "filtered":
             hist["filtered"] += 1
         elif r["status"] == "triggered":
@@ -60,6 +61,7 @@ def main(argv=None):
     ap.add_argument("--grid", default="full", choices=["full", "small"])
     ap.add_argument("--window", type=int, default=120)
     ap.add_argument("--hold", type=int, default=240)
+    ap.add_argument("--penalty", type=float, default=0.06, help="R subtracted per extra rule (trend, range filter, delay, breakeven, ATR stop) when choosing; simpler wins ties")
     a = ap.parse_args(argv)
     bars = S.load_bars(a.symbol)
     days = sorted({S.utc(b[0]).date() for b in bars})
@@ -69,31 +71,44 @@ def main(argv=None):
     train, test = days[:a.train], days[a.train:]
     open_local = S.parse_hhmm(a.open)
     if a.grid == "small":
-        grid = itertools.product([15], [1.5], [0, 50], [(0, 0), (0.1, 0.4)])
+        grid = [("orb", rg, rr, tr, mr, 0, False, 0.0) for rg, rr, tr, mr in
+                itertools.product([15], [1.5], [0, 50], [(0, 0), (0.1, 0.4)])]
     else:
-        grid = itertools.product([15, 30], [1.5, 2.0], [0, 50, 100], [(0, 0), (0.1, 0.4), (0.15, 0.5)])
+        grid = [("orb", rg, rr, tr, mr, dl, be, at) for rg, rr, tr, mr, dl, be, at in
+                itertools.product([15, 30], [1.5, 2.0], [0, 50], [(0, 0), (0.1, 0.4)], [0, 30], [False, True], [0.0, 1.5])]
+        grid += [("pullback", 15, rr, tr, (0, 0), 0, be, 0.0) for rr, tr, be in
+                 itertools.product([1.5, 2.0], [50, 100], [False, True])]
     print("%s %s %s: %d sessions; TRAIN %s..%s (%d), TEST %s..%s (%d, blind)"
           % (a.symbol, a.open, a.tz, len(days), train[0], train[-1], len(train), test[0], test[-1], len(test)))
     rows = []
-    for rng, rr, trend, (minr, maxr) in grid:
-        h = run(bars, train, open_local, a.tz, rng, a.window, a.hold, rr, trend, minr, maxr)
-        rows.append(((rng, rr, trend, minr, maxr), h))
+    for setup, rng, rr, trend, (minr, maxr), dl, be, at in grid:
+        h = run(bars, train, open_local, a.tz, rng, a.window, a.hold, rr, trend, minr, maxr, setup, dl, be, at)
+        rows.append(((setup, rng, rr, trend, minr, maxr, dl, be, at), h))
     ok = [r for r in rows if r[1]["fired"] >= a.min_trades]
-    ok.sort(key=lambda r: r[1]["exp_r"], reverse=True)
+    def knobs(k):
+        setup, rng, rr, trend, minr, maxr, dl, be, at = k
+        return (1 if trend else 0) + (1 if minr else 0) + (1 if dl else 0) + (1 if be else 0) + (1 if at else 0)
+    for k, h in ok:
+        h["score"] = round(h["exp_r"] - a.penalty * knobs(k), 3)
+    ok.sort(key=lambda r: r[1]["score"], reverse=True)
     print("\nTRAIN, top 5 of %d rule sets (min %d trades):" % (len(rows), a.min_trades))
-    for (rng, rr, trend, minr, maxr), h in ok[:5]:
-        print("  range %2dm, %.1fR, trend %3s, range-filter %-9s: %2d trades, odds %s, %+.2fR a trade (net %+.1fR)"
-              % (rng, rr, trend or "off", ("%.0f-%.0f%%" % (100 * minr, 100 * maxr)) if minr else "off", h["fired"],
-                 ("%.0f%%" % (100 * h["odds"])) if h["odds"] is not None else "n/a", h["exp_r"], h["net_r"]))
+    def desc(k):
+        setup, rng, rr, trend, minr, maxr, dl, be, at = k
+        bits = [setup, "%dm" % rng if setup == "orb" else "", "%.1fR" % rr, ("trend%d" % trend) if trend else "no-trend",
+                ("rng%.0f-%.0f%%" % (100 * minr, 100 * maxr)) if minr else "", ("delay%d" % dl) if dl else "",
+                "breakeven" if be else "", ("atr%.1f" % at) if at else ""]
+        return " ".join(b for b in bits if b)
+    for k, h in ok[:5]:
+        print("  %-45s: %2d trades, odds %s, %+.2fR a trade (net %+.1fR), score %+.2f"
+              % (desc(k), h["fired"], ("%.0f%%" % (100 * h["odds"])) if h["odds"] is not None else "n/a", h["exp_r"], h["net_r"], h["score"]))
     if not ok:
         print("no rule set reached %d trades on TRAIN" % a.min_trades)
         return 1
     best, hb = ok[0]
-    rng, rr, trend, minr, maxr = best
-    ht = run(bars, test, open_local, a.tz, rng, a.window, a.hold, rr, trend, minr, maxr)
+    setup, rng, rr, trend, minr, maxr, dl, be, at = best
+    ht = run(bars, test, open_local, a.tz, rng, a.window, a.hold, rr, trend, minr, maxr, setup, dl, be, at)
     h0 = run(bars, test, open_local, a.tz, 15, a.window, a.hold, 1.5, 0, 0, 0)
-    print("\nBLIND TEST with the chosen rules (range %dm, %.1fR, trend %s, range-filter %s):"
-          % (rng, rr, trend or "off", ("%.0f-%.0f%%" % (100 * minr, 100 * maxr)) if minr else "off"))
+    print("\nBLIND TEST with the chosen rules (%s):" % desc(best))
     for t in ht["trades"]:
         print("  %s %s %-4s at %-10.4f SL %-10.4f TP %-10.4f -> %-7s %+.2fR" % (t[0], t[1], t[2].upper(), t[3], t[4], t[5], t[6], t[7]))
     print("  => %d trades (%d filtered out), odds %s, %+.2fR a trade, net %+.1fR"

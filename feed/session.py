@@ -159,11 +159,18 @@ def play(bars_day, open_min, rng_min, window_min, hold_min, rr, now_min=None, fi
         hc = hourly_closes(all_bars, rng[0][0])
         trend = sma(hc, int(f["trend"]))
         out["trend_sma"] = round(trend, 4) if trend else None
+    atr = None
+    if f.get("stop_atr"):
+        prev = [b for b in bars_day if b[0] < rng[0][0]][-14:] or rng
+        atr = sum(b[2] - b[3] for b in prev) / float(len(prev))
+    delay = int(f.get("delay") or 0)
     for i, b in enumerate(after):
         m = utc(b[0]).hour * 60 + utc(b[0]).minute
         if m >= open_min + rng_min + window_min:
             out["status"] = "expired"
             return out
+        if m < open_min + rng_min + delay:
+            continue
         t, o, h, l, c = b
         side = "buy" if c > hi else ("sell" if c < lo else None)
         if not side:
@@ -174,6 +181,8 @@ def play(bars_day, open_min, rng_min, window_min, hold_min, rr, now_min=None, fi
             return out
         entry = c
         stop = mid
+        if atr:
+            stop = entry - f["stop_atr"] * atr if side == "buy" else entry + f["stop_atr"] * atr
         risk = abs(entry - stop)
         if risk <= 0:
             continue
@@ -181,33 +190,129 @@ def play(bars_day, open_min, rng_min, window_min, hold_min, rr, now_min=None, fi
         out.update({"status": "triggered", "plan": {"side": side, "entry": round(entry, 4), "stop": round(stop, 4),
                                                    "target": target, "time": utc(t).strftime("%H:%M"), "ts": t}})
         # outcome on the rest of the day
-        res = "neither"
-        last = entry
-        for b2 in after[i + 1:]:
-            m2 = utc(b2[0]).hour * 60 + utc(b2[0]).minute
-            if m2 > m + hold_min:
-                break
-            _, o2, h2, l2, c2 = b2
-            last = c2
-            if side == "buy":
-                if l2 <= stop:
-                    res = "stop"
-                    break
-                if h2 >= target:
-                    res = "target"
-                    break
-            else:
-                if h2 >= stop:
-                    res = "stop"
-                    break
-                if l2 <= target:
-                    res = "target"
-                    break
-        out["outcome"] = {"result": res, "last": last}
+        out["outcome"] = simulate(after[i + 1:], side, entry, stop, target, m, hold_min, bool(f.get("breakeven")))
         return out
+
+
+def simulate(bars_after, side, entry, stop, target, m_entry, hold_min, breakeven=False):
+    """Walk the bars after the entry: stop, target, or flat after hold_min. With breakeven, once the trade
+    has gone +1R in its favour the stop moves to the entry (a 'flat' then counts as a 'neither' at ~0R)."""
+    res, last = "neither", entry
+    risk = abs(entry - stop)
+    cur_stop = stop
+    for b2 in bars_after:
+        m2 = utc(b2[0]).hour * 60 + utc(b2[0]).minute
+        if m2 > m_entry + hold_min:
+            break
+        _, o2, h2, l2, c2 = b2
+        last = c2
+        if side == "buy":
+            if l2 <= cur_stop:
+                res, last = ("stop" if cur_stop == stop else "neither"), cur_stop
+                break
+            if h2 >= target:
+                res = "target"
+                break
+            if breakeven and h2 >= entry + risk:
+                cur_stop = entry
+        else:
+            if h2 >= cur_stop:
+                res, last = ("stop" if cur_stop == stop else "neither"), cur_stop
+                break
+            if l2 <= target:
+                res = "target"
+                break
+            if breakeven and l2 <= entry - risk:
+                cur_stop = entry
+    return {"result": res, "last": last}
+
+
+def ema(vals, n):
+    k = 2.0 / (n + 1)
+    e = None
+    for v in vals:
+        e = v if e is None else v * k + e * (1 - k)
+    return e
+
+
+def play_pullback(bars_day, open_min, window_min, hold_min, rr, now_min=None, filters=None, all_bars=None):
+    """Second strategy: trend pullback. In the direction of the 50-hour trend only, wait for price to pull
+    back to the 20-period EMA (5-minute) inside the session window, then enter on the first bar that closes
+    back on the trend side of the EMA. Stop = the pullback's extreme (lowest low / highest high of the last
+    6 bars); target = rr x risk. One trade a session."""
+    f = filters or {}
+    if all_bars is None:
+        return {"status": "no data", "range": None}
+    sess = [b for b in bars_day if open_min <= utc(b[0]).hour * 60 + utc(b[0]).minute
+            and (now_min is None or utc(b[0]).hour * 60 + utc(b[0]).minute < now_min)]
+    if not sess:
+        return {"status": "not open yet" if now_min is not None and now_min < open_min else "no data", "range": None}
+    hc = hourly_closes(all_bars, sess[0][0])
+    trend = sma(hc, int(f.get("trend") or 50))
+    if trend is None:
+        return {"status": "no data", "range": None}
+    first_ts = sess[0][0]
+    hist = [b for b in all_bars if b[0] < first_ts][-60:]
+    closes = [b[4] for b in hist]
+    out = {"status": "waiting", "range": None, "plan": None, "outcome": None, "filter": None, "trend_sma": round(trend, 4)}
+    side = "buy" if sess[0][4] > trend else "sell"
+    touched = False
+    window = []
+    for i, b in enumerate(sess):
+        t, o, h, l, c = b
+        m = utc(t).hour * 60 + utc(t).minute
+        closes.append(c)
+        window.append(b)
+        e = ema(closes[-100:], int(f.get("ema") or 20))
+        if m >= open_min + window_min:
+            out["status"] = "expired"
+            return out
+        if len(window) < 3:
+            continue
+        if side == "buy":
+            if l <= e:
+                touched = True
+                continue
+            if touched and c > e and c > o:
+                stop = min(x[3] for x in window[-6:])
+                entry = c
+                risk = entry - stop
+                if risk <= 0:
+                    touched = False
+                    continue
+                target = round(entry + rr * risk, 4)
+                out.update(status="triggered", plan={"side": "buy", "entry": round(entry, 4), "stop": round(stop, 4),
+                                                     "target": target, "time": utc(t).strftime("%H:%M"), "ts": t})
+                out["outcome"] = simulate(sess[i + 1:], "buy", entry, stop, target, m, hold_min, bool(f.get("breakeven")))
+                return out
+        else:
+            if h >= e:
+                touched = True
+                continue
+            if touched and c < e and c < o:
+                stop = max(x[2] for x in window[-6:])
+                entry = c
+                risk = stop - entry
+                if risk <= 0:
+                    touched = False
+                    continue
+                target = round(entry - rr * risk, 4)
+                out.update(status="triggered", plan={"side": "sell", "entry": round(entry, 4), "stop": round(stop, 4),
+                                                     "target": target, "time": utc(t).strftime("%H:%M"), "ts": t})
+                out["outcome"] = simulate(sess[i + 1:], "sell", entry, stop, target, m, hold_min, bool(f.get("breakeven")))
+                return out
     if now_min is None:
         out["status"] = "expired"
     return out
+    if now_min is None:
+        out["status"] = "expired"
+    return out
+
+
+def run_day(bd, open_min, rng_min, window_min, hold_min, rr, now_min, filters, bars):
+    if (filters or {}).get("setup") == "pullback":
+        return play_pullback(bd, open_min, window_min, hold_min, rr, now_min, filters, bars)
+    return play(bd, open_min, rng_min, window_min, hold_min, rr, now_min, filters, bars)
 
 
 def replay(bars, open_local, rng_min, window_min, hold_min, rr, exclude_day=None, filters=None, tz="utc",
@@ -224,7 +329,7 @@ def replay(bars, open_local, rng_min, window_min, hold_min, rr, exclude_day=None
         if not bd:
             continue
         hist["sessions"] += 1
-        r = play(bd, open_local + utc_offset_min(d, tz), rng_min, window_min, hold_min, rr, None, filters, bars)
+        r = run_day(bd, open_local + utc_offset_min(d, tz), rng_min, window_min, hold_min, rr, None, filters, bars)
         if r["status"] == "filtered":
             hist["filtered"] += 1
             hist["trades"].append({"date": d.isoformat(), "status": "filtered", "why": r["filter"]})
@@ -256,6 +361,10 @@ def main(argv=None):
     ap.add_argument("--min-range", type=float, default=0.0, help="skip if the opening range is under this fraction of the 20-day daily range")
     ap.add_argument("--max-range", type=float, default=0.0, help="skip if the opening range is over this fraction of the 20-day daily range")
     ap.add_argument("--backtest", type=int, default=0, help="list every trade of the last N sessions")
+    ap.add_argument("--setup", default="orb", choices=["orb", "pullback"], help="orb (default) or the 20-EMA trend pullback")
+    ap.add_argument("--delay", type=int, default=0, help="orb: ignore breakouts in the first N minutes after the range")
+    ap.add_argument("--breakeven", action="store_true", help="move the stop to the entry once +1R in profit")
+    ap.add_argument("--stop-atr", type=float, default=0.0, help="orb: stop = entry -/+ K x ATR(14, 5m) instead of the range mid")
     ap.add_argument("--name", default="session")
     ap.add_argument("--range", type=int, default=15, help="opening-range minutes")
     ap.add_argument("--window", type=int, default=120, help="minutes after the range in which a breakout counts")
@@ -275,10 +384,11 @@ def main(argv=None):
         now_min = now.hour * 60 + now.minute
         last_bar = utc(bars[-1][0])
         age = (now - last_bar).total_seconds() / 60.0
-        filters = {"trend": a.trend or None, "min_range": a.min_range or None, "max_range": a.max_range or None}
+        filters = {"trend": a.trend or None, "min_range": a.min_range or None, "max_range": a.max_range or None,
+                   "setup": a.setup, "delay": a.delay or None, "breakeven": a.breakeven, "stop_atr": a.stop_atr or None}
         hist = replay(bars, open_local, a.range, a.window, a.hold, a.rr, exclude_day=today, filters=filters, tz=a.tz,
                       days_back=a.backtest or None)
-        todays = play(day_bars(bars, today), open_min, a.range, a.window, a.hold, a.rr, now_min, filters, bars)
+        todays = run_day(day_bars(bars, today), open_min, a.range, a.window, a.hold, a.rr, now_min, filters, bars)
     except SessionError as e:
         print("session.py: %s" % e, file=sys.stderr)
         return 2
@@ -290,7 +400,8 @@ def main(argv=None):
     if a.json:
         print(json.dumps(doc, indent=2, default=str))
     else:
-        fdesc = ", ".join(x for x in [("trend SMA%dh" % a.trend) if a.trend else "", ("range>=%.0f%%" % (100 * a.min_range)) if a.min_range else "",
+        fdesc = ", ".join(x for x in [a.setup, ("trend SMA%dh" % a.trend) if a.trend else "", ("delay %dm" % a.delay) if a.delay else "",
+                                      "breakeven" if a.breakeven else "", ("stop %.1fxATR" % a.stop_atr) if a.stop_atr else "", ("range>=%.0f%%" % (100 * a.min_range)) if a.min_range else "",
                                       ("range<=%.0f%%" % (100 * a.max_range)) if a.max_range else ""] if x) or "no filters"
         print("%s %s session (open %s %s = %02d:%02d UTC today, %d-min range; %s): data to %s UTC (%.0f min ago)%s"
               % (a.symbol, a.name, a.open, a.tz, open_min // 60, open_min % 60, a.range, fdesc, last_bar.strftime("%H:%M"), age,

@@ -99,6 +99,17 @@ fail blind (-0.50R and -0.32R), so London is not traded. The gates are
 therefore expectancy-based (min_expectancy_r 0.15, min_odds 0.35), because a
 2R target wins 36 to 42 % of the time and still pays.
 
+Second pass, wider grid (entry delay, breakeven stop, ATR stop, and a second
+strategy: the 20-EMA trend pullback), 136 rule sets, with a simplicity penalty
+in the selector (`--penalty 0.06` per extra rule). What held up blind on the
+New York session: EUR/USD ORB (30 min, 2R, 50-hour trend, range filter) +0.29
+to +0.36R a trade; S&P (ES=F) ORB (15 min, 2R, 50-hour trend) +0.45R; Nasdaq
+(NQ=F) ORB (30 min, 2R, 30-min delay, 1.5 x ATR stop) +0.36R; silver pullback
+(2R, 100-hour trend, breakeven) +0.29R. Gold ORB +0.10 to +0.20R, marginal.
+GBP/USD, USD/JPY and oil fail blind, London fails blind. The lesson of the
+wider grid: the best training score is mostly luck (EUR/USD train +1.00R,
+blind +0.29R); simpler rule sets degrade less. Rerun weekly as data grows.
+
 It is for the hours the pack's Time Machine does not cover (London,
 the New York afternoon): `python3 feed/session.py GC=F --open 08:00 --name london --write`
 then `trader-signal/signal.py card`. Spot gold is not on Yahoo, so gold is

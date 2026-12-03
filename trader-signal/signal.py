@@ -59,16 +59,17 @@ MT5 = {
     "USDCAD": {"contract": 100000, "spread": 0.00015, "digits": 5, "pip": 0.0001, "quote_ccy": "CAD"},
     "USDCHF": {"contract": 100000, "spread": 0.00015, "digits": 5, "pip": 0.0001, "quote_ccy": "CHF"},
     "BTCUSD": {"contract": 1, "spread": 20.0, "digits": 2, "pip": 1.0},
-    "US500": {"contract": 10, "spread": 0.5, "digits": 1, "pip": 0.1},
     "NAS100": {"contract": 10, "spread": 1.5, "digits": 1, "pip": 0.1},
+    # Exness names US500 / USTEC: contract size varies by broker; set mt5.specs in trader/config.json from the
+    # broker's contract specification before any card is sized. Left out on purpose so sizing fails loudly.
     "US30": {"contract": 10, "spread": 2.0, "digits": 1, "pip": 1.0},
     "USOIL": {"contract": 1000, "spread": 0.03, "digits": 2, "pip": 0.01},
 }
 # pack symbol (Yahoo, analyse) -> MT5 symbol
 TO_MT5 = {"XAUUSD=X": "XAUUSD", "XAGUSD=X": "XAGUSD", "GC=F": "XAUUSD", "SI=F": "XAGUSD", "EURUSD=X": "EURUSD", "GBPUSD=X": "GBPUSD", "USDJPY=X": "USDJPY",
           "AUDUSD=X": "AUDUSD", "USDCAD=X": "USDCAD", "USDCHF=X": "USDCHF", "BTC-USD": "BTCUSD", "ES=F": "US500",
-          "NQ=F": "NAS100", "YM=F": "US30", "CL=F": "USOIL", "IAU": "XAUUSD", "GLD": "XAUUSD", "GLDM": "XAUUSD",
-          "FXE": "EURUSD", "SLV": "XAGUSD", "SPY": "US500", "QQQ": "NAS100", "DIA": "US30", "USO": "USOIL",
+          "NQ=F": "USTEC", "YM=F": "US30", "CL=F": "USOIL", "IAU": "XAUUSD", "GLD": "XAUUSD", "GLDM": "XAUUSD",
+          "FXE": "EURUSD", "SLV": "XAGUSD", "SPY": "US500", "QQQ": "USTEC", "DIA": "US30", "USO": "USOIL",
           "IBIT": "BTCUSD"}
 MIN_LOT, LOT_STEP = 0.01, 0.01
 
