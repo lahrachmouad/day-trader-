@@ -136,6 +136,17 @@ Deployed: gold pullback (1.5R, 50-hour trend) at the open, EUR/USD EMA cross
 gold Bollinger fade in London. Fixed members were picked after seeing the
 windows, so the journal is the final judge.
 
+Fifth pass: pending-order versions (`--pending`). The ORB rests a STOP order
+at the range edge the moment the range is set; the pullback rests a LIMIT at
+the 20-EMA with a k x ATR stop. On the last 36 sessions: EUR/USD New York open
+ORB pending +0.76R (59 % wins, better than the candle-close +0.44R); gold
+New York afternoon pullback pending +0.46R (kept); gold New York open pullback
+pending +0.07R and London band pending +0.06R (rejected, stay candle-close);
+the EMA cross cannot be a resting order. Deployed as pending: EUR/USD ORB at
+the open (delete if unfilled by 12:00 New York) and gold pullback in the
+afternoon (delete if unfilled by 15:30 New York). The card prints the order
+(`SELL STOP 0.09 lot at 1.08540 | SL | TP`).
+
 It is for the hours the pack's Time Machine does not cover (London,
 the New York afternoon): `python3 feed/session.py GC=F --open 08:00 --name london --write`
 then `trader-signal/signal.py card`. Spot gold is not on Yahoo, so gold is
