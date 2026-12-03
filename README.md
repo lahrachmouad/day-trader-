@@ -122,6 +122,20 @@ stop: 13 wins, 6 losses, +0.36R on the blind 30 sessions, but chosen after
 looking, so a candidate until the journal confirms it. Rule learned: the
 higher the training win rate, the harder the blind fall.
 
+Fourth pass: rolling walk-forward (`--rolling 12`: four blind windows, rules
+re-chosen before each) over six strategy families (ORB, EMA pullback, sweep,
+VWAP pullback, Bollinger mean reversion `band`, EMA cross `cross`) and four
+sessions. Judged by family, blind: GOLD trades best as a PULLBACK at the New
+York open (+0.62R, 10 W / 3 L) and in the New York afternoon (VWAP +0.60R,
+pullback +0.49R), and as MEAN REVERSION in London (+0.44R) and Asia (+0.51R);
+gold breakouts are the weakest family in every session. EUR/USD is thinner
+everywhere: New York afternoon EMA cross +0.37R and ORB +0.36R, New York open
+ORB +0.14R to +0.44R, London nothing. The sweep family rarely fires and loses.
+Deployed: gold pullback (1.5R, 50-hour trend) at the open, EUR/USD EMA cross
+(1.5R, 100-hour trend, 1.5 x ATR stop) and gold pullback in the afternoon,
+gold Bollinger fade in London. Fixed members were picked after seeing the
+windows, so the journal is the final judge.
+
 It is for the hours the pack's Time Machine does not cover (London,
 the New York afternoon): `python3 feed/session.py GC=F --open 08:00 --name london --write`
 then `trader-signal/signal.py card`. Spot gold is not on Yahoo, so gold is

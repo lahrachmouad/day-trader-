@@ -55,6 +55,97 @@ def run(bars, days, open_local, tz, rng, window, hold, rr, trend, minr, maxr, se
     return hist
 
 
+def build_grid(a):
+    if a.grid == "small":
+        return [("orb", rg, rr, tr, mr, 0, False, 0.0) for rg, rr, tr, mr in
+                itertools.product([15], [1.5], [0, 50], [(0, 0), (0.1, 0.4)])]
+    grid = [("orb", rg, rr, tr, mr, dl, be, at) for rg, rr, tr, mr, dl, be, at in
+            itertools.product([15, 30], [1.5, 2.0], [0, 50], [(0, 0), (0.1, 0.4)], [0, 30], [False, True], [0.0, 1.5])]
+    grid += [("pullback", 15, rr, tr, (0, 0), 0, be, 0.0) for rr, tr, be in itertools.product([1.5, 2.0], [50, 100], [False, True])]
+    grid += [("sweep", 15, rr, tr, (0, 0), 0, be, 0.0) for rr, tr, be in itertools.product([1.0, 1.5, 2.0], [0, 50], [False, True])]
+    grid += [("vwap", 15, rr, tr, (0, 0), 0, be, at) for rr, tr, be, at in
+             itertools.product([1.0, 1.5, 2.0], [50, 100], [False, True], [1.0, 1.5])]
+    grid += [("band", 15, rr, tr, (0, 0), 0, False, 0.0) for rr, tr in itertools.product([1.0, 1.5], [0, 50])]
+    grid += [("cross", 15, rr, tr, (0, 0), 0, be, at) for rr, tr, be, at in
+             itertools.product([1.5, 2.0], [50, 100], [False, True], [1.5, 2.0])]
+    if a.grid == "winrate":
+        grid = [("orb", rg, rr, tr, (0, 0), 0, False, at) for rg, rr, tr, at in itertools.product([15, 30], [0.75, 1.0], [0, 50], [1.5, 2.0])]
+        grid += [("sweep", 15, rr, tr, (0, 0), 0, False, 0.0) for rr, tr in itertools.product([0.75, 1.0], [0, 50])]
+        grid += [("vwap", 15, rr, tr, (0, 0), 0, False, at) for rr, tr, at in itertools.product([0.75, 1.0], [50, 100], [1.5, 2.0])]
+    return grid
+
+
+def run_k(bars, days, open_local, tz, window, hold, k):
+    setup, rng, rr, trend, (minr, maxr), dl, be, at = k
+    return run(bars, days, open_local, tz, rng, window, hold, rr, trend, minr, maxr, setup, dl, be, at)
+
+
+def knobs(k):
+    setup, rng, rr, trend, (minr, maxr), dl, be, at = k
+    return (1 if trend else 0) + (1 if minr else 0) + (1 if dl else 0) + (1 if be else 0) + (1 if at else 0)
+
+
+def desc(k):
+    setup, rng, rr, trend, (minr, maxr), dl, be, at = k
+    bits = [setup, "%dm" % rng if setup == "orb" else "", "%.1fR" % rr, ("trend%d" % trend) if trend else "no-trend",
+            ("rng%.0f-%.0f%%" % (100 * minr, 100 * maxr)) if minr else "", ("delay%d" % dl) if dl else "",
+            "breakeven" if be else "", ("atr%.1f" % at) if at else ""]
+    return " ".join(b for b in bits if b)
+
+
+def rolling(a, bars, days, open_local, grid):
+    """Slide a TEST window of a.rolling sessions from session a.train onward; before each window choose the
+    rules on every session before it (penalised), trade the window blind, collect the trades. Also report,
+    per strategy family, the family's best member chosen the same way, so a family can be judged."""
+    n = len(days)
+    windows = []
+    start = a.train
+    while start < n:
+        windows.append((days[:start], days[start:start + a.rolling]))
+        start += a.rolling
+    print("%s %s %s: %d sessions, %d blind windows of %d (rules re-chosen before each)"
+          % (a.symbol, a.open, a.tz, n, len(windows), a.rolling))
+    oos = []
+    picks = []
+    fam_oos = {}
+    for train, test in windows:
+        scored = []
+        for k in grid:
+            h = run_k(bars, train, open_local, a.tz, a.window, a.hold, k)
+            if h["fired"] >= max(4, a.min_trades // 2):
+                scored.append((h["exp_r"] - a.penalty * knobs(k), k, h))
+        if not scored:
+            continue
+        scored.sort(key=lambda x: x[0], reverse=True)
+        best = scored[0][1]
+        ht = run_k(bars, test, open_local, a.tz, a.window, a.hold, best)
+        oos.extend(ht["trades"])
+        picks.append((test[0], test[-1], desc(best), scored[0][2]["exp_r"], ht["fired"], ht["exp_r"]))
+        seen = set()
+        for sc, k, h in scored:
+            if k[0] in seen:
+                continue
+            seen.add(k[0])
+            hf = run_k(bars, test, open_local, a.tz, a.window, a.hold, k)
+            fam_oos.setdefault(k[0], []).extend(hf["trades"])
+    print("\nPer window: what was chosen, what it did blind")
+    for t0, t1, d, etr, n_t, ete in picks:
+        print("  %s..%s  %-40s train %+.2fR -> blind %2d trades %+.2fR" % (t0, t1, d, etr, n_t, ete))
+    def summ(tr):
+        n = len(tr)
+        if not n:
+            return "no trades"
+        w = sum(1 for t in tr if t[6] == "target")
+        l = sum(1 for t in tr if t[6] == "stop")
+        net = sum(t[7] for t in tr)
+        return "%2d trades, %2d W / %2d L, %+.2fR a trade, net %+.1fR" % (n, w, l, net / n, net)
+    print("\nALL blind windows together, selection process as a whole: %s" % summ(oos))
+    print("Per strategy family (its best member re-chosen before each window, traded blind):")
+    for fam, tr in sorted(fam_oos.items(), key=lambda kv: -(sum(t[7] for t in kv[1]) / len(kv[1]) if kv[1] else -9)):
+        print("  %-9s %s" % (fam, summ(tr)))
+    return 0
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser()
     ap.add_argument("symbol")
@@ -65,6 +156,8 @@ def main(argv=None):
     ap.add_argument("--grid", default="full", choices=["full", "small", "winrate"])
     ap.add_argument("--window", type=int, default=120)
     ap.add_argument("--hold", type=int, default=240)
+    ap.add_argument("--rolling", type=int, default=0, help="rolling walk-forward: TEST window of N sessions, sliding; "
+                                                                    "the rules are re-chosen on the sessions before each window")
     ap.add_argument("--penalty", type=float, default=0.06, help="R subtracted per extra rule (trend, range filter, delay, breakeven, ATR stop) when choosing; simpler wins ties")
     a = ap.parse_args(argv)
     bars = S.load_bars(a.symbol)
@@ -72,12 +165,17 @@ def main(argv=None):
     days = [d for d in days if S.day_bars(bars, d)]
     today = days[-1]
     days = days[:-1]  # today is never in the test
-    train, test = days[:a.train], days[a.train:]
     open_local = S.parse_hhmm(a.open)
     if a.grid == "small":
         grid = [("orb", rg, rr, tr, mr, 0, False, 0.0) for rg, rr, tr, mr in
                 itertools.product([15], [1.5], [0, 50], [(0, 0), (0.1, 0.4)])]
     else:
+        grid = None
+    if a.rolling:
+        return rolling(a, bars, days, open_local, build_grid(a))
+    train, test = days[:a.train], days[a.train:]
+    grid = build_grid(a)
+    if False:
         grid = [("orb", rg, rr, tr, mr, dl, be, at) for rg, rr, tr, mr, dl, be, at in
                 itertools.product([15, 30], [1.5, 2.0], [0, 50], [(0, 0), (0.1, 0.4)], [0, 30], [False, True], [0.0, 1.5])]
         grid += [("pullback", 15, rr, tr, (0, 0), 0, be, 0.0) for rr, tr, be in
@@ -86,6 +184,9 @@ def main(argv=None):
                  itertools.product([1.0, 1.5, 2.0], [0, 50], [False, True])]
         grid += [("vwap", 15, rr, tr, (0, 0), 0, be, at) for rr, tr, be, at in
                  itertools.product([1.0, 1.5, 2.0], [50, 100], [False, True], [1.0, 1.5])]
+        grid += [("band", 15, rr, tr, (0, 0), 0, False, 0.0) for rr, tr in itertools.product([1.0, 1.5], [0, 50])]
+        grid += [("cross", 15, rr, tr, (0, 0), 0, be, at) for rr, tr, be, at in
+                 itertools.product([1.5, 2.0], [50, 100], [False, True], [1.5, 2.0])]
     if a.grid == "winrate":   # the high-win-rate corner: small targets, wide stops
         grid = [("orb", rg, rr, tr, (0, 0), 0, False, at) for rg, rr, tr, at in itertools.product([15, 30], [0.75, 1.0], [0, 50], [1.5, 2.0])]
         grid += [("sweep", 15, rr, tr, (0, 0), 0, False, 0.0) for rr, tr in itertools.product([0.75, 1.0], [0, 50])]
@@ -95,21 +196,12 @@ def main(argv=None):
     rows = []
     for setup, rng, rr, trend, (minr, maxr), dl, be, at in grid:
         h = run(bars, train, open_local, a.tz, rng, a.window, a.hold, rr, trend, minr, maxr, setup, dl, be, at)
-        rows.append(((setup, rng, rr, trend, minr, maxr, dl, be, at), h))
+        rows.append(((setup, rng, rr, trend, (minr, maxr), dl, be, at), h))
     ok = [r for r in rows if r[1]["fired"] >= a.min_trades]
-    def knobs(k):
-        setup, rng, rr, trend, minr, maxr, dl, be, at = k
-        return (1 if trend else 0) + (1 if minr else 0) + (1 if dl else 0) + (1 if be else 0) + (1 if at else 0)
     for k, h in ok:
         h["score"] = round(h["exp_r"] - a.penalty * knobs(k), 3)
     ok.sort(key=lambda r: r[1]["score"], reverse=True)
     print("\nTRAIN, top 5 of %d rule sets (min %d trades):" % (len(rows), a.min_trades))
-    def desc(k):
-        setup, rng, rr, trend, minr, maxr, dl, be, at = k
-        bits = [setup, "%dm" % rng if setup == "orb" else "", "%.1fR" % rr, ("trend%d" % trend) if trend else "no-trend",
-                ("rng%.0f-%.0f%%" % (100 * minr, 100 * maxr)) if minr else "", ("delay%d" % dl) if dl else "",
-                "breakeven" if be else "", ("atr%.1f" % at) if at else ""]
-        return " ".join(b for b in bits if b)
     for k, h in ok[:5]:
         print("  %-45s: %2d trades, odds %s, %+.2fR a trade (net %+.1fR), score %+.2f"
               % (desc(k), h["fired"], ("%.0f%%" % (100 * h["odds"])) if h["odds"] is not None else "n/a", h["exp_r"], h["net_r"], h["score"]))
@@ -117,8 +209,7 @@ def main(argv=None):
         print("no rule set reached %d trades on TRAIN" % a.min_trades)
         return 1
     best, hb = ok[0]
-    setup, rng, rr, trend, minr, maxr, dl, be, at = best
-    ht = run(bars, test, open_local, a.tz, rng, a.window, a.hold, rr, trend, minr, maxr, setup, dl, be, at)
+    ht = run_k(bars, test, open_local, a.tz, a.window, a.hold, best)
     h0 = run(bars, test, open_local, a.tz, 15, a.window, a.hold, 1.5, 0, 0, 0)
     print("\nBLIND TEST with the chosen rules (%s):" % desc(best))
     for t in ht["trades"]:

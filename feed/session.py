@@ -423,8 +423,149 @@ def play_vwap(bars_day, open_min, window_min, hold_min, rr, now_min=None, filter
     return out
 
 
+def _stats(vals):
+    n = len(vals)
+    m = sum(vals) / n
+    v = sum((x - m) ** 2 for x in vals) / n
+    return m, v ** 0.5
+
+
+def play_band(bars_day, open_min, window_min, hold_min, rr, now_min=None, filters=None, all_bars=None):
+    """Fifth strategy: mean reversion. Bollinger band (20 bars, 2 standard deviations) on 5-minute closes.
+    In the session window, a bar that CLOSES outside the band and the next bar that closes back inside it
+    is the entry (long after a close under the lower band, short after a close over the upper). Stop = the
+    extreme of the excursion + 0.5 x ATR; target = the 20-bar mean (rr is ignored unless --rr-target is set
+    in filters: then target = rr x risk). Takes only against the 50-hour trend when trend is set (fade with
+    the trend only: long only above the SMA, short only below)."""
+    f = filters or {}
+    if all_bars is None:
+        return {"status": "no data", "range": None}
+    sess = [b for b in bars_day if open_min <= utc(b[0]).hour * 60 + utc(b[0]).minute
+            and (now_min is None or utc(b[0]).hour * 60 + utc(b[0]).minute < now_min)]
+    if not sess:
+        return {"status": "not open yet" if now_min is not None and now_min < open_min else "no data", "range": None}
+    first_ts = sess[0][0]
+    hist = [b for b in all_bars if b[0] < first_ts][-40:]
+    closes = [b[4] for b in hist]
+    prev = hist[-14:] or sess[:3]
+    atr = sum(b[2] - b[3] for b in prev) / float(len(prev))
+    trend = None
+    if f.get("trend"):
+        trend = sma(hourly_closes(all_bars, first_ts), int(f["trend"]))
+    out = {"status": "waiting", "range": None, "plan": None, "outcome": None, "filter": None}
+    outside = None
+    for i, b in enumerate(sess):
+        t, o, h, l, c = b
+        m = utc(t).hour * 60 + utc(t).minute
+        closes.append(c)
+        if m >= open_min + window_min:
+            out["status"] = "expired"
+            return out
+        if len(closes) < 21:
+            continue
+        mean, sd = _stats(closes[-21:-1])
+        up, dn = mean + 2 * sd, mean - 2 * sd
+        if outside is None:
+            if c > up:
+                outside = ("sell", h)
+            elif c < dn:
+                outside = ("buy", l)
+            continue
+        side, ext = outside
+        if side == "sell":
+            ext = max(ext, h)
+            if c > up:
+                outside = (side, ext)
+                continue
+            entry, stop = c, round(ext + 0.5 * atr, 4)
+            if trend is not None and c > trend:
+                out.update(status="filtered", filter="short fade above the trend")
+                return out
+            risk = stop - entry
+            target = round(entry - (f["rr_target"] * risk if f.get("rr_target") else max(entry - mean, 0.5 * risk)), 4)
+        else:
+            ext = min(ext, l)
+            if c < dn:
+                outside = (side, ext)
+                continue
+            entry, stop = c, round(ext - 0.5 * atr, 4)
+            if trend is not None and c < trend:
+                out.update(status="filtered", filter="long fade below the trend")
+                return out
+            risk = entry - stop
+            target = round(entry + (f["rr_target"] * risk if f.get("rr_target") else max(mean - entry, 0.5 * risk)), 4)
+        if risk <= 0:
+            outside = None
+            continue
+        out.update(status="triggered", plan={"side": side, "entry": round(entry, 4), "stop": stop, "target": target,
+                                             "time": utc(t).strftime("%H:%M"), "ts": t})
+        out["outcome"] = simulate(sess[i + 1:], side, entry, stop, target, m, hold_min, bool(f.get("breakeven")))
+        return out
+    if now_min is None:
+        out["status"] = "expired"
+    return out
+
+
+def play_cross(bars_day, open_min, window_min, hold_min, rr, now_min=None, filters=None, all_bars=None):
+    """Sixth strategy: EMA cross trend-following on 5-minute closes, 9 over 21, taken only in the
+    direction of the 50-hour trend. Entry at the close of the crossing bar; stop = 1.5 x ATR (or
+    --stop-atr); target = rr x risk."""
+    f = filters or {}
+    if all_bars is None:
+        return {"status": "no data", "range": None}
+    sess = [b for b in bars_day if open_min <= utc(b[0]).hour * 60 + utc(b[0]).minute
+            and (now_min is None or utc(b[0]).hour * 60 + utc(b[0]).minute < now_min)]
+    if not sess:
+        return {"status": "not open yet" if now_min is not None and now_min < open_min else "no data", "range": None}
+    first_ts = sess[0][0]
+    hist = [b for b in all_bars if b[0] < first_ts][-80:]
+    closes = [b[4] for b in hist]
+    prev = hist[-14:] or sess[:3]
+    atr = sum(b[2] - b[3] for b in prev) / float(len(prev))
+    trend = sma(hourly_closes(all_bars, first_ts), int(f.get("trend") or 50))
+    if trend is None:
+        return {"status": "no data", "range": None}
+    out = {"status": "waiting", "range": None, "plan": None, "outcome": None, "filter": None}
+    k = float(f.get("stop_atr") or 1.5)
+    prev_diff = None
+    for i, b in enumerate(sess):
+        t, o, h, l, c = b
+        m = utc(t).hour * 60 + utc(t).minute
+        closes.append(c)
+        if m >= open_min + window_min:
+            out["status"] = "expired"
+            return out
+        diff = ema(closes[-60:], 9) - ema(closes[-60:], 21)
+        if prev_diff is None:
+            prev_diff = diff
+            continue
+        side = None
+        if prev_diff <= 0 < diff and c > trend:
+            side = "buy"
+        elif prev_diff >= 0 > diff and c < trend:
+            side = "sell"
+        prev_diff = diff
+        if not side:
+            continue
+        entry = c
+        stop = round(entry - k * atr, 4) if side == "buy" else round(entry + k * atr, 4)
+        risk = abs(entry - stop)
+        target = round(entry + rr * risk, 4) if side == "buy" else round(entry - rr * risk, 4)
+        out.update(status="triggered", plan={"side": side, "entry": round(entry, 4), "stop": stop, "target": target,
+                                             "time": utc(t).strftime("%H:%M"), "ts": t})
+        out["outcome"] = simulate(sess[i + 1:], side, entry, stop, target, m, hold_min, bool(f.get("breakeven")))
+        return out
+    if now_min is None:
+        out["status"] = "expired"
+    return out
+
+
 def run_day(bd, open_min, rng_min, window_min, hold_min, rr, now_min, filters, bars):
     setup = (filters or {}).get("setup")
+    if setup == "band":
+        return play_band(bd, open_min, window_min, hold_min, rr, now_min, filters, bars)
+    if setup == "cross":
+        return play_cross(bd, open_min, window_min, hold_min, rr, now_min, filters, bars)
     if setup == "pullback":
         return play_pullback(bd, open_min, window_min, hold_min, rr, now_min, filters, bars)
     if setup == "sweep":
@@ -484,7 +625,7 @@ def main(argv=None):
     ap.add_argument("--min-range", type=float, default=0.0, help="skip if the opening range is under this fraction of the 20-day daily range")
     ap.add_argument("--max-range", type=float, default=0.0, help="skip if the opening range is over this fraction of the 20-day daily range")
     ap.add_argument("--backtest", type=int, default=0, help="list every trade of the last N sessions")
-    ap.add_argument("--setup", default="orb", choices=["orb", "pullback", "sweep", "vwap"],
+    ap.add_argument("--setup", default="orb", choices=["orb", "pullback", "sweep", "vwap", "band", "cross"],
                     help="orb (default), pullback (20-EMA), sweep (fade a sweep of the pre-session range), vwap (VWAP pullback)")
     ap.add_argument("--pool-from", default="00:00", help="sweep: start of the liquidity pool range, HH:MM UTC")
     ap.add_argument("--pool-to", default=None, help="sweep: end of the pool range, HH:MM UTC (default: the session open)")
