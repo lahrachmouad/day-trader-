@@ -110,6 +110,18 @@ GBP/USD, USD/JPY and oil fail blind, London fails blind. The lesson of the
 wider grid: the best training score is mostly luck (EUR/USD train +1.00R,
 blind +0.29R); simpler rule sets degrade less. Rerun weekly as data grows.
 
+Third pass (3 Dec 2026): two more strategies from the "smart money" playbook,
+the pre-session liquidity sweep-and-reverse (`--setup sweep`) and the VWAP
+pullback in the trend (`--setup vwap`), plus a high-win-rate grid (targets
+0.75R to 1R, stops 1.5 to 2 x ATR). The sweep looked best on every training
+set (71 to 78 % wins) and FAILED every blind test (29 to 38 %): the clearest
+overfit of the whole exercise. The high-win-rate grid also failed blind on
+EUR/USD and both London sessions. What held: EUR/USD New York ORB 2R (+0.44R
+blind, 46 % wins); gold New York VWAP pullback with a 1R target and a 2 x ATR
+stop: 13 wins, 6 losses, +0.36R on the blind 30 sessions, but chosen after
+looking, so a candidate until the journal confirms it. Rule learned: the
+higher the training win rate, the harder the blind fall.
+
 It is for the hours the pack's Time Machine does not cover (London,
 the New York afternoon): `python3 feed/session.py GC=F --open 08:00 --name london --write`
 then `trader-signal/signal.py card`. Spot gold is not on Yahoo, so gold is

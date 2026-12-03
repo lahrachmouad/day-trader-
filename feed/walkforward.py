@@ -24,13 +24,17 @@ import session as S  # noqa: E402
 
 def run(bars, days, open_local, tz, rng, window, hold, rr, trend, minr, maxr, setup="orb", delay=0, be=False, atr=0.0):
     f = {"trend": trend or None, "min_range": minr or None, "max_range": maxr or None, "setup": setup,
-         "delay": delay or None, "breakeven": be, "stop_atr": atr or None}
+         "delay": delay or None, "breakeven": be, "stop_atr": atr or None, "pool_from": 0, "pool_to": None}
     hist = {"fired": 0, "target": 0, "stop": 0, "neither": 0, "filtered": 0, "trades": []}
     for d in days:
         bd = S.day_bars(bars, d)
         if not bd:
             continue
-        r = S.run_day(bd, open_local + S.utc_offset_min(d, tz), rng, window, hold, rr, None, f, bars)
+        om = open_local + S.utc_offset_min(d, tz)
+        fl = dict(f)
+        if setup == "sweep":
+            fl["pool_to"] = om
+        r = S.run_day(bd, om, rng, window, hold, rr, None, fl, bars)
         if r["status"] == "filtered":
             hist["filtered"] += 1
         elif r["status"] == "triggered":
@@ -58,7 +62,7 @@ def main(argv=None):
     ap.add_argument("--tz", default="utc", choices=["utc", "ny", "london"])
     ap.add_argument("--train", type=int, default=30, help="sessions to choose the rules on (the rest are blind)")
     ap.add_argument("--min-trades", type=int, default=8)
-    ap.add_argument("--grid", default="full", choices=["full", "small"])
+    ap.add_argument("--grid", default="full", choices=["full", "small", "winrate"])
     ap.add_argument("--window", type=int, default=120)
     ap.add_argument("--hold", type=int, default=240)
     ap.add_argument("--penalty", type=float, default=0.06, help="R subtracted per extra rule (trend, range filter, delay, breakeven, ATR stop) when choosing; simpler wins ties")
@@ -78,6 +82,14 @@ def main(argv=None):
                 itertools.product([15, 30], [1.5, 2.0], [0, 50], [(0, 0), (0.1, 0.4)], [0, 30], [False, True], [0.0, 1.5])]
         grid += [("pullback", 15, rr, tr, (0, 0), 0, be, 0.0) for rr, tr, be in
                  itertools.product([1.5, 2.0], [50, 100], [False, True])]
+        grid += [("sweep", 15, rr, tr, (0, 0), 0, be, 0.0) for rr, tr, be in
+                 itertools.product([1.0, 1.5, 2.0], [0, 50], [False, True])]
+        grid += [("vwap", 15, rr, tr, (0, 0), 0, be, at) for rr, tr, be, at in
+                 itertools.product([1.0, 1.5, 2.0], [50, 100], [False, True], [1.0, 1.5])]
+    if a.grid == "winrate":   # the high-win-rate corner: small targets, wide stops
+        grid = [("orb", rg, rr, tr, (0, 0), 0, False, at) for rg, rr, tr, at in itertools.product([15, 30], [0.75, 1.0], [0, 50], [1.5, 2.0])]
+        grid += [("sweep", 15, rr, tr, (0, 0), 0, False, 0.0) for rr, tr in itertools.product([0.75, 1.0], [0, 50])]
+        grid += [("vwap", 15, rr, tr, (0, 0), 0, False, at) for rr, tr, at in itertools.product([0.75, 1.0], [50, 100], [1.5, 2.0])]
     print("%s %s %s: %d sessions; TRAIN %s..%s (%d), TEST %s..%s (%d, blind)"
           % (a.symbol, a.open, a.tz, len(days), train[0], train[-1], len(train), test[0], test[-1], len(test)))
     rows = []

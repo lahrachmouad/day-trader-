@@ -309,9 +309,128 @@ def play_pullback(bars_day, open_min, window_min, hold_min, rr, now_min=None, fi
     return out
 
 
+def play_sweep(bars_day, open_min, window_min, hold_min, rr, now_min=None, filters=None, all_bars=None):
+    """Third strategy: liquidity sweep and reverse. The 'pool' is the range of the hours before the session
+    (default the Asian session, 00:00 to 07:00 UTC, or --pool-from/--pool-to). In the session window: the
+    first 5-minute bar that trades BEYOND the pool high (low) and then CLOSES back inside it is the sweep;
+    enter short (long) at that close, stop just beyond the sweep's wick, target rr x risk (rr 1 = about
+    the pool middle on a normal day). With trend set, only fade sweeps against the 50-hour trend's side
+    (sweep of the high in a downtrend, of the low in an uptrend)."""
+    f = filters or {}
+    pf, pt = int(f.get("pool_from") or 0), int(f.get("pool_to") or open_min)
+    pool = [b for b in bars_day if pf <= utc(b[0]).hour * 60 + utc(b[0]).minute < pt]
+    if len(pool) < 6:
+        return {"status": "no data", "range": None}
+    hi, lo = max(b[2] for b in pool), min(b[3] for b in pool)
+    mid = round((hi + lo) / 2.0, 4)
+    out = {"status": "waiting", "range": (hi, lo, mid), "plan": None, "outcome": None, "filter": None}
+    if now_min is not None and now_min < open_min:
+        out["status"] = "not open yet"
+        return out
+    trend = None
+    if all_bars is not None and f.get("trend"):
+        hc = hourly_closes(all_bars, pool[-1][0])
+        trend = sma(hc, int(f["trend"]))
+    sess = [b for b in bars_day if open_min <= utc(b[0]).hour * 60 + utc(b[0]).minute
+            and (now_min is None or utc(b[0]).hour * 60 + utc(b[0]).minute < now_min)]
+    buf = (hi - lo) * 0.1
+    for i, b in enumerate(sess):
+        t, o, h, l, c = b
+        m = utc(t).hour * 60 + utc(t).minute
+        if m >= open_min + window_min:
+            out["status"] = "expired"
+            return out
+        side = None
+        if h > hi and c < hi:
+            side, stop = "sell", round(h + buf, 4)
+        elif l < lo and c > lo:
+            side, stop = "buy", round(l - buf, 4)
+        if not side:
+            continue
+        if trend is not None and ((side == "sell" and c > trend) or (side == "buy" and c < trend)):
+            out.update(status="filtered", filter="sweep against the %d-hour trend" % int(f["trend"]))
+            return out
+        entry = c
+        risk = abs(entry - stop)
+        if risk <= 0:
+            continue
+        target = round(entry - rr * risk, 4) if side == "sell" else round(entry + rr * risk, 4)
+        out.update(status="triggered", plan={"side": side, "entry": round(entry, 4), "stop": stop, "target": target,
+                                             "time": utc(t).strftime("%H:%M"), "ts": t})
+        out["outcome"] = simulate(sess[i + 1:], side, entry, stop, target, m, hold_min, bool(f.get("breakeven")))
+        return out
+    if now_min is None:
+        out["status"] = "expired"
+    return out
+
+
+def play_vwap(bars_day, open_min, window_min, hold_min, rr, now_min=None, filters=None, all_bars=None):
+    """Fourth strategy: VWAP pullback in the trend. VWAP from the session open (volume-weighted when the feed
+    has volume, else the running mean of the typical price). Trend = 50-hour SMA. Wait for price to touch
+    VWAP from the trend side, enter on the first bar that closes back on the trend side with a candle in the
+    trend's direction; stop = 1.5 x ATR(14) beyond the entry; target rr x risk."""
+    f = filters or {}
+    if all_bars is None:
+        return {"status": "no data", "range": None}
+    sess = [b for b in bars_day if open_min <= utc(b[0]).hour * 60 + utc(b[0]).minute
+            and (now_min is None or utc(b[0]).hour * 60 + utc(b[0]).minute < now_min)]
+    if not sess:
+        return {"status": "not open yet" if now_min is not None and now_min < open_min else "no data", "range": None}
+    hc = hourly_closes(all_bars, sess[0][0])
+    trend = sma(hc, int(f.get("trend") or 50))
+    if trend is None:
+        return {"status": "no data", "range": None}
+    prev = [b for b in bars_day if b[0] < sess[0][0]][-14:] or sess[:3]
+    atr = sum(b[2] - b[3] for b in prev) / float(len(prev))
+    side = "buy" if sess[0][4] > trend else "sell"
+    out = {"status": "waiting", "range": None, "plan": None, "outcome": None, "filter": None, "trend_sma": round(trend, 4)}
+    cum_pv = cum_v = 0.0
+    touched = False
+    for i, b in enumerate(sess):
+        t, o, h, l, c = b
+        m = utc(t).hour * 60 + utc(t).minute
+        tp = (h + l + c) / 3.0
+        cum_pv += tp
+        cum_v += 1.0
+        vwap = cum_pv / cum_v
+        if m >= open_min + window_min:
+            out["status"] = "expired"
+            return out
+        if i < 3:
+            continue
+        if side == "buy":
+            if l <= vwap:
+                touched = True
+            if touched and c > vwap and c > o and l > vwap - atr:
+                entry, stop = c, round(c - float(f.get("stop_atr") or 1.5) * atr, 4)
+                target = round(entry + rr * (entry - stop), 4)
+                out.update(status="triggered", plan={"side": "buy", "entry": round(entry, 4), "stop": stop, "target": target,
+                                                     "time": utc(t).strftime("%H:%M"), "ts": t})
+                out["outcome"] = simulate(sess[i + 1:], "buy", entry, stop, target, m, hold_min, bool(f.get("breakeven")))
+                return out
+        else:
+            if h >= vwap:
+                touched = True
+            if touched and c < vwap and c < o and h < vwap + atr:
+                entry, stop = c, round(c + float(f.get("stop_atr") or 1.5) * atr, 4)
+                target = round(entry - rr * (stop - entry), 4)
+                out.update(status="triggered", plan={"side": "sell", "entry": round(entry, 4), "stop": stop, "target": target,
+                                                     "time": utc(t).strftime("%H:%M"), "ts": t})
+                out["outcome"] = simulate(sess[i + 1:], "sell", entry, stop, target, m, hold_min, bool(f.get("breakeven")))
+                return out
+    if now_min is None:
+        out["status"] = "expired"
+    return out
+
+
 def run_day(bd, open_min, rng_min, window_min, hold_min, rr, now_min, filters, bars):
-    if (filters or {}).get("setup") == "pullback":
+    setup = (filters or {}).get("setup")
+    if setup == "pullback":
         return play_pullback(bd, open_min, window_min, hold_min, rr, now_min, filters, bars)
+    if setup == "sweep":
+        return play_sweep(bd, open_min, window_min, hold_min, rr, now_min, filters, bars)
+    if setup == "vwap":
+        return play_vwap(bd, open_min, window_min, hold_min, rr, now_min, filters, bars)
     return play(bd, open_min, rng_min, window_min, hold_min, rr, now_min, filters, bars)
 
 
@@ -329,7 +448,11 @@ def replay(bars, open_local, rng_min, window_min, hold_min, rr, exclude_day=None
         if not bd:
             continue
         hist["sessions"] += 1
-        r = run_day(bd, open_local + utc_offset_min(d, tz), rng_min, window_min, hold_min, rr, None, filters, bars)
+        om = open_local + utc_offset_min(d, tz)
+        fl = dict(filters or {})
+        if fl.get("setup") == "sweep" and not fl.get("pool_to"):
+            fl["pool_to"] = om
+        r = run_day(bd, om, rng_min, window_min, hold_min, rr, None, fl, bars)
         if r["status"] == "filtered":
             hist["filtered"] += 1
             hist["trades"].append({"date": d.isoformat(), "status": "filtered", "why": r["filter"]})
@@ -361,7 +484,10 @@ def main(argv=None):
     ap.add_argument("--min-range", type=float, default=0.0, help="skip if the opening range is under this fraction of the 20-day daily range")
     ap.add_argument("--max-range", type=float, default=0.0, help="skip if the opening range is over this fraction of the 20-day daily range")
     ap.add_argument("--backtest", type=int, default=0, help="list every trade of the last N sessions")
-    ap.add_argument("--setup", default="orb", choices=["orb", "pullback"], help="orb (default) or the 20-EMA trend pullback")
+    ap.add_argument("--setup", default="orb", choices=["orb", "pullback", "sweep", "vwap"],
+                    help="orb (default), pullback (20-EMA), sweep (fade a sweep of the pre-session range), vwap (VWAP pullback)")
+    ap.add_argument("--pool-from", default="00:00", help="sweep: start of the liquidity pool range, HH:MM UTC")
+    ap.add_argument("--pool-to", default=None, help="sweep: end of the pool range, HH:MM UTC (default: the session open)")
     ap.add_argument("--delay", type=int, default=0, help="orb: ignore breakouts in the first N minutes after the range")
     ap.add_argument("--breakeven", action="store_true", help="move the stop to the entry once +1R in profit")
     ap.add_argument("--stop-atr", type=float, default=0.0, help="orb: stop = entry -/+ K x ATR(14, 5m) instead of the range mid")
@@ -385,10 +511,14 @@ def main(argv=None):
         last_bar = utc(bars[-1][0])
         age = (now - last_bar).total_seconds() / 60.0
         filters = {"trend": a.trend or None, "min_range": a.min_range or None, "max_range": a.max_range or None,
-                   "setup": a.setup, "delay": a.delay or None, "breakeven": a.breakeven, "stop_atr": a.stop_atr or None}
+                   "setup": a.setup, "delay": a.delay or None, "breakeven": a.breakeven, "stop_atr": a.stop_atr or None,
+                   "pool_from": parse_hhmm(a.pool_from), "pool_to": parse_hhmm(a.pool_to) if a.pool_to else None}
         hist = replay(bars, open_local, a.range, a.window, a.hold, a.rr, exclude_day=today, filters=filters, tz=a.tz,
                       days_back=a.backtest or None)
-        todays = run_day(day_bars(bars, today), open_min, a.range, a.window, a.hold, a.rr, now_min, filters, bars)
+        ft = dict(filters)
+        if ft.get("setup") == "sweep" and not ft.get("pool_to"):
+            ft["pool_to"] = open_min
+        todays = run_day(day_bars(bars, today), open_min, a.range, a.window, a.hold, a.rr, now_min, ft, bars)
     except SessionError as e:
         print("session.py: %s" % e, file=sys.stderr)
         return 2
