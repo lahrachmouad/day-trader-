@@ -11,6 +11,20 @@
             <width>144</width>
         </image>
         <item>
+            <description>Energy stocks eased Friday afternoon with the NYSE Energy Sector Index dropping 0.1% and the State S</description>
+            <guid isPermaLink="false">a1d00bde-40dc-335f-a7a5-eed8d9e38cf5</guid>
+            <link>https://finance.yahoo.com/energy/articles/sector-energy-stocks-edge-lower-185248597.html?.tsrc=rss</link>
+            <pubDate>Fri, 04 Dec 2026 18:52:48 +0000</pubDate>
+            <title>Sector Update: Energy Stocks Edge Lower Friday Afternoon</title>
+        </item>
+        <item>
+            <description>As the Fed prepares for another rate decision, movements in the bond market threaten to complicate its plans.</description>
+            <guid isPermaLink="false">9388e6ec-6cbd-3759-bd78-9327c28e577a</guid>
+            <link>https://www.thestreet.com/fed/the-federal-reserve-has-a-new-problem-brewing-in-the-bond-market?.tsrc=rss</link>
+            <pubDate>Fri, 04 Dec 2026 18:47:00 +0000</pubDate>
+            <title>The Federal Reserve has a new problem brewing in the bond market</title>
+        </item>
+        <item>
             <description>Argent Capital Management, an equity investment firm, released its Q3 2026 investor letter for “Argent SMID Cap Strategy”. The letter can be downloaded here. The portfolio declined 7.24% in the quarter, versus the Russell 2500 Index’s 6.37% decline, underperforming by 87 basis points net of fees. Small and mid-cap stocks reversed earlier gains despite Russell […]</description>
             <guid isPermaLink="false">6391027a-2163-3890-9223-cfcac3986477</guid>
             <link>https://finance.yahoo.com/markets/stocks/articles/argent-exited-fabrinet-fn-despite-172013271.html?.tsrc=rss</link>
@@ -109,13 +123,6 @@
             <title>Victory Capital (VCTR) Rose on Solid Earnings Beat</title>
         </item>
         <item>
-            <description>Argent Capital Management, an equity investment firm, released its Q3 2026 investor letter for “Argent SMID Cap Strategy”. The letter can be downloaded here. The portfolio declined 7.24% in the quarter, versus the Russell 2500 Index’s 6.37% decline, underperforming by 87 basis points net of fees. Small and mid-cap stocks reversed earlier gains despite Russell […]</description>
-            <guid isPermaLink="false">8e6509b4-93b2-3177-abb2-1bad45ff571f</guid>
-            <link>https://finance.yahoo.com/markets/stocks/articles/beat-raise-q2-financial-results-160855951.html?.tsrc=rss</link>
-            <pubDate>Fri, 04 Dec 2026 16:08:55 +0000</pubDate>
-            <title>Beat-and-Raise Q2 Financial Results Drive Twilio’s (TWLO) Outperformance</title>
-        </item>
-        <item>
             <description>Broad Market Indicators Broad-market exchange-traded funds IWM and IVV were lower. Actively tr</description>
             <guid isPermaLink="false">94bf8c97-98c0-3f23-8dbf-e65ae78a1a0d</guid>
             <link>https://finance.yahoo.com/markets/articles/exchange-traded-funds-us-equities-181348197.html?.tsrc=rss</link>
@@ -123,7 +130,7 @@
             <title>Exchange-Traded Funds, US Equities Lower After Midday</title>
         </item>
         <language>en-US</language>
-        <lastBuildDate>Fri, 04 Dec 2026 18:54:51 +0000</lastBuildDate>
+        <lastBuildDate>Fri, 04 Dec 2026 19:11:07 +0000</lastBuildDate>
         <link>http://finance.yahoo.com/q/h?s=CL=F</link>
         <title>Yahoo! Finance: CL=F News</title>
     </channel>
