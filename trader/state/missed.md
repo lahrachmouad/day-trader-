@@ -1,0 +1,1 @@
+2026-12-04 EURUSD ny ORB pending: BUY STOP 1.08400 SL 1.08320 TP 1.08550, 0.11 lot. Fired 15:00 UTC, stop hit ~15:30. Card never reached Mouad (delivery failure), not placed. Would have been -1R. NFP day; filters passed (range 10-40 % ADR, trend up). One trade, no rule change; watch NFP-day ORBs (re-check after 3 of them).

@@ -749,8 +749,9 @@ def main(argv=None):
         if a.backtest:
             for t in hist["trades"]:
                 if t["status"] == "trade":
-                    print("  %s %s %s at %.3f  SL %.3f  TP %.3f  -> %-7s %+.2fR" % (t["date"], t["time"], t["side"].upper(),
-                                                                                    t["entry"], t["stop"], t["target"], t["result"], t["r"]))
+                    d = 5 if t["entry"] < 10 else 2
+                    print("  %s %s %s at %.*f  SL %.*f  TP %.*f  -> %-7s %+.2fR" % (t["date"], t["time"], t["side"].upper(),
+                                                                                    d, t["entry"], d, t["stop"], d, t["target"], t["result"], t["r"]))
                 else:
                     print("  %s skipped: %s" % (t["date"], t["why"]))
         st = todays["status"]
@@ -761,8 +762,9 @@ def main(argv=None):
             print("Status now: FILTERED, %s" % todays["filter"])
         elif st == "triggered":
             pl = todays["plan"]
-            print("TRIGGERED %s UTC: %s at %.3f, stop %.3f (range mid), target %.3f (%.1fR)"
-                  % (pl["time"], pl["side"].upper(), pl["entry"], pl["stop"], pl["target"], a.rr))
+            d = 5 if pl["entry"] < 10 else 2
+            print("TRIGGERED %s UTC: %s at %.*f, stop %.*f, target %.*f (%.1fR)"
+                  % (pl["time"], pl["side"].upper(), d, pl["entry"], d, pl["stop"], d, pl["target"], a.rr))
             if todays.get("outcome") and todays["outcome"]["result"] != "neither":
                 print("  already resolved today: %s first" % todays["outcome"]["result"])
         elif st != "filtered":
