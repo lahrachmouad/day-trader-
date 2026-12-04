@@ -767,7 +767,11 @@ def main(argv=None):
                 print("  already resolved today: %s first" % todays["outcome"]["result"])
         elif st != "filtered":
             print("Status now: %s" % st.upper())
-    if a.write and todays["status"] == "triggered":
+    resolved = (todays["status"] == "triggered" and todays.get("outcome")
+                and todays["outcome"]["result"] != "neither")
+    if a.write and resolved:
+        print("Not written: the plan already resolved (%s first); no card." % todays["outcome"]["result"])
+    if a.write and todays["status"] == "triggered" and not resolved:
         pl = todays["plan"]
         plan = {"symbol": a.symbol, "side": pl["side"], "setup": "orb-%s" % a.name, "date": today.isoformat(),
                 "entry_time": pl["time"] + " UTC", "entry": pl["entry"], "stop": pl["stop"], "target": pl["target"],
@@ -782,7 +786,7 @@ def main(argv=None):
             with open(p, "w", encoding="utf-8") as fh:
                 json.dump(d, fh, indent=2)
         print("Wrote trader/plan.json and trader/timemachine.json. Next: trader-signal/signal.py card --balance 1000 --max-loss 10")
-    return 0 if todays["status"] == "triggered" else 1
+    return 0 if todays["status"] == "triggered" and not resolved else 1
 
 
 if __name__ == "__main__":
