@@ -423,7 +423,7 @@ def render_email(card, session_label=None, note=None):
         steps = ["Open MT5, %s, market %s, volume %.2f." % (card["symbol"], side.lower(), card["lots"]),
                  "Type SL %s and TP %s yourself, then read the ticket back." % (P(card["stop"]), P(card["target"])),
                  "Reply in the Claude chat: in at X. At the end: won / lost / closed at X."]
-    if card.get("basis_needed"):
+    if card["trade"] and card.get("basis_needed"):
         steps.append("Prices are %s (futures). Basis = your Exness %s price now minus %s now; add it to entry, SL and TP."
                      % (card["pack_symbol"], card["symbol"], card["pack_symbol"]))
     why = []
