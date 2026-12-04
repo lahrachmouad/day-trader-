@@ -11,6 +11,20 @@
             <width>144</width>
         </image>
         <item>
+            <description>On $10,000, the yearly fee gap is $15 -- but it isn't the largest difference between the two growth funds.</description>
+            <guid isPermaLink="false">52085063-5b20-3251-a4db-4e94c61b90a9</guid>
+            <link>https://www.fool.com/investing/2026/12/03/vanguard-s-growth-etf-charges-a-fraction-of-invesco-qqq-s-fee-here-s-the-one-i-think-is-the-better-20-year-holding/?.tsrc=rss</link>
+            <pubDate>Fri, 04 Dec 2026 04:17:02 +0000</pubDate>
+            <title>Vanguard's Growth ETF Charges a Fraction of Invesco QQQ's Fee. Here's the One I Think Is the Better 20-Year Holding.</title>
+        </item>
+        <item>
+            <description>Both ETFs are packed with tech stocks, but they pick them in very different ways. One goes by company size. The other follows what the market is rewarding.</description>
+            <guid isPermaLink="false">cbc2ca0d-601f-3679-80f4-4557e9d0d19c</guid>
+            <link>https://www.fool.com/investing/2026/12/03/qqq-vs-spmo-two-different-ways-bet-big-on-tech-right-now/?.tsrc=rss</link>
+            <pubDate>Thu, 03 Dec 2026 19:51:40 +0000</pubDate>
+            <title>QQQ vs. SPMO: Two Different Ways to Bet Big on Tech Right Now</title>
+        </item>
+        <item>
             <description>Broad Market Indicators Broad-market exchange-traded funds IWM and IVV were mixed. Actively tr</description>
             <guid isPermaLink="false">842a9872-add7-37ea-8fc2-25c6946cfe8e</guid>
             <link>https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-us-equities-181419206.html?.tsrc=rss</link>
@@ -53,20 +67,6 @@
             <title>Exchange-Traded Funds, Equity Futures Mixed Pre-Bell Wednesday as Investors Reassess AI Stocks</title>
         </item>
         <item>
-            <description>Nvidia CEO Jensen Huang told lawmakers he doesn’t believe he gave sensitive information to an alleged Chinese spy.</description>
-            <guid isPermaLink="false">59750353-2da6-3e5c-8011-19cf1819819b</guid>
-            <link>https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-gain-on-support-from-revival-in-ai-trade-amd-nvda-tsla-cbrs-in-focus/cNP6pu2R9Y7?.tsrc=rss</link>
-            <pubDate>Tue, 01 Dec 2026 22:54:47 +0000</pubDate>
-            <title>S&amp;P 500, Nasdaq Gain On Support From Revival In AI Trade — AMD, NVDA, TSLA, CBRS In Focus</title>
-        </item>
-        <item>
-            <description>The Invesco QQQ Trust is about 15% off its high. History says that has usually been a good entry point, with one big exception.</description>
-            <guid isPermaLink="false">89c2d889-0f4c-3ad3-968a-1c5016d85ffa</guid>
-            <link>https://www.fool.com/investing/2026/12/01/nasdaq-correction-1-growth-etf-i-d-buy-with-usd1-000-right-now/?.tsrc=rss</link>
-            <pubDate>Tue, 01 Dec 2026 18:47:02 +0000</pubDate>
-            <title>Nasdaq Correction: 1 Growth ETF I'd Buy With $1,000 Right Now</title>
-        </item>
-        <item>
             <description>Investors holding Nasdaq-100 index funds such as the Invesco QQQ ETF have a decent amount of exposure to Space Exploration Technologies stock.</description>
             <guid isPermaLink="false">fee39b61-7913-3901-93d1-709c06151e78</guid>
             <link>https://www.fool.com/investing/2026/12/03/own-a-nasdaq-100-index-fund-heres-how-much-spacex-stock-you-already-have/?.tsrc=rss</link>
@@ -88,11 +88,11 @@
             <title>JEPQ Pays Like a Dividend Fund. Here’s What You Actually Own.</title>
         </item>
         <item>
-            <description>JPMorgan believes Anthropic is likely to join the Nasdaq-100 this month. Here’s what index inclusion would mean for ANT shares.</description>
-            <guid isPermaLink="false">91c93c21-68be-3de4-9c82-7efa3e102066</guid>
-            <link>https://www.barchart.com/story/news/9088772/dear-anthropic-stock-fans-mark-your-calendars-for-december-11?.tsrc=rss</link>
-            <pubDate>Tue, 01 Dec 2026 22:25:51 +0000</pubDate>
-            <title>Dear Anthropic Stock Fans, Mark Your Calendars for December 11</title>
+            <description>Nvidia CEO Jensen Huang acknowledged on Thursday that computers containing the company’s chips are being smuggled.</description>
+            <guid isPermaLink="false">716db637-71eb-3e78-ad0a-9485a79d2cfb</guid>
+            <link>https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-end-higher-as-investors-digest-jensen-huang-s-public-testimony-nvda-coin-ai-tsla-in-focus/cN5ddSUR9Ap?.tsrc=rss</link>
+            <pubDate>Thu, 03 Dec 2026 23:08:27 +0000</pubDate>
+            <title>S&amp;P 500, Nasdaq End Higher As Investors Digest Jensen Huang’s Public Testimony —  NVDA, COIN, AI, TSLA In Focus</title>
         </item>
         <item>
             <description>Alphabet (GOOGL) stock looks attractive heading into 2027, with strong growth and a relatively modest valuation supporting the bull case. Shares of search and cloud services giant Alphabet (GOOGL) have slipped in 2026, underperforming technology peers in the Nasdaq 100 as tracked by the Invesco QQQ Trust (QQQ). The pullback comes as Alphabet reported slower sales growth in its key Google Services segment. However, Google Cloud is emerging as another growth driver, helping the company deliver str</description>
@@ -136,15 +136,8 @@
             <pubDate>Wed, 02 Dec 2026 00:26:08 +0000</pubDate>
             <title>ETFs Pull In $221B in November, Closing In on $2T for the Year</title>
         </item>
-        <item>
-            <description>Tech analyst Dan Ives expects Nvidia Corp. CEO Jensen Huang‘s trip to Washington this week to help clear the cloud over tech stocks and answer questions about the company’s China ties. ‘Moment of Truth’ for Tech In a post on...</description>
-            <guid isPermaLink="false">c17a25d0-1342-357a-809d-fdaee3885231</guid>
-            <link>https://finance.yahoo.com/technology/articles/another-moment-truth-dan-ives-190007681.html?.tsrc=rss</link>
-            <pubDate>Tue, 01 Dec 2026 19:00:07 +0000</pubDate>
-            <title>‘Another Moment of Truth’: Dan Ives Says Nvidia CEO Jensen Huang’s Washington Trip Could Clear the ‘Black Cloud’ Over Tech Stocks</title>
-        </item>
         <language>en-US</language>
-        <lastBuildDate>Thu, 03 Dec 2026 18:56:24 +0000</lastBuildDate>
+        <lastBuildDate>Fri, 04 Dec 2026 08:14:54 +0000</lastBuildDate>
         <link>http://finance.yahoo.com/q/h?s=QQQ</link>
         <title>Yahoo! Finance: QQQ News</title>
     </channel>
