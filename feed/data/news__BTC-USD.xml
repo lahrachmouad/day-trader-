@@ -11,6 +11,13 @@
             <width>144</width>
         </image>
         <item>
+            <description>Financial stocks were lower in Friday afternoon trading, with the NYSE Financial Index shedding 0.2%</description>
+            <guid isPermaLink="false">ba20ce3a-c92c-356b-b21a-66369f68c695</guid>
+            <link>https://finance.yahoo.com/markets/stocks/articles/sector-financial-stocks-decline-afternoon-183142517.html?.tsrc=rss</link>
+            <pubDate>Fri, 04 Dec 2026 18:31:42 +0000</pubDate>
+            <title>Sector Update: Financial Stocks Decline in Afternoon Trading</title>
+        </item>
+        <item>
             <description>Kevin Kelly and his panel of experts weigh in on crypto as encryption concerns sweep the industry.Today's panel includes Plancorp Wealth Management chief investment officer Peter Lazaroff, Laffer Tengler Investments CEO and CIO Nancy Tengler, Annandale Capital founder and chairman George Seay, and Yahoo Finance anchor Julie Hyman.</description>
             <guid isPermaLink="false">f3c82685-5cdf-4b70-920e-b2b4ddedab1e</guid>
             <link>https://finance.yahoo.com/video/crypto-needs-a-full-cryptography-overhaul-within-the-next-5-months-at-best-181937878.html?.tsrc=rss</link>
@@ -130,28 +137,14 @@
             <title>Stock Market Review: Nasdaq Slashes Weekly Gains On Nvidia, OpenAI Reports; Cybersecurity Strong</title>
         </item>
         <item>
-            <description>Bitcoin slumped again Friday on fears that AI advances threaten the encryption underpinning cryptocurrencies, adding to growing uncertainty about the prospects for technology stocks after several volatile weeks of trading. Technology stocks also took a beating in Asian trade on the OpenAI worries, though European indices were broadly higher, with London's FTSE 100 briefly hitting a record by topping 11,000 points for the first time.</description>
-            <guid isPermaLink="false">184c09ab-f9c4-3225-8cb4-e4fe2f4b608b</guid>
-            <link>https://finance.yahoo.com/markets/crypto/articles/most-asian-stocks-build-gains-024809051.html?.tsrc=rss</link>
-            <pubDate>Fri, 04 Dec 2026 16:56:17 +0000</pubDate>
-            <title>Bitcoin slides closer to $50,000 as tech doubts deepen</title>
-        </item>
-        <item>
             <description>Investing.com -- The Reserve Bank of India (RBI) is expected to maintain interest rates at its June monetary policy meeting while adopting a more hawkish tone, according to a new report by Bank of America (BofA) Global Research.</description>
             <guid isPermaLink="false">83ef7356-8c6b-31e9-a107-a4e3e71b5642</guid>
             <link>https://finance.yahoo.com/economy/policy/articles/rupee-under-pressure-rbi-unlikely-190501412.html?.tsrc=rss</link>
             <pubDate>Sun, 31 May 2026 19:05:01 +0000</pubDate>
             <title>Rupee under pressure, but RBI unlikely to rush into rate hikes</title>
         </item>
-        <item>
-            <description>The iShares MSCI Indonesia ETF (NYSEARCA:EIDO) gives U.S. investors a single-ticker route into Southeast Asia’s largest economy, but the trip has been bumpy. Shares trade around $15 after sliding roughly 20% year to date and about 9% over the past year. The ten-year chart is no kinder: the fund is down about 18% over the ... This Indonesian ETF Has A High Yield But Has Notable Risks</description>
-            <guid isPermaLink="false">5af27706-91c8-3428-9988-4fc330ac924d</guid>
-            <link>https://247wallst.com/investing/2026/04/30/this-indonesian-etf-has-a-high-yield-but-has-notable-risks/?.tsrc=rss</link>
-            <pubDate>Thu, 30 Apr 2026 19:05:32 +0000</pubDate>
-            <title>This Indonesian ETF Has A High Yield But Has Notable Risks</title>
-        </item>
         <language>en-US</language>
-        <lastBuildDate>Fri, 04 Dec 2026 18:38:41 +0000</lastBuildDate>
+        <lastBuildDate>Fri, 04 Dec 2026 18:46:02 +0000</lastBuildDate>
         <link>http://finance.yahoo.com/q/h?s=BTC-USD</link>
         <title>Yahoo! Finance: BTC-USD News</title>
     </channel>
