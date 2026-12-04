@@ -441,9 +441,10 @@ def render_email(card, session_label=None, note=None):
     table = "".join("<tr><td style='%s;color:#666;white-space:nowrap'>%s</td><td style='%s'><b>%s</b></td></tr>"
                     % (td, H.escape(k), td, H.escape(str(v))) for k, v in rows)
     html = ("<div style='font-family:-apple-system,Helvetica,Arial,sans-serif;max-width:520px'>"
-            "<div style='background:%s;color:#fff;padding:12px 14px;font-size:20px;font-weight:700'>%s</div>"
+            "<table width='100%%' cellpadding='0' cellspacing='0'><tr><td bgcolor='%s' style='background-color:%s;"
+            "color:#ffffff;padding:12px 14px;font-size:20px;font-weight:700'><font color='#ffffff'>%s</font></td></tr></table>"
             "<table style='border-collapse:collapse;width:100%%'>%s</table>"
-            % (color, H.escape(head), table))
+            % (color, color, H.escape(head), table))
     if steps:
         html += "<h3 style='margin:14px 0 6px;font-size:16px'>What to do</h3><ol style='margin:0;padding-left:20px;font-size:15px'>"
         html += "".join("<li style='margin:4px 0'>%s</li>" % H.escape(x) for x in steps) + "</ol>"
