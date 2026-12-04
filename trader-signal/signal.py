@@ -374,6 +374,104 @@ def render(card):
     return "\n".join(L)
 
 
+def render_email(card, session_label=None, note=None):
+    """Structured HTML email for the card. Returns (subject, html, text)."""
+    import html as H
+    sp = {"digits": 2}
+    try:
+        sp = spec(card["symbol"])
+    except SignalError:
+        pass
+    P = lambda x: fmt_price(x, sp)  # noqa: E731
+    side = "BUY" if card["side"] == "buy" else "SELL"
+    kind = ""
+    if card.get("pending"):
+        kind = " STOP" if "STOP" in str(card["pending"]).upper() else " LIMIT"
+    label = session_label or (card.get("setup") or "manual")
+    odds = ("%.0f %%" % (100 * card["odds"])) if card["odds"] is not None else "n/a"
+    exp = ("%+.2fR" % card["expectancy_r"]) if card.get("expectancy_r") is not None else "n/a"
+    if card["trade"]:
+        head = "SIGNAL %s %s%s %.2f lot" % (card["symbol"], side, kind, card["lots"])
+        subject = "[Trading desk] %s | SL %s | TP %s" % (head, P(card["stop"]), P(card["target"]))
+        color = "#0b6e4f"
+    else:
+        head = "NO TRADE %s" % card["symbol"]
+        subject = "[Trading desk] %s, %s" % (head, label)
+        color = "#8a1c1c"
+    rows = [("Pair", card["symbol"]), ("Direction", side + kind), ("Lot", "%.2f" % card["lots"]),
+            ("Entry", ("%s (place the order at this price)" % P(card["entry"])) if card.get("pending")
+             else ("~%s (market)" % P(card["entry"]))),
+            ("Stop loss", P(card["stop"])), ("Take profit", P(card["target"])),
+            ("Risk / gain", "%s / %s (R:R %.2f after spread)" % (money(card["loss_at_stop"]),
+                                                                    money(card["gain_at_target"]), card["reward_risk"])),
+            ("Odds / expectancy", "%s / %s" % (odds, exp)),
+            ("Session", "%s, %s New York" % (label, card["time_ny"]))]
+    if card.get("pending"):
+        rows.append(("Pending order", card["pending"]))
+    if card.get("flat_by") or card["trade"]:
+        rows.append(("Flat by", "%s New York" % (card.get("flat_by") or "15:55")))
+    if card.get("events_today"):
+        rows.append(("News today (NY)", "; ".join("%s %s" % (e["time"], e["name"]) for e in card["events_today"])))
+    steps = []
+    if card["trade"] and card.get("pending"):
+        steps = ["Open MT5, %s, New order, type: %s%s." % (card["symbol"], side.title(), kind.lower()),
+                 "Price %s, SL %s, TP %s, volume %.2f, in the same ticket." % (P(card["entry"]), P(card["stop"]),
+                                                                           P(card["target"]), card["lots"]),
+                 "Reply in the Claude chat: placed. When it fills: filled at X. At the end: won / lost / closed at X.",
+                 "If not filled by the time in the pending-order line, delete the order."]
+    elif card["trade"]:
+        steps = ["Open MT5, %s, market %s, volume %.2f." % (card["symbol"], side.lower(), card["lots"]),
+                 "Type SL %s and TP %s yourself, then read the ticket back." % (P(card["stop"]), P(card["target"])),
+                 "Reply in the Claude chat: in at X. At the end: won / lost / closed at X."]
+    if card.get("basis_needed"):
+        steps.append("Prices are %s (futures). Basis = your Exness %s price now minus %s now; add it to entry, SL and TP."
+                     % (card["pack_symbol"], card["symbol"], card["pack_symbol"]))
+    why = []
+    if not card["trade"]:
+        why = ["Blocked: " + g for g in card["gates_failed"]]
+        why.append("Plan was: %s entry %s, SL %s, TP %s, R:R %.2f, odds %s" % (side, P(card["entry"]), P(card["stop"]),
+                                                                            P(card["target"]), card["reward_risk"], odds))
+    h = card.get("history") or {}
+    if h.get("fired"):
+        why.append("Replay: %s fires, %s hit target first, %s hit stop first (last 60 sessions, not a prediction)."
+                   % (h.get("fired"), h.get("target"), h.get("stop")))
+    if note:
+        why.append(note)
+    td = "padding:6px 10px;border-bottom:1px solid #e5e5e5;font-size:15px"
+    table = "".join("<tr><td style='%s;color:#666;white-space:nowrap'>%s</td><td style='%s'><b>%s</b></td></tr>"
+                    % (td, H.escape(k), td, H.escape(str(v))) for k, v in rows)
+    html = ("<div style='font-family:-apple-system,Helvetica,Arial,sans-serif;max-width:520px'>"
+            "<div style='background:%s;color:#fff;padding:12px 14px;font-size:20px;font-weight:700'>%s</div>"
+            "<table style='border-collapse:collapse;width:100%%'>%s</table>"
+            % (color, H.escape(head), table))
+    if steps:
+        html += "<h3 style='margin:14px 0 6px;font-size:16px'>What to do</h3><ol style='margin:0;padding-left:20px;font-size:15px'>"
+        html += "".join("<li style='margin:4px 0'>%s</li>" % H.escape(x) for x in steps) + "</ol>"
+    if why:
+        html += "<h3 style='margin:14px 0 6px;font-size:16px'>Why</h3><ul style='margin:0;padding-left:20px;font-size:14px;color:#444'>"
+        html += "".join("<li style='margin:4px 0'>%s</li>" % H.escape(x) for x in why) + "</ul>"
+    html += "<p style='color:#888;font-size:12px;margin-top:14px'>Demo account. Replay statistics, not a prediction. Not financial advice.</p></div>"
+    text = head + "\n" + "\n".join("%s: %s" % (k, v) for k, v in rows)
+    if steps:
+        text += "\n\nWhat to do:\n" + "\n".join("%d. %s" % (i + 1, x) for i, x in enumerate(steps))
+    if why:
+        text += "\n\nWhy:\n" + "\n".join("- " + x for x in why)
+    return subject, html, text
+
+
+def cmd_email(a):
+    import json as J
+    card = read_json(a.card, "card (signal.py card --json > file)")
+    subject, html, text = render_email(card, a.session, a.note)
+    out = {"to": a.to, "subject": subject, "htmlBody": html, "body": text}
+    if a.out:
+        write_json(a.out, out)
+        print("wrote %s: %s" % (a.out, subject))
+    else:
+        print(J.dumps(out, indent=2))
+    return 0
+
+
 # ---------------------------------------------------------------- commands
 
 def _today_cards(doc, today):
@@ -517,6 +615,14 @@ def main(argv=None):
     s.add_argument("--no-write", action="store_true")
     s.add_argument("--json", action="store_true")
     s.set_defaults(fn=cmd_card)
+
+    s = sub.add_parser("email", help="turn a card JSON into a structured email (subject, htmlBody, body)")
+    s.add_argument("--card", default="trader/card.json", help="file written by: signal.py card --json > trader/card.json")
+    s.add_argument("--to", default="lahrachmouad25@gmail.com")
+    s.add_argument("--session", help="label, e.g. 'New York open'")
+    s.add_argument("--note", help="one extra line for the Why section (headline, etc.)")
+    s.add_argument("--out", help="write the JSON here instead of printing")
+    s.set_defaults(fn=cmd_email)
 
     s = sub.add_parser("lots")
     common(s)
