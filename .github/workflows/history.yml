@@ -29,8 +29,12 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: Probe
+        run: |
+          curl -sS -o /tmp/p.bi5 -w "dukascopy HTTP %{http_code}, %{size_download} bytes in %{time_total}s\n" --max-time 20 \
+            -A "Mozilla/5.0" "https://datafeed.dukascopy.com/datafeed/EURUSD/2026/10/03/BID_candles_min_1.bi5" || echo "probe failed"
       - name: Download
-        run: python3 feed/history.py --months "${{ github.event.inputs.months || '6' }}"
+        run: python3 -u feed/history.py --months "${{ github.event.inputs.months || '6' }}"
       - name: Commit
         run: |
           git config user.name "feed-bot"

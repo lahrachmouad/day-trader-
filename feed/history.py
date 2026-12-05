@@ -29,7 +29,7 @@ def fetch_day(sym, day):
     url = URL % (sym, day.year, day.month - 1, day.day)
     req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
     try:
-        with urllib.request.urlopen(req, timeout=40) as r:
+        with urllib.request.urlopen(req, timeout=20) as r:
             raw = r.read()
     except Exception as e:  # weekend, holiday or network
         return [], str(e)[:60]
@@ -80,18 +80,24 @@ def main(argv=None):
     a = ap.parse_args(argv)
     end = dt.datetime.now(dt.timezone.utc).date()
     start = end - dt.timedelta(days=31 * a.months)
+    from concurrent.futures import ThreadPoolExecutor
     for sym in a.symbols:
-        m1 = []
-        missing = 0
+        days = []
         d = start
         while d <= end:
             if d.weekday() < 5 or d.weekday() == 6:  # Sunday evening has bars, Saturday never
-                bars, err = fetch_day(sym, d)
+                days.append(d)
+            d += dt.timedelta(days=1)
+        m1 = []
+        missing = 0
+        with ThreadPoolExecutor(max_workers=8) as ex:
+            for d, (bars, err) in zip(days, ex.map(lambda x: fetch_day(sym, x), days)):
                 if bars:
                     m1.extend(bars)
                 elif d.weekday() < 5:
                     missing += 1
-            d += dt.timedelta(days=1)
+                    print("  %s %s: %s" % (sym, d, err), flush=True)
+        m1.sort()
         bars5 = to_5m(m1)
         p = save(sym, bars5, a.tag)
         print("%s: %d 1-min candles -> %d 5-min bars, %d weekdays missing, saved %s" % (sym, len(m1), len(bars5), missing, p))
