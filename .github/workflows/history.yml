@@ -1,0 +1,42 @@
+name: history
+
+# Six months of 5-minute XAUUSD and EURUSD bars from Dukascopy, for backtests.
+# Manual: Actions > history > Run workflow. Also on push of feed/history.py.
+
+on:
+  workflow_dispatch:
+    inputs:
+      months:
+        description: months of history
+        default: "6"
+  push:
+    branches: [main]
+    paths: ["feed/history.py", ".github/workflows/history.yml"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: feed
+  cancel-in-progress: false
+
+jobs:
+  history:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Download
+        run: python3 feed/history.py --months "${{ github.event.inputs.months || '6' }}"
+      - name: Commit
+        run: |
+          git config user.name "feed-bot"
+          git config user.email "feed-bot@users.noreply.github.com"
+          git add feed/data
+          if git diff --cached --quiet; then echo "nothing new"; exit 0; fi
+          git commit -q -m "history: dukascopy 6mo 5m $(date -u +%Y-%m-%dT%H:%MZ)"
+          git pull --rebase -q origin main || true
+          git push -q origin HEAD:main

@@ -1,0 +1,102 @@
+#!/usr/bin/env python3
+"""Six months of 5-minute bars from Dukascopy's public data feed, saved in the same JSON shape as the
+Yahoo files so feed/session.py can read them (feed/data/<SYMBOL>__6mo__5m.json).
+
+Dukascopy publishes one LZMA-compressed file of 1-minute BID candles per instrument and day:
+    https://datafeed.dukascopy.com/datafeed/XAUUSD/2026/04/01/BID_candles_min_1.bi5
+(the month in the URL is zero-based). Each record is 24 bytes, big-endian:
+    int32 seconds since 00:00 UTC, int32 open, int32 close, int32 low, int32 high, float32 volume
+with prices scaled by 1000 (XAUUSD) or 100000 (EURUSD).
+
+Run from GitHub Actions (the shell here has no internet):  python3 feed/history.py --months 6
+"""
+import argparse
+import datetime as dt
+import json
+import lzma
+import os
+import struct
+import sys
+import urllib.request
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+OUT = os.path.join(HERE, "data")
+SCALE = {"XAUUSD": 1000.0, "EURUSD": 100000.0, "GBPUSD": 100000.0, "XAGUSD": 1000.0}
+URL = "https://datafeed.dukascopy.com/datafeed/%s/%04d/%02d/%02d/BID_candles_min_1.bi5"
+
+
+def fetch_day(sym, day):
+    url = URL % (sym, day.year, day.month - 1, day.day)
+    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+    try:
+        with urllib.request.urlopen(req, timeout=40) as r:
+            raw = r.read()
+    except Exception as e:  # weekend, holiday or network
+        return [], str(e)[:60]
+    if not raw:
+        return [], "empty"
+    data = lzma.decompress(raw)
+    base = int(dt.datetime(day.year, day.month, day.day, tzinfo=dt.timezone.utc).timestamp())
+    scale = SCALE[sym]
+    out = []
+    for i in range(0, len(data) - 23, 24):
+        t, o, c, lo, hi, v = struct.unpack(">iiiiif", data[i:i + 24])
+        out.append((base + t, o / scale, hi / scale, lo / scale, c / scale))
+    return out, ""
+
+
+def to_5m(m1):
+    bars = {}
+    for t, o, h, l, c in m1:
+        k = t - t % 300
+        b = bars.get(k)
+        if b is None:
+            bars[k] = [o, h, l, c]
+        else:
+            b[1] = max(b[1], h)
+            b[2] = min(b[2], l)
+            b[3] = c
+    return [(k,) + tuple(bars[k]) for k in sorted(bars)]
+
+
+def save(sym, bars, tag):
+    doc = {"chart": {"result": [{"meta": {"symbol": sym, "source": "dukascopy BID 1-minute candles, 5-minute bars"},
+                                 "timestamp": [b[0] for b in bars],
+                                 "indicators": {"quote": [{"open": [b[1] for b in bars], "high": [b[2] for b in bars],
+                                                           "low": [b[3] for b in bars], "close": [b[4] for b in bars]}]}}],
+                     "error": None}}
+    os.makedirs(OUT, exist_ok=True)
+    p = os.path.join(OUT, "%s__%s__5m.json" % (sym, tag))
+    with open(p, "w", encoding="utf-8") as fh:
+        json.dump(doc, fh, separators=(",", ":"))
+    return p
+
+
+def main(argv=None):
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--symbols", nargs="+", default=["XAUUSD", "EURUSD"])
+    ap.add_argument("--months", type=int, default=6)
+    ap.add_argument("--tag", default="6mo")
+    a = ap.parse_args(argv)
+    end = dt.datetime.now(dt.timezone.utc).date()
+    start = end - dt.timedelta(days=31 * a.months)
+    for sym in a.symbols:
+        m1 = []
+        missing = 0
+        d = start
+        while d <= end:
+            if d.weekday() < 5 or d.weekday() == 6:  # Sunday evening has bars, Saturday never
+                bars, err = fetch_day(sym, d)
+                if bars:
+                    m1.extend(bars)
+                elif d.weekday() < 5:
+                    missing += 1
+            d += dt.timedelta(days=1)
+        bars5 = to_5m(m1)
+        p = save(sym, bars5, a.tag)
+        print("%s: %d 1-min candles -> %d 5-min bars, %d weekdays missing, saved %s" % (sym, len(m1), len(bars5), missing, p))
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

@@ -36,7 +36,7 @@ class SessionError(Exception):
 
 def load_bars(sym):
     bars = {}
-    for win in ("60d", "5d", "1d"):
+    for win in ("6mo", "60d", "5d", "1d"):
         p = os.path.join(DATA, "%s__%s__5m.json" % (sym.replace("/", "_"), win))
         if not os.path.exists(p):
             continue
