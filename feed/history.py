@@ -17,6 +17,8 @@ import lzma
 import os
 import struct
 import sys
+import time
+import urllib.error
 import urllib.request
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -28,11 +30,22 @@ URL = "https://datafeed.dukascopy.com/datafeed/%s/%04d/%02d/%02d/BID_candles_min
 def fetch_day(sym, day):
     url = URL % (sym, day.year, day.month - 1, day.day)
     req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
-    try:
-        with urllib.request.urlopen(req, timeout=20) as r:
-            raw = r.read()
-    except Exception as e:  # weekend, holiday or network
-        return [], str(e)[:60]
+    raw, err = None, ""
+    for attempt in range(6):
+        try:
+            with urllib.request.urlopen(req, timeout=20) as r:
+                raw = r.read()
+            break
+        except urllib.error.HTTPError as e:
+            err = "HTTP %s" % e.code
+            if e.code == 404:
+                break
+            time.sleep(2 * (attempt + 1))
+        except Exception as e:  # network
+            err = str(e)[:60]
+            time.sleep(2 * (attempt + 1))
+    if raw is None:
+        return [], err
     if not raw:
         return [], "empty"
     data = lzma.decompress(raw)
@@ -43,6 +56,15 @@ def fetch_day(sym, day):
         t, o, c, lo, hi, v = struct.unpack(">iiiiif", data[i:i + 24])
         out.append((base + t, o / scale, hi / scale, lo / scale, c / scale))
     return out, ""
+
+
+def load_existing(sym, tag):
+    p = os.path.join(OUT, "%s__%s__5m.json" % (sym, tag))
+    if not os.path.exists(p):
+        return []
+    r = json.load(open(p, encoding="utf-8"))["chart"]["result"][0]
+    q = r["indicators"]["quote"][0]
+    return [(t, q["open"][i], q["high"][i], q["low"][i], q["close"][i]) for i, t in enumerate(r["timestamp"])]
 
 
 def to_5m(m1):
@@ -80,7 +102,6 @@ def main(argv=None):
     a = ap.parse_args(argv)
     end = dt.datetime.now(dt.timezone.utc).date()
     start = end - dt.timedelta(days=31 * a.months)
-    from concurrent.futures import ThreadPoolExecutor
     for sym in a.symbols:
         days = []
         d = start
@@ -88,17 +109,21 @@ def main(argv=None):
             if d.weekday() < 5 or d.weekday() == 6:  # Sunday evening has bars, Saturday never
                 days.append(d)
             d += dt.timedelta(days=1)
+        have = load_existing(sym, a.tag)
+        done_days = {dt.datetime.fromtimestamp(b[0], dt.timezone.utc).date() for b in have}
         m1 = []
         missing = 0
-        with ThreadPoolExecutor(max_workers=8) as ex:
-            for d, (bars, err) in zip(days, ex.map(lambda x: fetch_day(sym, x), days)):
-                if bars:
-                    m1.extend(bars)
-                elif d.weekday() < 5:
-                    missing += 1
-                    print("  %s %s: %s" % (sym, d, err), flush=True)
-        m1.sort()
-        bars5 = to_5m(m1)
+        for d in days:
+            if d in done_days:
+                continue
+            bars, err = fetch_day(sym, d)
+            time.sleep(0.7)
+            if bars:
+                m1.extend(bars)
+            elif d.weekday() < 5:
+                missing += 1
+                print("  %s %s: %s" % (sym, d, err), flush=True)
+        bars5 = sorted({b[0]: b for b in have + to_5m(sorted(m1))}.values())
         p = save(sym, bars5, a.tag)
         print("%s: %d 1-min candles -> %d 5-min bars, %d weekdays missing, saved %s" % (sym, len(m1), len(bars5), missing, p))
     return 0
