@@ -1,0 +1,34 @@
+{
+ "started": "2026-12-06",
+ "account": 10000.0,
+ "risk_pct": 0.5,
+ "phase": 1,
+ "rules": {
+  "phase1_target": 0.1,
+  "phase2_target": 0.05,
+  "daily_loss": 0.05,
+  "max_loss": 0.1,
+  "min_days": 4,
+  "max_trades_day": 3,
+  "stop_day_after_r": -2.0
+ },
+ "trades": [
+  {
+   "date": "2026-12-04",
+   "pair": "EURUSD",
+   "strategy": "NY-open ORB",
+   "side": "buy",
+   "entry": 1.084,
+   "sl": 1.0832,
+   "tp": 1.0855,
+   "exit": null,
+   "result": "loss",
+   "r": -1.0,
+   "pnl": -50.0,
+   "phase": 1,
+   "note": "card never delivered, not placed; counted so the log is complete",
+   "warnings": []
+  }
+ ],
+ "phases": []
+}
