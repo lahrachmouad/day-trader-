@@ -11,6 +11,13 @@
             <width>144</width>
         </image>
         <item>
+            <description>Markets expect the Federal Reserve to raise benchmark rates by at least 25 basis points this week.</description>
+            <guid isPermaLink="false">8fddd07a-616f-37f9-a46f-5ff6fd94bb8e</guid>
+            <link>https://stocktwits.com/news-articles/markets/equity/sofi-stock-dips-overnight-on-rate-hike-fears-crypto-jitters-retail-sees-10-soon/cN5WaVZR9tH?.tsrc=rss</link>
+            <pubDate>Mon, 07 Dec 2026 08:29:28 +0000</pubDate>
+            <title>SOFI Stock Dips Overnight On Rate Hike Fears, Crypto Jitters: Retail Sees $10 Soon</title>
+        </item>
+        <item>
             <description>Asian stocks mostly fell Monday as investors struggled to recover last week's hefty losses that were sparked by renewed AI worries, while bitcoin bounced after an eye-watering drop in recent days fuelled by security fears.Bitcoin staged a comeback by climbing more than seven percent to around $48,200, a day after sinking to as low as $40,875 on Sunday amid fears that AI threatens the encryption underpinning cryptocurrencies.</description>
             <guid isPermaLink="false">f5ca8419-7332-3dc2-8029-32cacb33b64c</guid>
             <link>https://finance.yahoo.com/markets/stocks/articles/stocks-drop-traders-struggle-recover-031250372.html?.tsrc=rss</link>
@@ -143,15 +150,8 @@
             <pubDate>Mon, 07 Dec 2026 01:02:11 +0000</pubDate>
             <title>VARA Kept Its IREN Bet. Can the Bitcoin Miner’s AI Cloud Pivot Pay Off?</title>
         </item>
-        <item>
-            <description>Investing.com-- Bitcoin rose on Monday, recovering ground after heightened fears of an AI-led undermining of cryptographic security pushed the coin to a near three-year low.</description>
-            <guid isPermaLink="false">0bcdbe82-ee96-3d67-b91c-4a8364228b5c</guid>
-            <link>https://finance.yahoo.com/markets/crypto/articles/bitcoin-rises-46-5k-encryption-005635596.html?.tsrc=rss</link>
-            <pubDate>Mon, 07 Dec 2026 00:56:35 +0000</pubDate>
-            <title>Bitcoin rises to $47.8k after AI, encryption fears spark crypto crash</title>
-        </item>
         <language>en-US</language>
-        <lastBuildDate>Mon, 07 Dec 2026 08:36:35 +0000</lastBuildDate>
+        <lastBuildDate>Mon, 07 Dec 2026 08:45:42 +0000</lastBuildDate>
         <link>http://finance.yahoo.com/q/h?s=BTC-USD</link>
         <title>Yahoo! Finance: BTC-USD News</title>
     </channel>
