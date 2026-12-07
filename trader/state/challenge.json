@@ -44,6 +44,22 @@
    "phase": 1,
    "note": "EXECUTION ERROR: SL/TP typed from GC=F prices without the basis; TP above the sell entry, position closed instantly (-0.92 USD). Card itself was valid.",
    "warnings": []
+  },
+  {
+   "date": "2026-12-07",
+   "pair": "XAUUSD",
+   "strategy": "London band",
+   "side": "sell",
+   "entry": 3792.684,
+   "sl": 3799.69,
+   "tp": 3779.0,
+   "exit": null,
+   "result": "win",
+   "r": 1.95,
+   "pnl": 97.5,
+   "phase": 1,
+   "note": "re-entry after the basis error; TP hit 09:49, real +82.10 USD at 0.06 lot",
+   "warnings": []
   }
  ],
  "phases": []
