@@ -28,6 +28,22 @@
    "phase": 1,
    "note": "card never delivered, not placed; counted so the log is complete",
    "warnings": []
+  },
+  {
+   "date": "2026-12-07",
+   "pair": "XAUUSD",
+   "strategy": "London band",
+   "side": "sell",
+   "entry": 3796.847,
+   "sl": 3803.86,
+   "tp": 3778.82,
+   "exit": 3797.0,
+   "result": "flat",
+   "r": -0.02,
+   "pnl": -1.0,
+   "phase": 1,
+   "note": "EXECUTION ERROR: SL/TP typed from GC=F prices without the basis; TP above the sell entry, position closed instantly (-0.92 USD). Card itself was valid.",
+   "warnings": []
   }
  ],
  "phases": []

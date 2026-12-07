@@ -388,20 +388,39 @@ def render_email(card, session_label=None, note=None):
     if card.get("pending"):
         kind = " STOP" if "STOP" in str(card["pending"]).upper() else " LIMIT"
     label = session_label or (card.get("setup") or "manual")
+    d_sl = abs(card["entry"] - card["stop"])
+    d_tp = abs(card["target"] - card["entry"])
+    sl_sign = "+" if card["side"] == "sell" else "-"
+    tp_sign = "-" if card["side"] == "sell" else "+"
     odds = ("%.0f %%" % (100 * card["odds"])) if card["odds"] is not None else "n/a"
     exp = ("%+.2fR" % card["expectancy_r"]) if card.get("expectancy_r") is not None else "n/a"
     if card["trade"]:
         head = "SIGNAL %s %s%s %.2f lot" % (card["symbol"], side, kind, card["lots"])
-        subject = "[Trading desk] %s | SL %s | TP %s" % (head, P(card["stop"]), P(card["target"]))
+        if card.get("basis_needed"):
+            subject = "[Trading desk] %s | SL entry%s%s | TP entry%s%s" % (head, sl_sign, P(d_sl), tp_sign, P(d_tp))
+        else:
+            subject = "[Trading desk] %s | SL %s | TP %s" % (head, P(card["stop"]), P(card["target"]))
         color = "#0b6e4f"
     else:
         head = "NO TRADE %s" % card["symbol"]
         subject = "[Trading desk] %s, %s" % (head, label)
         color = "#8a1c1c"
+    d_sl = abs(card["entry"] - card["stop"])
+    d_tp = abs(card["target"] - card["entry"])
+    sl_sign = "+" if card["side"] == "sell" else "-"
+    tp_sign = "-" if card["side"] == "sell" else "+"
+    if card.get("basis_needed"):
+        # analysis prices are futures (GC=F); the broker's spot is lower, so give distances from the fill
+        entry_txt = ("limit order %s below/above your current price: use the distances" % P(card["entry"])) if card.get("pending") \
+            else "MARKET, at your Exness price (not %s, that is the futures price)" % P(card["entry"])
+        sl_txt = "your entry %s %s  (e.g. %s on futures)" % (sl_sign, P(d_sl), P(card["stop"]))
+        tp_txt = "your entry %s %s  (e.g. %s on futures)" % (tp_sign, P(d_tp), P(card["target"]))
+    else:
+        entry_txt = ("%s (place the order at this price)" % P(card["entry"])) if card.get("pending") \
+            else ("~%s (market)" % P(card["entry"]))
+        sl_txt, tp_txt = P(card["stop"]), P(card["target"])
     rows = [("Pair", card["symbol"]), ("Direction", side + kind), ("Lot", "%.2f" % card["lots"]),
-            ("Entry", ("%s (place the order at this price)" % P(card["entry"])) if card.get("pending")
-             else ("~%s (market)" % P(card["entry"]))),
-            ("Stop loss", P(card["stop"])), ("Take profit", P(card["target"])),
+            ("Entry", entry_txt), ("Stop loss", sl_txt), ("Take profit", tp_txt),
             ("Risk / gain", "%s / %s (R:R %.2f after spread)" % (money(card["loss_at_stop"]),
                                                                     money(card["gain_at_target"]), card["reward_risk"])),
             ("Odds / expectancy", "%s / %s" % (odds, exp)),
@@ -424,8 +443,13 @@ def render_email(card, session_label=None, note=None):
                  "Type SL %s and TP %s yourself, then read the ticket back." % (P(card["stop"]), P(card["target"])),
                  "Reply in the Claude chat: in at X. At the end: won / lost / closed at X."]
     if card["trade"] and card.get("basis_needed"):
-        steps.append("Prices are %s (futures). Basis = your Exness %s price now minus %s now; add it to entry, SL and TP."
-                     % (card["pack_symbol"], card["symbol"], card["pack_symbol"]))
+        steps = [("Open MT5, %s, market %s, volume %.2f. Note your fill price E." % (card["symbol"], side.lower(), card["lots"]))
+                 if not card.get("pending") else
+                 ("Open MT5, %s, %s%s, volume %.2f, at your current price shifted like the futures plan; note the order price E."
+                  % (card["symbol"], side.title(), kind.lower(), card["lots"])),
+                 "Type SL = E %s %s and TP = E %s %s yourself (distances, not the futures prices), then read the ticket back."
+                 % (sl_sign, P(d_sl), tp_sign, P(d_tp)),
+                 "Reply in the Claude chat: in at E. At the end: won / lost / closed at X."]
     why = []
     if not card["trade"]:
         why = ["Blocked: " + g for g in card["gates_failed"]]
