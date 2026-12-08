@@ -60,7 +60,32 @@
    "phase": 1,
    "note": "re-entry after the basis error; TP hit 09:49, real +82.10 USD at 0.06 lot",
    "warnings": []
+  },
+  {
+   "date": "2026-12-08",
+   "pair": "EURUSD",
+   "strategy": "NY-open ORB",
+   "side": "buy",
+   "entry": 1.087,
+   "sl": 1.0862,
+   "tp": 1.0886,
+   "exit": null,
+   "result": "loss",
+   "r": -1.0,
+   "pnl": -50.0,
+   "phase": 1,
+   "note": "buy stop filled ~16:10, stopped 18:28, real -44 USD",
+   "warnings": []
   }
  ],
- "phases": []
+ "phases": [],
+ "missed": [
+  {
+   "date": "2026-12-08",
+   "pair": "XAUUSD",
+   "strategy": "NY-open pullback",
+   "why": "card arrived 23 min late, not taken",
+   "would_have": "loss -1R"
+  }
+ ]
 }
