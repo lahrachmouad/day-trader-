@@ -76,6 +76,22 @@
    "phase": 1,
    "note": "buy stop filled ~16:10, stopped 18:28, real -44 USD",
    "warnings": []
+  },
+  {
+   "date": "2026-12-08",
+   "pair": "XAUUSD",
+   "strategy": "NY-afternoon pullback",
+   "side": "buy",
+   "entry": 3772.119,
+   "sl": 3767.2,
+   "tp": 3778.5,
+   "exit": null,
+   "result": "loss",
+   "r": -1.0,
+   "pnl": -50.0,
+   "phase": 1,
+   "note": "stopped within minutes, real -49.19 USD",
+   "warnings": []
   }
  ],
  "phases": [],
