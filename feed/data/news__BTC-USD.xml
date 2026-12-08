@@ -11,6 +11,20 @@
             <width>144</width>
         </image>
         <item>
+            <description>One of the four largest long liquidation events in Bitcoin's history came during the latest slide in the crypto market.</description>
+            <guid isPermaLink="false">461c9f09-031f-3c82-8239-3dbb9cc8a777</guid>
+            <link>https://stocktwits.com/news-articles/markets/cryptocurrency/bitcoin-5b-selloff-record-liquidations-history/cN500DuR9uD?.tsrc=rss</link>
+            <pubDate>Tue, 08 Dec 2026 07:57:49 +0000</pubDate>
+            <title>Bitcoin's $5B Long-Term Holder Sell-Off Coincides With One Of History's Biggest Liquidation Events</title>
+        </item>
+        <item>
+            <description>Bitcoin traders remain on edge following a bruising selloff amid concerns over AI and quantum computing threats to encryption. OKX's Gracie Lin remains optimistic about Bitcoin's medium-term outlook, while QuSecure CEO Rebecca Krauthamer warns that AI-driven security threats are accelerating.</description>
+            <guid isPermaLink="false">622b2432-d10e-3210-afba-7ef8d1b9e285</guid>
+            <link>https://finance.yahoo.com/video/crypto-survive-ai-quantum-computing-072243069.html?.tsrc=rss</link>
+            <pubDate>Tue, 08 Dec 2026 07:22:43 +0000</pubDate>
+            <title>Can Crypto Survive the AI and Quantum Computing Threat?</title>
+        </item>
+        <item>
             <description>Investor Kevin O’Leary on Monday predicted 2027 could mark a “turning point” for cryptocurrency where blockchain utility would matter more than speculative assets. Speculative Crypto Different From ‘Enterprise Software’ In a Dec. 4 clip from the ITM Trading Podcast shared...</description>
             <guid isPermaLink="false">bdb793d1-7fb0-303d-a698-78729d84e2b6</guid>
             <link>https://www.benzinga.com/markets/prediction-markets/26/12/63942123/kevin-oleary-forecasts-a-2027-crypto-turning-point-driven-by-blockchain-utility?utm_source=yahooFinance&amp;utm_campaign=partner_feed&amp;utm_medium=referral&amp;.tsrc=rss</link>
@@ -32,7 +46,7 @@
             <title>Why Did Bitcoin Fall Harder Than Ethereum on Quantum Fears? Tom Lee Explains</title>
         </item>
         <item>
-            <description>Investing.com-- Bitcoin fell slightly on Tuesday as a rebound from recent losses lost steam, with focus on a proposal to upgrade the Bitcoin network with post-quantum cryptographic security.</description>
+            <description>Investing.com-- Bitcoin fell on Tuesday as a rebound from recent losses lost steam, with focus on a proposal to upgrade the Bitcoin network with post-quantum cryptographic security.</description>
             <guid isPermaLink="false">4d3147ab-eb10-3001-83c5-1f7a9a668547</guid>
             <link>https://finance.yahoo.com/markets/crypto/articles/bitcoin-rebound-stalls-47k-encryption-034522719.html?.tsrc=rss</link>
             <pubDate>Tue, 08 Dec 2026 03:45:22 +0000</pubDate>
@@ -129,15 +143,8 @@
             <pubDate>Mon, 07 Dec 2026 22:14:56 +0000</pubDate>
             <title>Robert Kiyosaki Welcomes the Crypto Shield but Sticks With Gold and Oil</title>
         </item>
-        <item>
-            <description>Wall Street is on track for its biggest year ever for exchange-traded funds, but Bitcoin funds are heading the other way.</description>
-            <guid isPermaLink="false">fdf2a07a-fd9c-38a5-846f-58ccb119d9d3</guid>
-            <link>https://www.thestreet.com/crypto/markets/bitcoin-leaves-wall-streets-2-trillion-party-early?.tsrc=rss</link>
-            <pubDate>Mon, 07 Dec 2026 22:00:00 +0000</pubDate>
-            <title>Bitcoin leaves Wall Street's $2 trillion party early</title>
-        </item>
         <language>en-US</language>
-        <lastBuildDate>Tue, 08 Dec 2026 06:47:39 +0000</lastBuildDate>
+        <lastBuildDate>Tue, 08 Dec 2026 08:24:58 +0000</lastBuildDate>
         <link>http://finance.yahoo.com/q/h?s=BTC-USD</link>
         <title>Yahoo! Finance: BTC-USD News</title>
     </channel>
