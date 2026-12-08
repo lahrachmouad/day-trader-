@@ -11,6 +11,20 @@
             <width>144</width>
         </image>
         <item>
+            <description>Investors weighed the upcoming Fed meeting along with jitters in the AI trade.</description>
+            <guid isPermaLink="false">1753b636-89f4-4449-950a-b5c45333a3ef</guid>
+            <link>https://finance.yahoo.com/markets/live/stock-market-today-tuesday-dec-8-dow-sp-500-nasdaq-091431911.html?.tsrc=rss</link>
+            <pubDate>Tue, 08 Dec 2026 09:14:31 +0000</pubDate>
+            <title>Stock market today: Dow, S&amp;P 500, Nasdaq futures creep higher as chip stocks recover, Fed meeting looms</title>
+        </item>
+        <item>
+            <description>Peter Schiff expects more selling from Bitcoin ETFs and more forced liquidations of leveraged positions.</description>
+            <guid isPermaLink="false">f844ea6d-f7f0-3b43-958c-e7b8ba9124a9</guid>
+            <link>https://stocktwits.com/news-articles/markets/cryptocurrency/peter-schiff-calls-bitcoin-tokenized-nothing-at-47-k-says-investors-should-keep-selling/cN50SSyR9uC?.tsrc=rss</link>
+            <pubDate>Tue, 08 Dec 2026 08:58:00 +0000</pubDate>
+            <title>Peter Schiff Calls Bitcoin 'Tokenized Nothing' At $47K — Says Investors Should Keep Selling</title>
+        </item>
+        <item>
             <description>Bitcoin bottom signals build as price falls below realized price, but the drop is shallower than in past cycles.</description>
             <guid isPermaLink="false">d01f9160-153d-3241-9809-a4be65867886</guid>
             <link>https://beincrypto.com/bitcoin-bottom-three-signals-cycle/?.tsrc=rss</link>
@@ -129,22 +143,8 @@
             <pubDate>Mon, 07 Dec 2026 22:44:16 +0000</pubDate>
             <title>Chamath’s Top Pair Trade Is “Short Crypto.” Coinbase’s CEO Pushes Back. Who’s Right?</title>
         </item>
-        <item>
-            <description>An early miner could move more than $1 billion in Bitcoin, according to Galaxy, as separate research shows only 9.7% of recently reactivated dormant coins reached identified cryptocurrency exchange wallets.</description>
-            <guid isPermaLink="false">2f0bdb47-8ee1-319b-aca7-8e71a39da440</guid>
-            <link>https://decrypt.co/384774/bitcoin-og-craig-wright-fraud-moves-714-million-dormant-btc?.tsrc=rss</link>
-            <pubDate>Mon, 07 Dec 2026 22:31:03 +0000</pubDate>
-            <title>Bitcoin OG Who Called Craig Wright a Fraud Moves $714 Million as Dormant BTC Awakens</title>
-        </item>
-        <item>
-            <description>Bitcoin and Ethereum are both rising on Monday. Why it’s probably a dead cat bounce.</description>
-            <guid isPermaLink="false">63ee40fe-570b-3c59-b247-a797dcc27f4f</guid>
-            <link>https://finance.yahoo.com/m/63ee40fe-570b-3c59-b247-a797dcc27f4f/3-reasons-bitcoin%E2%80%99s-rise.html?.tsrc=rss</link>
-            <pubDate>Mon, 07 Dec 2026 22:23:00 +0000</pubDate>
-            <title>3 Reasons Bitcoin’s Rise Doesn’t Mean the Crypto Pain Is Over</title>
-        </item>
         <language>en-US</language>
-        <lastBuildDate>Tue, 08 Dec 2026 09:07:13 +0000</lastBuildDate>
+        <lastBuildDate>Tue, 08 Dec 2026 09:25:44 +0000</lastBuildDate>
         <link>http://finance.yahoo.com/q/h?s=BTC-USD</link>
         <title>Yahoo! Finance: BTC-USD News</title>
     </channel>
