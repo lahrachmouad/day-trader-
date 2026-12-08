@@ -11,6 +11,13 @@
             <width>144</width>
         </image>
         <item>
+            <description>Investing.com -- One fund dominates. SPDR Gold Shares (GLD) holds about $125.3B in market cap, more than twice the next fund. iShares Gold Trust (IAU) comes second at $55.9B. Both track physical gold, so their returns are almost identical. The real differences are cost and size.</description>
+            <guid isPermaLink="false">e11af5f2-cc39-3d9e-99ce-ad2e0ea63759</guid>
+            <link>https://finance.yahoo.com/markets/commodities/articles/largest-gold-etfs-market-cap-151050945.html?.tsrc=rss</link>
+            <pubDate>Tue, 08 Dec 2026 15:10:50 +0000</pubDate>
+            <title>Largest gold ETFs by market cap: fees, returns and key differences</title>
+        </item>
+        <item>
             <description>Gold offers lower volatility and stronger five-year returns, while silver delivered a 3.8% one-year gain but with significantly higher drawdown risk.</description>
             <guid isPermaLink="false">54439809-fd0d-3ae8-b1d7-f1fc01ed3f52</guid>
             <link>https://www.fool.com/coverage/etfs/2026/11/05/has-silver-replaced-gold-as-the-better-metal-for-investors-ishares-gold-trust-vs-abrdn-physical-silver-shares-etf-tells-the-tale/?.tsrc=rss</link>
@@ -136,15 +143,8 @@
             <pubDate>Wed, 30 Sep 2026 11:15:54 +0000</pubDate>
             <title>Gold Just Had Its Worst Day in Over Two Months. GLD Is Now 26% Off Its High</title>
         </item>
-        <item>
-            <description>Every month you hold GLD, the trust quietly sells a piece of your gold to cover its own expenses, and the IRS considers you the seller. What that means for your tax bill depends on details buried in disclosures most investors never read.</description>
-            <guid isPermaLink="false">34a8e26c-0e14-3f4a-915e-593cd0dbbfef</guid>
-            <link>https://247wallst.com/investing/etf/2026/09/29/gld-sells-your-gold-every-month-to-pay-itself-and-the-irs-can-tax-those-sales-at-up-to-28/?.tsrc=rss</link>
-            <pubDate>Tue, 29 Sep 2026 20:01:37 +0000</pubDate>
-            <title>GLD Sells Your Gold Every Month to Pay Itself, and the IRS Can Tax Those Sales at Up to 28%</title>
-        </item>
         <language>en-US</language>
-        <lastBuildDate>Tue, 08 Dec 2026 15:20:06 +0000</lastBuildDate>
+        <lastBuildDate>Tue, 08 Dec 2026 15:21:52 +0000</lastBuildDate>
         <link>http://finance.yahoo.com/q/h?s=IAU</link>
         <title>Yahoo! Finance: IAU News</title>
     </channel>
