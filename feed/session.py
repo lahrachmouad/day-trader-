@@ -619,7 +619,87 @@ def play_cross(bars_day, open_min, window_min, hold_min, rr, now_min=None, filte
     return out
 
 
+def prev_day_hilo(bars, day):
+    """High and low of the previous session day with bars."""
+    days = {}
+    for b in bars:
+        d = utc(b[0]).date()
+        if d >= day:
+            continue
+        hi, lo = days.get(d, (b[2], b[3]))
+        days[d] = (max(hi, b[2]), min(lo, b[3]))
+    if not days:
+        return None
+    return days[max(days)]
+
+
+def sweep_ok(bars, bd, side, trigger_ts, day):
+    """SMC-style filter: before the trigger, today must have swept the previous day's low (for a long)
+    or high (for a short) and closed back inside. No sweep in that direction = no trade."""
+    pl = prev_day_hilo(bars, day)
+    if not pl:
+        return False
+    hi, lo = pl
+    if side == "buy":
+        # any bar that dipped under the prior low with a later close above it, before the trigger
+        below = False
+        for b in bd:
+            if b[0] >= trigger_ts:
+                break
+            if b[3] < lo:
+                below = True
+            if below and b[4] > lo:
+                return True
+        return False
+    above = False
+    for b in bd:
+        if b[0] >= trigger_ts:
+            break
+        if b[2] > hi:
+            above = True
+        if above and b[4] < hi:
+            return True
+    return False
+
+
+def impulse_ok(bars, open_ts, side, hours=3, k=1.5):
+    """Elliott-inspired filter: the move over the last `hours` hours before the open must be at least
+    k x hourly ATR(14) and point the same way as the trade (trade only with the impulse)."""
+    hc = hourly_closes(bars, open_ts)
+    if len(hc) < hours + 15:
+        return False
+    rngs = [abs(hc[i] - hc[i - 1]) for i in range(len(hc) - 14, len(hc))]
+    atr = sum(rngs) / len(rngs)
+    move = hc[-1] - hc[-1 - hours]
+    if abs(move) < k * atr:
+        return False
+    return (move > 0) == (side == "buy")
+
+
+def apply_extra_filters(r, bd, bars, open_min, filters, day):
+    """Post-filters on a triggered plan: --sweep-filter and --impulse-filter."""
+    if r.get("status") != "triggered" or not filters:
+        return r
+    pl = r["plan"]
+    day0 = int(datetime.datetime(day.year, day.month, day.day, tzinfo=datetime.timezone.utc).timestamp())
+    open_ts = day0 + open_min * 60
+    if filters.get("sweep_filter") and not sweep_ok(bars, bd, pl["side"], pl.get("ts", open_ts), day):
+        return {"status": "filtered", "filter": "no %s-side liquidity sweep of the previous day before the entry"
+                % ("low" if pl["side"] == "buy" else "high")}
+    if filters.get("impulse_filter") and not impulse_ok(bars, open_ts, pl["side"]):
+        return {"status": "filtered", "filter": "no %s impulse of 1.5 x ATR in the 3 hours before the open"
+                % ("up" if pl["side"] == "buy" else "down")}
+    return r
+
+
 def run_day(bd, open_min, rng_min, window_min, hold_min, rr, now_min, filters, bars):
+    r = _run_day(bd, open_min, rng_min, window_min, hold_min, rr, now_min, filters, bars)
+    if bd:
+        r = apply_extra_filters(r, bd, bars, open_min, filters, utc(bd[0][0]).date())
+    return r
+
+
+def _run_day(bd, open_min, rng_min, window_min, hold_min, rr, now_min, filters, bars):
     setup = (filters or {}).get("setup")
     if setup == "band":
         return play_band(bd, open_min, window_min, hold_min, rr, now_min, filters, bars)
@@ -690,6 +770,8 @@ def main(argv=None):
     ap.add_argument("--pool-to", default=None, help="sweep: end of the pool range, HH:MM UTC (default: the session open)")
     ap.add_argument("--delay", type=int, default=0, help="orb: ignore breakouts in the first N minutes after the range")
     ap.add_argument("--breakeven", action="store_true", help="move the stop to the entry once +1R in profit")
+    ap.add_argument("--sweep-filter", action="store_true", help="SMC: trade only after a sweep of the previous day's low/high")
+    ap.add_argument("--impulse-filter", action="store_true", help="Elliott: trade only with a 1.5 x ATR impulse in the 3 h before the open")
     ap.add_argument("--stop-atr", type=float, default=0.0, help="orb: stop = entry -/+ K x ATR(14, 5m) instead of the range mid")
     ap.add_argument("--pending", action="store_true", help="pending-order version: fill on the touch of the level "
                                                            "(orb: stop order at the range edge; pullback: limit at the EMA; band: limit at the band)")
@@ -715,7 +797,7 @@ def main(argv=None):
         filters = {"trend": a.trend or None, "min_range": a.min_range or None, "max_range": a.max_range or None,
                    "setup": a.setup, "delay": a.delay or None, "breakeven": a.breakeven, "stop_atr": a.stop_atr or None,
                    "pool_from": parse_hhmm(a.pool_from), "pool_to": parse_hhmm(a.pool_to) if a.pool_to else None,
-                   "pending": a.pending}
+                   "pending": a.pending, "sweep_filter": a.sweep_filter, "impulse_filter": a.impulse_filter}
         hist = replay(bars, open_local, a.range, a.window, a.hold, a.rr, exclude_day=today, filters=filters, tz=a.tz,
                       days_back=a.backtest or None)
         ft = dict(filters)
