@@ -11,11 +11,39 @@
             <width>144</width>
         </image>
         <item>
-            <description>The stock market rises Tuesday as the Fed's two-day policy meeting kicks off. Tesla stock continues to fall in morning trading.</description>
-            <guid isPermaLink="false">4a1379b3-e7f8-35d3-adc5-36b9612f58da</guid>
-            <link>https://finance.yahoo.com/m/4a1379b3-e7f8-35d3-adc5-36b9612f58da/stock-market-today%3A-dow-rises.html?.tsrc=rss</link>
-            <pubDate>Tue, 08 Dec 2026 15:11:25 +0000</pubDate>
-            <title>Stock Market Today: Dow Rises As Fed Starts; Anthropic Undercuts Buy Point (Live Coverage)</title>
+            <description>UBS (NYSE: $UBS) has partnered with Galaxy Digital (NASDAQ: $GLXY) to help eligible US wealth management clients mo...</description>
+            <guid isPermaLink="false">378ef13b-be49-30aa-9953-74e61e315a1a</guid>
+            <link>https://www.cryptoprowl.com/releases/ubs-taps-galaxy-digital-to-help-wealthy-us-clients-move-bitcoin-into-etps-8288?.tsrc=rss</link>
+            <pubDate>Tue, 08 Dec 2026 15:58:00 +0000</pubDate>
+            <title>UBS Taps Galaxy Digital to Help Wealthy US Clients Move Bitcoin Into ETPs</title>
+        </item>
+        <item>
+            <description>Money flowed back into Bitcoin funds as Wall Street’s biggest names lined up behind a fix for the quantum scare.</description>
+            <guid isPermaLink="false">125638da-8a99-3987-b133-8e88c27a6abf</guid>
+            <link>https://www.thestreet.com/crypto/markets/before-the-bell-bitcoin-etfs-turn-green-is-there-hope-after-all?.tsrc=rss</link>
+            <pubDate>Tue, 08 Dec 2026 15:51:44 +0000</pubDate>
+            <title>Before the bell: Bitcoin ETFs turn green. Is there hope after all?</title>
+        </item>
+        <item>
+            <description>IBIT and Bitcoin have had a rough couple of months</description>
+            <guid isPermaLink="false">801820fa-7892-3ebb-b06c-bd6514c9f0b5</guid>
+            <link>https://finance.yahoo.com/markets/options/articles/unpacking-bitcoin-etf-options-frenzy-152850125.html?.tsrc=rss</link>
+            <pubDate>Tue, 08 Dec 2026 15:28:50 +0000</pubDate>
+            <title>Unpacking The Bitcoin ETF Options Frenzy</title>
+        </item>
+        <item>
+            <description>MARA Holdings (MARA) sold off after bitcoin dropped on a quantum encryption scare that also pressured peer Strategy. The move raised fresh questions about how tightly this miner’s fortunes track crypto sentiment. For MARA Holdings, the quantum scare hit a stock that was already under strain, with the 1-day share price return down 6.4% and the 7-day share price return down 17.68% as traders reassessed how tightly its fortunes are tied to bitcoin headlines. The pressure has been building for a...</description>
+            <guid isPermaLink="false">afe7f943-8f01-3282-90b9-f4edaeada98b</guid>
+            <link>https://finance.yahoo.com/markets/stocks/articles/mara-holdings-mara-sold-off-151208891.html?.tsrc=rss</link>
+            <pubDate>Tue, 08 Dec 2026 15:12:08 +0000</pubDate>
+            <title>MARA Holdings (MARA) Sold Off With Bitcoin, Is The Stock Still Undervalued?</title>
+        </item>
+        <item>
+            <description>Strategy (NasdaqGS:MSTR) has joined a newly formed Bitcoin Security Consortium focused on quantum-resistant upgrades to the Bitcoin network. The consortium brings together large industry institutions that plan to coordinate funding and technical work on future cryptographic protections. Members aim to address earlier concerns about quantum computing risks to Bitcoin by organizing concrete research and upgrade proposals. Strategy's role in the Bitcoin Security Consortium matters, but it...</description>
+            <guid isPermaLink="false">8a7aebaf-659c-307d-b579-00f0bbbaf893</guid>
+            <link>https://finance.yahoo.com/markets/crypto/articles/does-strategy-mstr-joining-bitcoin-151202835.html?.tsrc=rss</link>
+            <pubDate>Tue, 08 Dec 2026 15:12:02 +0000</pubDate>
+            <title>What Does Strategy (MSTR) Joining A Bitcoin Security Consortium Change?</title>
         </item>
         <item>
             <description>Tom Lee says Ethereum's 0.90% growth rate makes it as scarce as Bitcoin, but his argument leaves out some important details.</description>
@@ -23,6 +51,20 @@
             <link>https://www.fool.com/investing/2026/12/08/bitmine-tom-lee-says-ethereum-is-as-scarce-as-bitcoin/?.tsrc=rss</link>
             <pubDate>Tue, 08 Dec 2026 14:50:02 +0000</pubDate>
             <title>Bitmine's Tom Lee Says Ethereum Is as Scarce as Bitcoin. Here's Why He's Wrong.</title>
+        </item>
+        <item>
+            <description>The pain may not be over for digital assets, even after a bruising selloff.</description>
+            <guid isPermaLink="false">7e3e73da-6f5c-321d-987e-9615858d4b81</guid>
+            <link>https://finance.yahoo.com/m/7e3e73da-6f5c-321d-987e-9615858d4b81/bitcoin-price-rises%E2%80%94what.html?.tsrc=rss</link>
+            <pubDate>Tue, 08 Dec 2026 14:50:00 +0000</pubDate>
+            <title>Bitcoin Price Rises—What History Suggests the Crypto Will Do Next</title>
+        </item>
+        <item>
+            <description>Bitcoin's sharp rebound revives interest in crypto ETFs, while AI-driven security concerns put cybersecurity funds in focus.</description>
+            <guid isPermaLink="false">1cd9b399-cf48-30dc-855c-5d31769d0a4c</guid>
+            <link>https://finance.yahoo.com/markets/crypto/articles/etfs-poised-benefit-bitcoin-rebounds-144400212.html?.tsrc=rss</link>
+            <pubDate>Tue, 08 Dec 2026 14:44:00 +0000</pubDate>
+            <title>ETFs Poised to Benefit as Bitcoin Rebounds From 3-Year Low</title>
         </item>
         <item>
             <description>Morgan Stanley sees Bitcoin upside in 2027. Invesco, which called the 2022 crash, says the fall isn't done.</description>
@@ -102,56 +144,14 @@
             <title>Jensen Huang's Return to Nvidia Sparked the Crypto Market. Here's Why Bitcoin Is Crashing.</title>
         </item>
         <item>
-            <description>Native XRP cannot be frozen under today’s ledger rules. Ripple CTO emeritus David Schwartz said participants could change those rules. An XRP Ledger amendment needs…</description>
-            <guid isPermaLink="false">864a1d92-1096-3895-bb7d-d0b1090375cf</guid>
-            <link>https://www.ccn.com/news/crypto/could-xrp-frozen-ripples-david-schwartz-would-agree/?.tsrc=rss</link>
-            <pubDate>Tue, 08 Dec 2026 13:07:16 +0000</pubDate>
-            <title>Can XRP Be Frozen? David Schwartz Explains Who Can Change the Rules</title>
-        </item>
-        <item>
-            <description>Cloudflare's CEO warned AI could break Bitcoin's cryptography. Here is why analysts quickly dismissed it as FUD.</description>
-            <guid isPermaLink="false">f6f5be72-4c02-30df-b316-b8c7ce1f1123</guid>
-            <link>https://beincrypto.com/cloudflare-ceo-bitcoin-cryptography-warning-fud/?.tsrc=rss</link>
-            <pubDate>Tue, 08 Dec 2026 13:07:05 +0000</pubDate>
-            <title>Cloudflare CEO Thinks Something Other Than Quantum Could Break Bitcoin</title>
-        </item>
-        <item>
-            <description>Assets that reliably store value over time tend to have a nearly static supply and core properties that don't change much, if at all.</description>
-            <guid isPermaLink="false">a48f7972-73e5-304c-8a1d-7a5d808c7e5c</guid>
-            <link>https://www.fool.com/investing/2026/12/08/bitmine-s-tom-lee-makes-the-case-for-ethereum-as-a-store-of-value-here-s-why-he-s-wrong/?.tsrc=rss</link>
-            <pubDate>Tue, 08 Dec 2026 12:50:02 +0000</pubDate>
-            <title>Bitmine's Tom Lee Makes the Case for Ethereum as a Store of Value. Here's Why He's Wrong.</title>
-        </item>
-        <item>
-            <description>XRP has almost erased its entire post-2024 gains, and history suggests more losses are on the horizon.</description>
-            <guid isPermaLink="false">f3bca5e2-3326-3c23-ab30-8bc5cee795f7</guid>
-            <link>https://www.fool.com/investing/2026/12/08/xrp-ripple-plunged-below-usd1-2026-my-prediction-2027/?.tsrc=rss</link>
-            <pubDate>Tue, 08 Dec 2026 12:45:02 +0000</pubDate>
-            <title>XRP (Ripple) Plunged Below $1 in 2026. Here's My Prediction for 2027.</title>
-        </item>
-        <item>
-            <description>Micron, Nvidia, and the Fed are all in a holding pattern waiting for tomorrow.</description>
-            <guid isPermaLink="false">bbfa3ec9-cb0a-3119-9af3-06e3ad540f54</guid>
-            <link>https://finance.yahoo.com/m/bbfa3ec9-cb0a-3119-9af3-06e3ad540f54/nvidia-and-the-stock-market.html?.tsrc=rss</link>
-            <pubDate>Tue, 08 Dec 2026 12:43:00 +0000</pubDate>
-            <title>Nvidia and the Stock Market Are in Dangerous Limbo</title>
-        </item>
-        <item>
-            <description>Wall Street still loves Coinbase even as bitcoin sinks and revenue shrinks. One bullish analyst sees a target far above the crowd, but falling estimates hint at a trap. Which signal should investors trust before buying this crypto slump?</description>
-            <guid isPermaLink="false">951569d0-cdde-39ad-b28a-dfe5e1b56720</guid>
-            <link>https://247wallst.com/investing/2026/12/08/coinbase-plummeted-55-in-2026-180-gains-await-those-who-buy-today-according-to-one-pro-analyst/?.tsrc=rss</link>
-            <pubDate>Tue, 08 Dec 2026 12:15:13 +0000</pubDate>
-            <title>Coinbase Plummeted 55% in 2026: 180% Gains Await Those Who Buy Today According to One Pro Analyst</title>
-        </item>
-        <item>
-            <description>Both companies posted Q3 results on the same day, and both ride crypto's swings. But one collects fees while the other owes them, and with Bitcoin sliding, that difference could decide which stock survives the downturn.</description>
-            <guid isPermaLink="false">d75ccb5e-2b24-378b-ae35-91353f001cea</guid>
-            <link>https://247wallst.com/investing/2026/12/08/coinbase-has-22b-in-usdc-while-strategy-bleeds-leverage-balance-sheet-durability-wins-the-cycle/?.tsrc=rss</link>
-            <pubDate>Tue, 08 Dec 2026 12:15:00 +0000</pubDate>
-            <title>Coinbase Has $22B in USDC While Strategy Bleeds Leverage—Balance-Sheet Durability Wins the Cycle</title>
+            <description>Investing.com -- The Reserve Bank of India (RBI) is expected to maintain interest rates at its June monetary policy meeting while adopting a more hawkish tone, according to a new report by Bank of America (BofA) Global Research.</description>
+            <guid isPermaLink="false">83ef7356-8c6b-31e9-a107-a4e3e71b5642</guid>
+            <link>https://finance.yahoo.com/economy/policy/articles/rupee-under-pressure-rbi-unlikely-190501412.html?.tsrc=rss</link>
+            <pubDate>Sun, 31 May 2026 19:05:01 +0000</pubDate>
+            <title>Rupee under pressure, but RBI unlikely to rush into rate hikes</title>
         </item>
         <language>en-US</language>
-        <lastBuildDate>Tue, 08 Dec 2026 15:21:50 +0000</lastBuildDate>
+        <lastBuildDate>Tue, 08 Dec 2026 16:15:04 +0000</lastBuildDate>
         <link>http://finance.yahoo.com/q/h?s=BTC-USD</link>
         <title>Yahoo! Finance: BTC-USD News</title>
     </channel>
