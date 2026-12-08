@@ -11,13 +11,6 @@
             <width>144</width>
         </image>
         <item>
-            <description>Deal news and buybacks lifted some consumer names, while outlook worries, cash flow doubts and a post-earnings pullback hit others.</description>
-            <guid isPermaLink="false">d9c3cab8-8277-3420-a5e3-32e48063b6ed</guid>
-            <link>https://stocktwits.com/news-articles/markets/equity/retail-therapy-consumer-et-fs-slip-but-jmia-sg-celh-buck-the-trend-m-stla-dks-stocks-drag/cN5WfUrR9ty?.tsrc=rss</link>
-            <pubDate>Mon, 07 Dec 2026 09:18:05 +0000</pubDate>
-            <title>Retail Therapy: Consumer ETFs Slip But JMIA, SG, CELH Buck The Trend — M, STLA, DKS Stocks Drag</title>
-        </item>
-        <item>
             <description>If you had put $1 million into the SPDR Dow Jones Industrial Average ETF (DIA) five years ago and reinvested every dividend, you would have had about $1.6 million at Friday's close. That's a solid result, but the same money in an S&amp;P 500 fund would have grown about $120,000 more. What you got in return was a gentler ride, because the Dow fund fell less in the bad stretches, including the slide since early October. So whether it's a good buy comes down to which you value more, the bigger gain or</description>
             <guid isPermaLink="false">b88d326e-3905-346f-8b17-d91529126c48</guid>
             <link>https://www.trefis.com/stock/dia/articles/631924/is-dia-s-smaller-fall-worth-120-000-of-gains/2026-12-07?.tsrc=rss</link>
@@ -37,6 +30,13 @@
             <link>https://www.trefis.com/stock/spy/articles/631901/waiting-for-a-cheaper-spy-usually-lost-to-buying/2026-12-07?.tsrc=rss</link>
             <pubDate>Mon, 07 Dec 2026 13:39:03 +0000</pubDate>
             <title>Waiting For A Cheaper SPY Usually Lost To Buying</title>
+        </item>
+        <item>
+            <description>Fed Governor Christopher Waller has handed Chair Kevin Warsh an ultimatum, and Wall Street has barely priced in one side of it. The real surprise may not be the size of the hike, but what the Fed chooses to say about January.</description>
+            <guid isPermaLink="false">e42adc62-b61a-393e-bc7e-fb613c4381fd</guid>
+            <link>https://247wallst.com/investing/2026/12/08/wednesdays-fed-rate-hike-could-be-bigger-than-wall-street-expects-heres-why/?.tsrc=rss</link>
+            <pubDate>Tue, 08 Dec 2026 12:02:28 +0000</pubDate>
+            <title>Wednesday’s Fed Rate Hike Could Be Bigger Than Wall Street Expects. Here’s Why</title>
         </item>
         <item>
             <description>U.S. stock futures are trending higher early Tuesday, led by a rebound in semiconductor stocks during overnight 23/5 trading, as Wall Street awaits the start of the Federal Reserve’s two-day policy meeting and digests fresh diplomatic signals from Iran. Polymarket...</description>
@@ -99,7 +99,7 @@
             <guid isPermaLink="false">3dd91b5d-24dd-30c0-80ef-eba5ce5a64ab</guid>
             <link>https://www.trefis.com/stock/spy/articles/631936/will-the-sp-500-survive-the-feds-next-surprise/2026-12-07?.tsrc=rss</link>
             <pubDate>Mon, 07 Dec 2026 13:41:08 +0000</pubDate>
-            <title>Will the S&amp;P 500 Survive the Fed’s Next Surprise?</title>
+            <title>S&amp;P 500 Braces for Fed Rate Hike: Can the Index Hold 7,200 Under Chair Warsh?</title>
         </item>
         <item>
             <description>Today's big story: Broadcom Stock At $317 Before Its Wednesday Report.</description>
@@ -151,7 +151,7 @@
             <title>Fed Decision, Broadcom Earnings, Bitcoin's Losing Streak: 3 Charts To Watch This Week</title>
         </item>
         <language>en-US</language>
-        <lastBuildDate>Tue, 08 Dec 2026 09:25:45 +0000</lastBuildDate>
+        <lastBuildDate>Tue, 08 Dec 2026 13:21:15 +0000</lastBuildDate>
         <link>http://finance.yahoo.com/q/h?s=SPY</link>
         <title>Yahoo! Finance: SPY News</title>
     </channel>
