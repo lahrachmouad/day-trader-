@@ -11,6 +11,13 @@
             <width>144</width>
         </image>
         <item>
+            <description>Bitcoin bottom signals build as price falls below realized price, but the drop is shallower than in past cycles.</description>
+            <guid isPermaLink="false">d01f9160-153d-3241-9809-a4be65867886</guid>
+            <link>https://beincrypto.com/bitcoin-bottom-three-signals-cycle/?.tsrc=rss</link>
+            <pubDate>Tue, 08 Dec 2026 08:25:05 +0000</pubDate>
+            <title>3 Signals Put Bitcoin in Bottom Territory, but One Chart Says Not Yet</title>
+        </item>
+        <item>
             <description>Strategy raised $319.7 million selling its own stock last week and put $292.7 million of it into buying back its STRC preferred shares, spending just $24.1 million on bitcoin. The company said in a press release on Monday that it bought 500 BTC for $24.1 million between November 30 and ...</description>
             <guid isPermaLink="false">e34017ff-93a2-379b-ac59-6849b7045775</guid>
             <link>https://99bitcoins.com/news/strategy-strc-buyback-500-btc/?.tsrc=rss</link>
@@ -136,15 +143,8 @@
             <pubDate>Mon, 07 Dec 2026 22:23:00 +0000</pubDate>
             <title>3 Reasons Bitcoin’s Rise Doesn’t Mean the Crypto Pain Is Over</title>
         </item>
-        <item>
-            <description>Lookonchain counted 216 miner wallets holding 10,800 BTC reactivated between December 3 and 6, coins mined in 2009 that had sat untouched for nearly 17 years. For holders, the worry is not the transfers themselves but what a stash that large could do to the market if it ever reaches ...</description>
-            <guid isPermaLink="false">91d011d0-d0ce-33dd-ba50-0819eb077a97</guid>
-            <link>https://99bitcoins.com/news/satoshi-era-miner-wallets-wake-17-years/?.tsrc=rss</link>
-            <pubDate>Mon, 07 Dec 2026 22:18:43 +0000</pubDate>
-            <title>216 Satoshi-era Bitcoin wallets wake after 17 years, moving 10,800 BTC</title>
-        </item>
         <language>en-US</language>
-        <lastBuildDate>Tue, 08 Dec 2026 08:46:37 +0000</lastBuildDate>
+        <lastBuildDate>Tue, 08 Dec 2026 09:06:16 +0000</lastBuildDate>
         <link>http://finance.yahoo.com/q/h?s=BTC-USD</link>
         <title>Yahoo! Finance: BTC-USD News</title>
     </channel>
