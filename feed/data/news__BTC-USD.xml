@@ -11,6 +11,27 @@
             <width>144</width>
         </image>
         <item>
+            <description>The Federal Reserve is expected to raise rates again today. Past hikes offer a clue about how crypto might respond.</description>
+            <guid isPermaLink="false">3eac4ba5-ba54-3f57-8231-239a5dc53f5d</guid>
+            <link>https://www.thestreet.com/crypto/markets/before-the-bell-markets-price-in-feds-rate-hike?.tsrc=rss</link>
+            <pubDate>Wed, 09 Dec 2026 16:05:22 +0000</pubDate>
+            <title>Before the bell: Markets price in Fed’s rate hike</title>
+        </item>
+        <item>
+            <description>Bitcoin (CRYPTO: $BTC) may have reached the bottom of its current market cycle after last week’s sharp sell-o...</description>
+            <guid isPermaLink="false">4fcfb2a4-47cd-3576-9105-c4fdd481f015</guid>
+            <link>https://www.cryptoprowl.com/releases/k33-says-bitcoin-may-have-hit-market-bottom-after-plunging-to-41000-8303?.tsrc=rss</link>
+            <pubDate>Wed, 09 Dec 2026 16:03:00 +0000</pubDate>
+            <title>K33 Says Bitcoin May Have Hit Market Bottom After Plunging to $41,000</title>
+        </item>
+        <item>
+            <description>Bitcoin regained $50,000 on Wednesday morning, about 24% above a weekend low reached after U.S. agencies flagged AI advances bearing on cryptography.</description>
+            <guid isPermaLink="false">3ba533f5-12f3-3556-b7b3-f45d2df9a99f</guid>
+            <link>https://unchainedcrypto.com/bitcoin-retakes-50000-as-glassnode-flags-a-rare-cycle-bottom-signal/?.tsrc=rss</link>
+            <pubDate>Wed, 09 Dec 2026 16:00:31 +0000</pubDate>
+            <title>Bitcoin Retakes $50,000 as Glassnode Flags a Rare Cycle-Bottom Signal</title>
+        </item>
+        <item>
             <description>Bitcoin may have already bottomed on AI fears, says Morgan Creek Capital Management CEO Mark Yusko</description>
             <guid isPermaLink="false">dd4c4c84-6c44-3c8b-abe0-e6b2a20e4c8a</guid>
             <link>https://www.coinage.media/2026/bitcoin-has-bottomed-says-morgan-creek-ceo-mark-yusko?.tsrc=rss</link>
@@ -108,29 +129,8 @@
             <pubDate>Wed, 09 Dec 2026 14:36:53 +0000</pubDate>
             <title>Bitcoin ETFs erase total gains since inception amid crypto turbulence</title>
         </item>
-        <item>
-            <description>This iconic American burger chain is rewarding customers who pay with Bitcoin for the next 21 days.</description>
-            <guid isPermaLink="false">a5ffe83a-1683-33c6-8180-7ec0148d276d</guid>
-            <link>https://www.thestreet.com/crypto/markets/92-year-old-burger-chain-is-now-giving-free-fries-to-bitcoin-payers?.tsrc=rss</link>
-            <pubDate>Wed, 09 Dec 2026 14:30:00 +0000</pubDate>
-            <title>92-year-old burger chain gives away free fries to Bitcoin users</title>
-        </item>
-        <item>
-            <description>Abu Dhabi lists its first crypto ETFs from Grayscale. The route is open to US issuers, but fees and liquidity are the catch.</description>
-            <guid isPermaLink="false">edd27065-511e-30cf-a5de-f811a2e6e535</guid>
-            <link>https://beincrypto.com/abu-dhabi-crypto-etf-grayscale-adx/?.tsrc=rss</link>
-            <pubDate>Wed, 09 Dec 2026 14:04:17 +0000</pubDate>
-            <title>Abu Dhabi Opens Crypto ETF Market to Grayscale, But Investors Face Familiar Trade-Offs</title>
-        </item>
-        <item>
-            <description>Investing.com -- The Reserve Bank of India (RBI) is expected to maintain interest rates at its June monetary policy meeting while adopting a more hawkish tone, according to a new report by Bank of America (BofA) Global Research.</description>
-            <guid isPermaLink="false">83ef7356-8c6b-31e9-a107-a4e3e71b5642</guid>
-            <link>https://finance.yahoo.com/economy/policy/articles/rupee-under-pressure-rbi-unlikely-190501412.html?.tsrc=rss</link>
-            <pubDate>Sun, 31 May 2026 19:05:01 +0000</pubDate>
-            <title>Rupee under pressure, but RBI unlikely to rush into rate hikes</title>
-        </item>
         <language>en-US</language>
-        <lastBuildDate>Wed, 09 Dec 2026 16:07:40 +0000</lastBuildDate>
+        <lastBuildDate>Wed, 09 Dec 2026 16:11:53 +0000</lastBuildDate>
         <link>http://finance.yahoo.com/q/h?s=BTC-USD</link>
         <title>Yahoo! Finance: BTC-USD News</title>
     </channel>
