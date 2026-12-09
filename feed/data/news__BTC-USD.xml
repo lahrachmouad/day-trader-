@@ -11,6 +11,20 @@
             <width>144</width>
         </image>
         <item>
+            <description>Financial stocks were decreasing in Wednesday afternoon trading, with the NYSE Financial Index and t</description>
+            <guid isPermaLink="false">d95226ca-7a34-3db5-a4e4-a6d3ddd08432</guid>
+            <link>https://finance.yahoo.com/markets/stocks/articles/sector-financial-stocks-decline-wednesday-183129690.html?.tsrc=rss</link>
+            <pubDate>Wed, 09 Dec 2026 18:31:29 +0000</pubDate>
+            <title>Sector Update: Financial Stocks Decline Wednesday Afternoon</title>
+        </item>
+        <item>
+            <description>Stacks founder Muneeb Ali says Galaxy data shows 90% of Bitcoin’s economic value could migrate in a couple of days, because most of that value sits on a small set of UTXOs. From Unchained, the no-hype resource for all things crypto.</description>
+            <guid isPermaLink="false">e14f2695-78e2-3f14-bfa2-ae2918981505</guid>
+            <link>https://unchainedcrypto.com/why-90-of-bitcoins-value-could-move-to-quantum-safe-addresses-in-just-days/?.tsrc=rss</link>
+            <pubDate>Wed, 09 Dec 2026 18:30:00 +0000</pubDate>
+            <title>Why 90% of Bitcoin’s Value Could Move to Quantum-Safe Addresses in Just Days</title>
+        </item>
+        <item>
             <description>Bitcoin (CRYPTO: BTC) is trading at $50,815, up 9.8% over the past 24 hours. This surge is Bitcoin's largest gain during its December downturn, after a 7.8% rise on December 6. However, the cryptocurrency is still recovering from a 14.2% loss incurred on December 4. Michael Terpin, an early Bitcoin investor and author of Bitcoin […]</description>
             <guid isPermaLink="false">24aa8ad7-bed8-33be-84f1-00a1b131b12c</guid>
             <link>https://247wallst.com/investing/cryptocurrency/2026/12/09/godfather-of-crypto-michael-terpin-predicted-this-bitcoin-crash-heres-where-he-sees-btc-going-next/?.tsrc=rss</link>
@@ -123,20 +137,6 @@
             <title>Google’s 21-second Bitcoin hack warning comes with a catch</title>
         </item>
         <item>
-            <description>If you own bitcoin, here's how far away the quantum threat really is.</description>
-            <guid isPermaLink="false">536feecc-38ad-4408-8c34-7b6c927111e6</guid>
-            <link>https://finance.yahoo.com/technology/article/google-says-13-quantum-computers-could-break-a-bitcoin-key-in-21-seconds--the-trick-is-when-those-machines-will-exist-165904910.html?.tsrc=rss</link>
-            <pubDate>Wed, 09 Dec 2026 16:59:04 +0000</pubDate>
-            <title>Google says 13 quantum computers could break a bitcoin key in 21 seconds — the trick is when those machines will exist</title>
-        </item>
-        <item>
-            <description>A $500 million crypto wager has quietly vanished from GameStop's balance sheet, and on-chain trackers got the timeline wrong. The real story involves covered calls, a lender with sweeping rights, and a bigger concentrated bet now sitting in the vault.</description>
-            <guid isPermaLink="false">b47a2053-a510-34f9-896d-1b371a53f58a</guid>
-            <link>https://247wallst.com/investing/2026/12/09/ryan-cohens-bitcoin-bet-is-over-gamestop-sold-every-coin/?.tsrc=rss</link>
-            <pubDate>Wed, 09 Dec 2026 16:43:18 +0000</pubDate>
-            <title>Ryan Cohen’s Bitcoin Bet Is Over: GameStop Sold Every Coin</title>
-        </item>
-        <item>
             <description>Scott Melker discusses The Economist article asking whether bitcoin (BTC-USD) "is dead for real this time?" after the cryptocurrency's recent drop below $41,000 per token. "The Daily Wolf with Scott Melker" airs every day at 12:00 p.m. Tune in for your daily dose of all things crypto.</description>
             <guid isPermaLink="false">ce8a0738-8ad6-4200-af3d-4b00da2cb1d3</guid>
             <link>https://finance.yahoo.com/video/economist-thinks-bitcoin-dead-again-171528464.html?.tsrc=rss</link>
@@ -151,7 +151,7 @@
             <title>Rupee under pressure, but RBI unlikely to rush into rate hikes</title>
         </item>
         <language>en-US</language>
-        <lastBuildDate>Wed, 09 Dec 2026 18:39:25 +0000</lastBuildDate>
+        <lastBuildDate>Wed, 09 Dec 2026 18:43:39 +0000</lastBuildDate>
         <link>http://finance.yahoo.com/q/h?s=BTC-USD</link>
         <title>Yahoo! Finance: BTC-USD News</title>
     </channel>
