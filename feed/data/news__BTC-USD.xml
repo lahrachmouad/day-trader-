@@ -11,6 +11,13 @@
             <width>144</width>
         </image>
         <item>
+            <description>KuCoin Ventures explains how Bitcoin quantum risk and shrinking crypto liquidity, from ETF outflows to stablecoins, are pressuring the market.</description>
+            <guid isPermaLink="false">ce65ead0-e605-3b49-a946-ba196e2af8c5</guid>
+            <link>https://beincrypto.com/crypto-quantum-deadline-liquidity-squeeze/?.tsrc=rss</link>
+            <pubDate>Wed, 09 Dec 2026 18:17:57 +0000</pubDate>
+            <title>Crypto Faces a Quantum Deadline and a Liquidity Squeeze at the Same Time</title>
+        </item>
+        <item>
             <description>Financial stocks were decreasing in Wednesday afternoon trading, with the NYSE Financial Index and t</description>
             <guid isPermaLink="false">77ccee7b-4877-3bf4-8e3e-879ee901f165</guid>
             <link>https://finance.yahoo.com/markets/stocks/articles/sector-financial-181340381.html?.tsrc=rss</link>
@@ -44,6 +51,13 @@
             <link>https://finance.yahoo.com/m/a2a43f41-6242-376e-8a19-f71f91ed563c/stock-market-today%3A-nasdaq.html?.tsrc=rss</link>
             <pubDate>Wed, 09 Dec 2026 17:50:02 +0000</pubDate>
             <title>Stock Market Today: Nasdaq Turns Red As Fed's Policy Comments Loom; Bitcoin Jumps On Google News (Live Coverage)</title>
+        </item>
+        <item>
+            <description>Bitcoin rose 9% to $50,700 hours before a priced-in Fed rate hike. Traders say the 2027 rate path is the real test.</description>
+            <guid isPermaLink="false">321cbcae-907d-3c20-9af3-28cb0b133ff0</guid>
+            <link>https://beincrypto.com/bitcoin-rally-fed-rate-hike-warsh/?.tsrc=rss</link>
+            <pubDate>Wed, 09 Dec 2026 17:41:34 +0000</pubDate>
+            <title>Why Is Bitcoin Rallying When the Fed Is About to Raise Rates?</title>
         </item>
         <item>
             <description>The Labor Department finalized a rule opening 401(k) plans to crypto, real estate, and hedge funds, putting nearly $11 trillion in retirement assets within reach of digital assets. It lands as bitcoin falls below $46,000, down about 25% in a week. CoinDesk's Uyen Truong hosts "CoinDesk Daily."</description>
@@ -123,25 +137,11 @@
             <title>Washington opens the door to crypto in retirement plans and brokerages</title>
         </item>
         <item>
-            <description>Bitcoin (CRYPTO: $BTC) climbed back above $50,000 on Wednesday, rising as much as 9.6% in the last 24 hours to abou...</description>
-            <guid isPermaLink="false">f456e17b-7bf5-31fb-83fe-55b9215e4240</guid>
-            <link>https://www.cryptoprowl.com/releases/bitcoin-reclaims-50000-ahead-of-fed-decision-8305?.tsrc=rss</link>
-            <pubDate>Wed, 09 Dec 2026 16:35:00 +0000</pubDate>
-            <title>Bitcoin Reclaims $50,000 Ahead of Fed Decision</title>
-        </item>
-        <item>
             <description>Scott Melker discusses The Economist article asking whether bitcoin (BTC-USD) "is dead for real this time?" after the cryptocurrency's recent drop below $41,000 per token. "The Daily Wolf with Scott Melker" airs every day at 12:00 p.m. Tune in for your daily dose of all things crypto.</description>
             <guid isPermaLink="false">ce8a0738-8ad6-4200-af3d-4b00da2cb1d3</guid>
             <link>https://finance.yahoo.com/video/economist-thinks-bitcoin-dead-again-171528464.html?.tsrc=rss</link>
             <pubDate>Wed, 09 Dec 2026 17:15:00 +0000</pubDate>
             <title>The Economist thinks bitcoin is dead again after latest crypto drop</title>
-        </item>
-        <item>
-            <description>The Economist has questioned whether bitcoin (BTC-USD) is dead – again. But the cryptocurrency is showing signs of life, with prices rebounding as investors weigh a fresh wave of developments in Washington. The Labor Department has finalized a rule easing the path for crypto and other alternative assets into 401(k) investment options, while attention now turns to Federal Reserve Chair Kevin Warsh's press conference at 2:30 p.m. ET, where his signals on the 2027 interest rate outlook could determine whether bitcoin's recovery has legs.</description>
-            <guid isPermaLink="false">c7199921-d2b4-4ea0-9d4c-03b69487a6f3</guid>
-            <link>https://finance.yahoo.com/video/bitcoin-rebounds-as-washington-shapes-its-next-move-162040923.html?.tsrc=rss</link>
-            <pubDate>Wed, 09 Dec 2026 16:20:40 +0000</pubDate>
-            <title>Bitcoin rebounds as Washington shapes its next move</title>
         </item>
         <item>
             <description>Investing.com -- The Reserve Bank of India (RBI) is expected to maintain interest rates at its June monetary policy meeting while adopting a more hawkish tone, according to a new report by Bank of America (BofA) Global Research.</description>
@@ -151,7 +151,7 @@
             <title>Rupee under pressure, but RBI unlikely to rush into rate hikes</title>
         </item>
         <language>en-US</language>
-        <lastBuildDate>Wed, 09 Dec 2026 18:23:47 +0000</lastBuildDate>
+        <lastBuildDate>Wed, 09 Dec 2026 18:28:07 +0000</lastBuildDate>
         <link>http://finance.yahoo.com/q/h?s=BTC-USD</link>
         <title>Yahoo! Finance: BTC-USD News</title>
     </channel>
