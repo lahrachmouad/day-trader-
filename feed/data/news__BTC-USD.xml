@@ -11,6 +11,13 @@
             <width>144</width>
         </image>
         <item>
+            <description>IN FOCUS: AI encryption fears and a historic crypto market crash have led to fears that bitcoin is facing a threat to its very existence, writes Anthony Cuthbertson</description>
+            <guid isPermaLink="false">55c41122-99e0-348a-860c-c7918295b8bf</guid>
+            <link>https://www.independent.co.uk/tech/is-this-the-end-for-bitcoin-b3098898.html?.tsrc=rss</link>
+            <pubDate>Wed, 09 Dec 2026 15:17:27 +0000</pubDate>
+            <title>Is this really the end for bitcoin?</title>
+        </item>
+        <item>
             <description>Video game sales shrank, collectibles grew, and the company said it sold its bitcoin reserve.</description>
             <guid isPermaLink="false">1b7ad95b-b249-42ac-b1e9-b02bcba27c6d</guid>
             <link>https://finance.yahoo.com/markets/article/gamestop-stock-rises-as-collectibles-shine-in-q3-video-game-sales-soften-150305373.html?.tsrc=rss</link>
@@ -130,13 +137,6 @@
             <title>Was Satoshi Nakamoto Active in Recent Days? The Claims Behind the Speculation</title>
         </item>
         <item>
-            <description>Cloudflare stock fell 5.5% in pre-market trading as crypto traders spread fake hack rumors to mock CEO Matthew Prince.</description>
-            <guid isPermaLink="false">277de203-9b02-36b4-9279-6a01c2f60ac1</guid>
-            <link>https://beincrypto.com/cloudflare-stock-drops-fake-hack-rumors/?.tsrc=rss</link>
-            <pubDate>Wed, 09 Dec 2026 12:48:05 +0000</pubDate>
-            <title>Did Crypto Get Its Revenge? Cloudflare Stock Suddenly Drops Over 5%</title>
-        </item>
-        <item>
             <description>Investing.com -- The Reserve Bank of India (RBI) is expected to maintain interest rates at its June monetary policy meeting while adopting a more hawkish tone, according to a new report by Bank of America (BofA) Global Research.</description>
             <guid isPermaLink="false">83ef7356-8c6b-31e9-a107-a4e3e71b5642</guid>
             <link>https://finance.yahoo.com/economy/policy/articles/rupee-under-pressure-rbi-unlikely-190501412.html?.tsrc=rss</link>
@@ -151,7 +151,7 @@
             <title>This Indonesian ETF Has A High Yield But Has Notable Risks</title>
         </item>
         <language>en-US</language>
-        <lastBuildDate>Wed, 09 Dec 2026 15:20:43 +0000</lastBuildDate>
+        <lastBuildDate>Wed, 09 Dec 2026 15:24:56 +0000</lastBuildDate>
         <link>http://finance.yahoo.com/q/h?s=BTC-USD</link>
         <title>Yahoo! Finance: BTC-USD News</title>
     </channel>
