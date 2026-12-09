@@ -11,6 +11,13 @@
             <width>144</width>
         </image>
         <item>
+            <description>US dollar price forecast: DXY holds the 104.64 pivot before the Fed’s dot plot, with EUR/USD capped below 1.0876 and GBP/USD testing the 1.3022 pivot.</description>
+            <guid isPermaLink="false">23d659f5-152a-334a-803d-11fa46f2864f</guid>
+            <link>https://finance.yahoo.com/markets/currencies/articles/us-dollar-price-forecast-dxy-070401327.html?.tsrc=rss</link>
+            <pubDate>Wed, 09 Dec 2026 07:04:01 +0000</pubDate>
+            <title>US Dollar Price Forecast: DXY Holds 104.64 as EUR/USD Stays Capped, GBP/USD Tests 1.3022</title>
+        </item>
+        <item>
             <description>US dollar price forecast: DXY holds the 104.56 pivot before a fully priced Fed hike as EUR/USD stalls at 1.0876 and GBP/USD stays below 1.3009.</description>
             <guid isPermaLink="false">5c71383a-de65-37db-b7c2-dfefa8e9bb66</guid>
             <link>https://finance.yahoo.com/markets/currencies/articles/us-dollar-price-forecast-dxy-064500110.html?.tsrc=rss</link>
@@ -143,15 +150,8 @@
             <pubDate>Thu, 12 Nov 2026 07:51:28 +0000</pubDate>
             <title>US Dollar Price Forecast: DXY Eyes 103.15 at 19-Month High as EUR/USD, GBP/USD Slide</title>
         </item>
-        <item>
-            <description>US dollar price forecast: hot CPI lifts DXY above its 102.21 pivot as Fed hike odds jump, while EUR/USD slips below 1.1170 and GBP/USD breaks its trendline.</description>
-            <guid isPermaLink="false">66114506-4511-3d5d-a417-b83adecaf691</guid>
-            <link>https://finance.yahoo.com/markets/currencies/articles/us-dollar-price-forecast-hot-073000993.html?.tsrc=rss</link>
-            <pubDate>Wed, 11 Nov 2026 07:30:00 +0000</pubDate>
-            <title>US Dollar Price Forecast: Hot CPI Lifts DXY Above 102.20, Can It Break 102.50?</title>
-        </item>
         <language>en-US</language>
-        <lastBuildDate>Wed, 09 Dec 2026 09:08:38 +0000</lastBuildDate>
+        <lastBuildDate>Wed, 09 Dec 2026 13:21:14 +0000</lastBuildDate>
         <link>http://finance.yahoo.com/q/h?s=GBPUSD=X</link>
         <title>Yahoo! Finance: GBPUSD=X News</title>
     </channel>
