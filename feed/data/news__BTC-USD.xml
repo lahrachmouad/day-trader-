@@ -11,6 +11,13 @@
             <width>144</width>
         </image>
         <item>
+            <description>Video game sales shrank, collectibles grew, and the company said it sold its bitcoin reserve.</description>
+            <guid isPermaLink="false">1b7ad95b-b249-42ac-b1e9-b02bcba27c6d</guid>
+            <link>https://finance.yahoo.com/markets/article/gamestop-stock-rises-as-collectibles-shine-in-q3-video-game-sales-soften-150305373.html?.tsrc=rss</link>
+            <pubDate>Wed, 09 Dec 2026 15:03:05 +0000</pubDate>
+            <title>GameStop stock rises as collectibles shine in Q3, video game sales soften</title>
+        </item>
+        <item>
             <description>The Dow Jones index wavers Wednesday ahead of the Fed's rate decision and Warsh's comments. Nvidia's 10-Q report is due today.</description>
             <guid isPermaLink="false">a2a43f41-6242-376e-8a19-f71f91ed563c</guid>
             <link>https://finance.yahoo.com/m/a2a43f41-6242-376e-8a19-f71f91ed563c/stock-market-today%3A-dow-ticks.html?.tsrc=rss</link>
@@ -123,13 +130,6 @@
             <title>GameStop Stock Sinks After Dumping Its Entire Bitcoin Stash</title>
         </item>
         <item>
-            <description>Key TakeawaysCleanSpark fell 12% in the past week and touched a new 52-week low on Dec. 8, after bitcoin slid below $41,000 over the weekend.</description>
-            <guid isPermaLink="false">39934726-dad3-311b-b71b-c3d0a7b4342c</guid>
-            <link>https://www.tikr.com/blog/cleanspark-sinks-12-in-a-week-to-a-new-52-week-low-is-the-selling-overdone?ref=yahoofinance&amp;tlnk=yf-261209-w8m6964g&amp;.tsrc=rss</link>
-            <pubDate>Wed, 09 Dec 2026 12:20:51 +0000</pubDate>
-            <title>CleanSpark Sinks 12% in a Week to a New 52-Week Low. Is the Selling Overdone?</title>
-        </item>
-        <item>
             <description>Investing.com -- The Reserve Bank of India (RBI) is expected to maintain interest rates at its June monetary policy meeting while adopting a more hawkish tone, according to a new report by Bank of America (BofA) Global Research.</description>
             <guid isPermaLink="false">83ef7356-8c6b-31e9-a107-a4e3e71b5642</guid>
             <link>https://finance.yahoo.com/economy/policy/articles/rupee-under-pressure-rbi-unlikely-190501412.html?.tsrc=rss</link>
@@ -144,7 +144,7 @@
             <title>This Indonesian ETF Has A High Yield But Has Notable Risks</title>
         </item>
         <language>en-US</language>
-        <lastBuildDate>Wed, 09 Dec 2026 15:02:59 +0000</lastBuildDate>
+        <lastBuildDate>Wed, 09 Dec 2026 15:05:03 +0000</lastBuildDate>
         <link>http://finance.yahoo.com/q/h?s=BTC-USD</link>
         <title>Yahoo! Finance: BTC-USD News</title>
     </channel>
