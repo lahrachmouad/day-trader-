@@ -11,6 +11,13 @@
             <width>144</width>
         </image>
         <item>
+            <description>The Dow Jones index wavers Wednesday ahead of the Fed's rate decision and Warsh's comments. Nvidia's 10-Q report is due today.</description>
+            <guid isPermaLink="false">a2a43f41-6242-376e-8a19-f71f91ed563c</guid>
+            <link>https://finance.yahoo.com/m/a2a43f41-6242-376e-8a19-f71f91ed563c/stock-market-today%3A-nasdaq.html?.tsrc=rss</link>
+            <pubDate>Wed, 09 Dec 2026 15:21:59 +0000</pubDate>
+            <title>Stock Market Today: Nasdaq Leads Charge As Fed Decision, Warsh Comments Loom; AI Stock Surges (Live Coverage)</title>
+        </item>
+        <item>
             <description>IN FOCUS: AI encryption fears and a historic crypto market crash have led to fears that bitcoin is facing a threat to its very existence, writes Anthony Cuthbertson</description>
             <guid isPermaLink="false">55c41122-99e0-348a-860c-c7918295b8bf</guid>
             <link>https://www.independent.co.uk/tech/is-this-the-end-for-bitcoin-b3098898.html?.tsrc=rss</link>
@@ -30,13 +37,6 @@
             <link>https://www.ccn.com/news/crypto/trump-media-sell-btc-pay-loan-interest-would-need-sell/?.tsrc=rss</link>
             <pubDate>Wed, 09 Dec 2026 14:49:12 +0000</pubDate>
             <title>Trump Media Says It Could Sell Bitcoin to Pay Loan Interest — How Much Would It Need To Sell?</title>
-        </item>
-        <item>
-            <description>The Dow Jones index wavers Wednesday ahead of the Fed's rate decision and Warsh's comments. Nvidia's 10-Q report is due today.</description>
-            <guid isPermaLink="false">a2a43f41-6242-376e-8a19-f71f91ed563c</guid>
-            <link>https://finance.yahoo.com/m/a2a43f41-6242-376e-8a19-f71f91ed563c/stock-market-today%3A-nasdaq.html?.tsrc=rss</link>
-            <pubDate>Wed, 09 Dec 2026 15:21:59 +0000</pubDate>
-            <title>Stock Market Today: Nasdaq Leads Charge As Fed Decision, Warsh Comments Loom; AI Stock Surges (Live Coverage)</title>
         </item>
         <item>
             <description>Crypto stocks are bouncing with bitcoin, but they're still deep in the hole for the year.</description>
@@ -123,13 +123,6 @@
             <title>Bitcoin Recaptures $48K Ahead Of Fed Rate Decision: Analyst Cautions Kevin Warsh ‘May Not Be Dovish Enough’ To Bring Rate Hike Expectations Down</title>
         </item>
         <item>
-            <description>99 BTC in November, bringing cumulative reported production from May through November to 110.34 BTC, while uptime holds at 75% and operational hashrate remains at 1.</description>
-            <guid isPermaLink="false">97922442-5837-30aa-be0f-f0cdbac6c876</guid>
-            <link>https://finance.yahoo.com/markets/crypto/articles/olenox-surpasses-110-btc-cumulative-130000702.html?.tsrc=rss</link>
-            <pubDate>Wed, 09 Dec 2026 13:00:00 +0000</pubDate>
-            <title>Olenox Surpasses 110 BTC in Cumulative Reported Production as Mining Operations Sustain Improved Performance</title>
-        </item>
-        <item>
             <description>Investing.com -- The Reserve Bank of India (RBI) is expected to maintain interest rates at its June monetary policy meeting while adopting a more hawkish tone, according to a new report by Bank of America (BofA) Global Research.</description>
             <guid isPermaLink="false">83ef7356-8c6b-31e9-a107-a4e3e71b5642</guid>
             <link>https://finance.yahoo.com/economy/policy/articles/rupee-under-pressure-rbi-unlikely-190501412.html?.tsrc=rss</link>
@@ -144,7 +137,7 @@
             <title>This Indonesian ETF Has A High Yield But Has Notable Risks</title>
         </item>
         <language>en-US</language>
-        <lastBuildDate>Wed, 09 Dec 2026 15:29:17 +0000</lastBuildDate>
+        <lastBuildDate>Wed, 09 Dec 2026 15:33:30 +0000</lastBuildDate>
         <link>http://finance.yahoo.com/q/h?s=BTC-USD</link>
         <title>Yahoo! Finance: BTC-USD News</title>
     </channel>
