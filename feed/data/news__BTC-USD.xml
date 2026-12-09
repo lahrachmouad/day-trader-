@@ -11,6 +11,27 @@
             <width>144</width>
         </image>
         <item>
+            <description>The Economist has questioned whether bitcoin (BTC-USD) is dead – again. But the cryptocurrency is showing signs of life, with prices rebounding as investors weigh a fresh wave of developments in Washington. The Labor Department has finalized a rule easing the path for crypto and other alternative assets into 401(k) investment options, while attention now turns to Federal Reserve Chair Kevin Warsh's press conference at 2:30 p.m. ET, where his signals on the 2027 interest rate outlook could determine whether bitcoin's recovery has legs.</description>
+            <guid isPermaLink="false">c7199921-d2b4-4ea0-9d4c-03b69487a6f3</guid>
+            <link>https://finance.yahoo.com/video/bitcoin-rebounds-as-washington-shapes-its-next-move-162040923.html?.tsrc=rss</link>
+            <pubDate>Wed, 09 Dec 2026 16:20:40 +0000</pubDate>
+            <title>Bitcoin rebounds as Washington shapes its next move</title>
+        </item>
+        <item>
+            <description>Crypto traders and Cloudflare's CEO are feuding. Fake hack rumors are the latest twist in the stock's wild week.</description>
+            <guid isPermaLink="false">f51fc265-5ec1-3ef0-bdba-f5237803f69d</guid>
+            <link>https://www.fool.com/investing/2026/12/09/bitcoin-vs-cloudflare-what-investors-need-to-know-about-the-feud/?.tsrc=rss</link>
+            <pubDate>Wed, 09 Dec 2026 16:20:02 +0000</pubDate>
+            <title>Bitcoin vs. Cloudflare: What Investors Need to Know About the Feud</title>
+        </item>
+        <item>
+            <description>GameStop has swung from meme stock story to a business more heavily tied to collectibles and fresh cash flow decisions. This puts the spotlight squarely on whether the current share price lines up with what the company can earn and return over time. With the stock at US$25.41 after a mixed run and headline grabbing moves like exiting Bitcoin, the question now is how those actions feed into the cash flows that underpin any valuation. Over the past 3 years the share price has gained 68.9%...</description>
+            <guid isPermaLink="false">ab337d19-db8a-3a63-9591-e2f0b4e1767a</guid>
+            <link>https://finance.yahoo.com/markets/stocks/articles/gamestop-gme-stock-looks-reasonably-160842506.html?.tsrc=rss</link>
+            <pubDate>Wed, 09 Dec 2026 16:08:42 +0000</pubDate>
+            <title>GameStop (GME) Stock Looks Reasonably Valued On Future Cash Flow</title>
+        </item>
+        <item>
             <description>The Federal Reserve is expected to raise rates again today. Past hikes offer a clue about how crypto might respond.</description>
             <guid isPermaLink="false">3eac4ba5-ba54-3f57-8231-239a5dc53f5d</guid>
             <link>https://www.thestreet.com/crypto/markets/before-the-bell-markets-price-in-feds-rate-hike?.tsrc=rss</link>
@@ -95,27 +116,6 @@
             <title>How Collectibles Growth Will Impact GameStop Stock (GME) Investors</title>
         </item>
         <item>
-            <description>Yahoo Finance Executive Editor tackles the biggest stories from today's market headlines, including what's on tap for the FOMC decision at 2:00 p.m. Wednesday and its potential impact on markets, and Nvidia (NVDA) faces another hurdle Wednesday as its 5:30 p.m. ET deadline approaches to submit its 10-Q. Sailpoint CEO &amp; Founder Mark McLane joins Brian for a 1-on-1 to chat company earnings, AI demand and security risks.</description>
-            <guid isPermaLink="false">f23c7734-048a-4637-9b31-066c37ff8504</guid>
-            <link>https://finance.yahoo.com/video/investors-brace-for-market-whipsaw-and-breaking-down-comparisons-of-nvidia-and-enron-150828100.html?.tsrc=rss</link>
-            <pubDate>Wed, 09 Dec 2026 15:08:28 +0000</pubDate>
-            <title>Investors brace for market whipsaw and breaking down comparisons of Nvidia and Enron</title>
-        </item>
-        <item>
-            <description>Video game sales shrank, collectibles grew, and the company said it sold its bitcoin reserve.</description>
-            <guid isPermaLink="false">1b7ad95b-b249-42ac-b1e9-b02bcba27c6d</guid>
-            <link>https://finance.yahoo.com/markets/article/gamestop-stock-rises-as-collectibles-shine-in-q3-video-game-sales-soften-150305373.html?.tsrc=rss</link>
-            <pubDate>Wed, 09 Dec 2026 15:03:05 +0000</pubDate>
-            <title>GameStop stock rises as collectibles shine in Q3, video game sales soften</title>
-        </item>
-        <item>
-            <description>Trump Media named Bitcoin sales as one of four ways it could cover interest on $450 million in borrowing. A wallet linked to the Truth…</description>
-            <guid isPermaLink="false">a795b352-b3fd-34d8-a585-3942aebbc3b2</guid>
-            <link>https://www.ccn.com/news/crypto/trump-media-sell-btc-pay-loan-interest-would-need-sell/?.tsrc=rss</link>
-            <pubDate>Wed, 09 Dec 2026 14:49:12 +0000</pubDate>
-            <title>Trump Media Says It Could Sell Bitcoin to Pay Loan Interest — How Much Would It Need To Sell?</title>
-        </item>
-        <item>
             <description>Investing.com -- The Reserve Bank of India (RBI) is expected to maintain interest rates at its June monetary policy meeting while adopting a more hawkish tone, according to a new report by Bank of America (BofA) Global Research.</description>
             <guid isPermaLink="false">83ef7356-8c6b-31e9-a107-a4e3e71b5642</guid>
             <link>https://finance.yahoo.com/economy/policy/articles/rupee-under-pressure-rbi-unlikely-190501412.html?.tsrc=rss</link>
@@ -130,7 +130,7 @@
             <title>This Indonesian ETF Has A High Yield But Has Notable Risks</title>
         </item>
         <language>en-US</language>
-        <lastBuildDate>Wed, 09 Dec 2026 16:28:56 +0000</lastBuildDate>
+        <lastBuildDate>Wed, 09 Dec 2026 16:33:16 +0000</lastBuildDate>
         <link>http://finance.yahoo.com/q/h?s=BTC-USD</link>
         <title>Yahoo! Finance: BTC-USD News</title>
     </channel>
