@@ -744,7 +744,7 @@ def replay(bars, open_local, rng_min, window_min, hold_min, rr, exclude_day=None
             pl = r["plan"]
             risk = abs(pl["entry"] - pl["stop"])
             if res == "target":
-                rmult = rr
+                rmult = round(abs(pl["target"] - pl["entry"]) / risk, 2) if risk else rr
             elif res == "stop":
                 rmult = -1.0
             else:
