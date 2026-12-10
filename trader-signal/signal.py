@@ -412,9 +412,9 @@ def render_email(card, session_label=None, note=None):
     if card.get("basis_needed"):
         # analysis prices are futures (GC=F); the broker's spot is lower, so give distances from the fill
         entry_txt = ("limit order %s below/above your current price: use the distances" % P(card["entry"])) if card.get("pending") \
-            else "MARKET, at your Exness price (not %s, that is the futures price)" % P(card["entry"])
-        sl_txt = "your entry %s %s  (e.g. %s on futures)" % (sl_sign, P(d_sl), P(card["stop"]))
-        tp_txt = "your entry %s %s  (e.g. %s on futures)" % (tp_sign, P(d_tp), P(card["target"]))
+            else "MARKET at your Exness price"
+        sl_txt = "your fill %s %s  (type the distance, NOT a price from this email)" % (sl_sign, P(d_sl))
+        tp_txt = "your fill %s %s" % (tp_sign, P(d_tp))
     else:
         entry_txt = ("%s (place the order at this price)" % P(card["entry"])) if card.get("pending") \
             else ("~%s (market)" % P(card["entry"]))
@@ -447,7 +447,7 @@ def render_email(card, session_label=None, note=None):
                  if not card.get("pending") else
                  ("Open MT5, %s, %s%s, volume %.2f, at your current price shifted like the futures plan; note the order price E."
                   % (card["symbol"], side.title(), kind.lower(), card["lots"])),
-                 "Type SL = E %s %s and TP = E %s %s yourself (distances, not the futures prices), then read the ticket back."
+                 "Enter first, then open Modify position and type SL = E %s %s and TP = E %s %s (use your fill E, no price from this email), then read the ticket back."
                  % (sl_sign, P(d_sl), tp_sign, P(d_tp)),
                  "Reply in the Claude chat: in at E. At the end: won / lost / closed at X."]
     why = []
