@@ -11,6 +11,13 @@
             <width>144</width>
         </image>
         <item>
+            <description>The retiring "Bitcoin Senator" Cynthia Lummis wants to stop a single asset manager from deciding which coins ETF holders keep if a quantum-driven fork splits Bitcoin—but she's nearly out of time to pass it.</description>
+            <guid isPermaLink="false">1648b315-af4a-352a-b2b3-32f019739f20</guid>
+            <link>https://decrypt.co/384971/bitcoin-senator-final-crypto-bill-quantum-fork-threat?.tsrc=rss</link>
+            <pubDate>Thu, 10 Dec 2026 18:36:04 +0000</pubDate>
+            <title>The Bitcoin Senator's Final Crypto Bill Takes On the Quantum Fork Threat</title>
+        </item>
+        <item>
             <description>Financial stocks were lower in Thursday afternoon trading, with the NYSE Financial Index falling 2%</description>
             <guid isPermaLink="false">09c555a6-f2a7-3674-97f8-a3190c5337e3</guid>
             <link>https://finance.yahoo.com/markets/stocks/articles/sector-financial-stocks-decline-thursday-182542515.html?.tsrc=rss</link>
@@ -116,13 +123,6 @@
             <title>Why Bitcoin's Security Scare Is Overblown: BitGo CEO</title>
         </item>
         <item>
-            <description>Rising interest rates could chill the crypto market for the foreseeable future.</description>
-            <guid isPermaLink="false">7925344e-dacb-33d7-a0f6-1fae458b6396</guid>
-            <link>https://www.fool.com/investing/2026/12/10/the-fed-just-hiked-rates-again-here-s-the-potential-impact-of-higher-interest-rates-on-bitcoin-ethereum-and-solana/?.tsrc=rss</link>
-            <pubDate>Thu, 10 Dec 2026 16:40:01 +0000</pubDate>
-            <title>The Fed Just Hiked Rates Again. Here's the Potential Impact of Higher Interest Rates on Bitcoin, Ethereum, and Solana</title>
-        </item>
-        <item>
             <description>Investing.com -- The Reserve Bank of India (RBI) is expected to maintain interest rates at its June monetary policy meeting while adopting a more hawkish tone, according to a new report by Bank of America (BofA) Global Research.</description>
             <guid isPermaLink="false">83ef7356-8c6b-31e9-a107-a4e3e71b5642</guid>
             <link>https://finance.yahoo.com/economy/policy/articles/rupee-under-pressure-rbi-unlikely-190501412.html?.tsrc=rss</link>
@@ -130,7 +130,7 @@
             <title>Rupee under pressure, but RBI unlikely to rush into rate hikes</title>
         </item>
         <language>en-US</language>
-        <lastBuildDate>Thu, 10 Dec 2026 18:43:56 +0000</lastBuildDate>
+        <lastBuildDate>Thu, 10 Dec 2026 18:48:12 +0000</lastBuildDate>
         <link>http://finance.yahoo.com/q/h?s=BTC-USD</link>
         <title>Yahoo! Finance: BTC-USD News</title>
     </channel>
