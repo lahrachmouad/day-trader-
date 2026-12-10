@@ -53,11 +53,11 @@
             <title>QQQ At $644: Back In Weeks Or 14 Years?</title>
         </item>
         <item>
-            <description>The broad market exchange-traded fund SPDR S&amp;P 500 ETF Trust (SPY) was up 0.4% and the actively trad</description>
-            <guid isPermaLink="false">cce41c4a-73df-3f70-8d16-d0b821c99599</guid>
-            <link>https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-equity-futures-141030673.html?.tsrc=rss</link>
-            <pubDate>Tue, 08 Dec 2026 14:10:30 +0000</pubDate>
-            <title>Exchange-Traded Funds, Equity Futures Higher Pre-Bell Tuesday as Chip Stocks Rebound</title>
+            <description>The Fed raised rates and the regular session barely flinched, yet Nasdaq futures sold off after the bell while bond yields and Asian markets sent conflicting signals. One report due before the open could decide which side is right.</description>
+            <guid isPermaLink="false">50d10ff6-9cc2-3ca5-b3c5-ecbab5364ac8</guid>
+            <link>https://247wallst.com/investing/2026/12/10/stock-futures-tumbled-wednesday-night-after-the-feds-rate-hike/?.tsrc=rss</link>
+            <pubDate>Thu, 10 Dec 2026 14:52:20 +0000</pubDate>
+            <title>Stock Futures Tumbled Wednesday Night After the Fed’s Rate Hike</title>
         </item>
         <item>
             <description>The Dow Jones index sells off Thursday on the CPI inflation report. Broadcom and Nvidia are key movers.</description>
@@ -81,13 +81,6 @@
             <title>Is AI A Bubble For QQQ? Follow The Cash</title>
         </item>
         <item>
-            <description>Futures are bouncing after NVIDIA dragged tech lower, but a Fed meeting that starts today could hand Wall Street a rate hike into a weakening job market. Will the rebound hold when the central bank speaks?</description>
-            <guid isPermaLink="false">e796d645-ab21-38c3-a57a-9bce700e184c</guid>
-            <link>https://247wallst.com/investing/2026/12/08/stock-market-today-dow-sp-500-and-nasdaq-in-focus-at-the-opening-bell-6/?.tsrc=rss</link>
-            <pubDate>Tue, 08 Dec 2026 14:15:36 +0000</pubDate>
-            <title>Stock Market Today: Dow, S&amp;P 500, and Nasdaq in Focus at the Opening Bell</title>
-        </item>
-        <item>
             <description>A stalled West Virginia data center has Wall Street asking who will actually pay for the AI buildout. With a hot inflation report landing before the bell, tech faces a double test that could decide the next move.</description>
             <guid isPermaLink="false">79efa319-0170-3c39-8b34-9192898896c7</guid>
             <link>https://247wallst.com/investing/2026/12/10/nasdaq-composite-today-inflation-and-ai-financing-jitters-raising-tech-fears/?.tsrc=rss</link>
@@ -107,6 +100,13 @@
             <link>https://247wallst.com/investing/2026/12/09/vix-today-what-wall-streets-fear-gauge-is-telling-investors-after-the-opening-bell-2/?.tsrc=rss</link>
             <pubDate>Wed, 09 Dec 2026 15:44:07 +0000</pubDate>
             <title>VIX Today: What Wall Street’s Fear Gauge Is Telling Investors After the Opening Bell</title>
+        </item>
+        <item>
+            <description>NVIDIA is climbing while the rest of the market sags, and a filing deadline lands on the same day as a Fed decision. Which one will decide whether tech holds its ground by Thursday?</description>
+            <guid isPermaLink="false">fdcd2a1a-6758-3032-b34f-d2f9cb0405c3</guid>
+            <link>https://247wallst.com/investing/2026/12/09/stock-market-today-dow-sp-500-and-nasdaq-in-focus-at-the-opening-bell-7/?.tsrc=rss</link>
+            <pubDate>Wed, 09 Dec 2026 15:18:47 +0000</pubDate>
+            <title>Stock Market Today: Dow, S&amp;P 500, and Nasdaq in Focus at the Opening Bell</title>
         </item>
         <item>
             <description>The last time the Fed has made a move on the Fed funds rate was in September of this year, which was also a +25 bps hike.</description>
@@ -136,8 +136,15 @@
             <pubDate>Tue, 08 Dec 2026 14:21:11 +0000</pubDate>
             <title>S&amp;P 500 Today: What Investors Need to Know Before the Stock Market Opens</title>
         </item>
+        <item>
+            <description>The Dow Jones index falls Wednesday after the Fed raises its key interest rate.</description>
+            <guid isPermaLink="false">a2a43f41-6242-376e-8a19-f71f91ed563c</guid>
+            <link>https://finance.yahoo.com/m/a2a43f41-6242-376e-8a19-f71f91ed563c/stock-market-today%3A-nasdaq.html?.tsrc=rss</link>
+            <pubDate>Wed, 09 Dec 2026 21:40:46 +0000</pubDate>
+            <title>Stock Market Today: Nasdaq Reverses Higher As U.S. Shutdown Looms; Nvidia 10-Q On Watch</title>
+        </item>
         <language>en-US</language>
-        <lastBuildDate>Thu, 10 Dec 2026 15:08:07 +0000</lastBuildDate>
+        <lastBuildDate>Thu, 10 Dec 2026 15:12:23 +0000</lastBuildDate>
         <link>http://finance.yahoo.com/q/h?s=QQQ</link>
         <title>Yahoo! Finance: QQQ News</title>
     </channel>
