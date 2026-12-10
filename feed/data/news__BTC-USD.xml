@@ -11,6 +11,13 @@
             <width>144</width>
         </image>
         <item>
+            <description>The Fed's dot plot now shows two more rate hikes in 2027 as 17 of 18 officials expect at least two, up from September.</description>
+            <guid isPermaLink="false">6e2ced8d-e071-3bdc-94e9-e4ff5d054ab0</guid>
+            <link>https://beincrypto.com/fed-dot-plot-two-hikes-2027/?.tsrc=rss</link>
+            <pubDate>Thu, 10 Dec 2026 08:00:00 +0000</pubDate>
+            <title>Fed Dot Plot Flips From Pause to Two More Hikes in 2027</title>
+        </item>
+        <item>
             <description>In a post on X, the Kobeissi Letter said speculative long positioning in Bitcoin futures, as a percentage of open interest, is up to 12%, nearing record-high levels.</description>
             <guid isPermaLink="false">aea845c9-8848-3a66-a033-8fbe8a05d0f5</guid>
             <link>https://stocktwits.com/news-articles/markets/cryptocurrency/bitcoin-fails-to-hold-50-000-speculative-long-positioning-in-btc-futures-near-record-high-despite-crypto-downturn/cN5ZHbRR9DM?.tsrc=rss</link>
@@ -81,6 +88,13 @@
             <title>How Bitcoin’s ‘Crisis of Confidence’ Could Become ETH’s ‘Huge Opportunity’</title>
         </item>
         <item>
+            <description>RResearchers said in a report that it would take 13 quantum computers operating simultaneously and powered by technology yet to be developed to crack a single Bitcoin private key in about 21 seconds.</description>
+            <guid isPermaLink="false">8a356b8f-d089-31da-8e44-58bcd82da488</guid>
+            <link>https://stocktwits.com/news-articles/markets/cryptocurrency/btc-coin-mstr-asst-hood-jump-google-research-bitcoin-quantum-threat/cN5ZZsIR9DB?.tsrc=rss</link>
+            <pubDate>Thu, 10 Dec 2026 01:26:52 +0000</pubDate>
+            <title>BTC, COIN, MSTR, ASST, HOOD Jump: Google Research Says Bitcoin Quantum Threat Requires 13 Machines Yet To Be Developed</title>
+        </item>
+        <item>
             <description>Core Scientific (NasdaqGS:CORZ) appointed Brittany Miller as Chief Operating Officer to lead its data center expansion and AI infrastructure push. Miller brings leadership experience from NTT, Microsoft, and Intel, with a background in large scale cloud and data center operations. The new COO role is tied to Core Scientific's shift toward colocation and high performance computing services away from Bitcoin mining. Brittany Miller's appointment to lead AI and high performance computing build...</description>
             <guid isPermaLink="false">e24567b7-24d5-32b4-a7c6-d50755b28fb1</guid>
             <link>https://finance.yahoo.com/technology/ai/articles/core-scientific-corz-names-brittany-011745233.html?.tsrc=rss</link>
@@ -122,22 +136,8 @@
             <pubDate>Wed, 09 Dec 2026 23:57:00 +0000</pubDate>
             <title>Bitcoin holds No. 53 spot on the Roundtable 100</title>
         </item>
-        <item>
-            <description>A new Google paper says future quantum computers could crack a bitcoin key in about 21 seconds. Bitcoin rallied anyway.</description>
-            <guid isPermaLink="false">6a43d489-0e25-3e79-a3be-0bf795baca8d</guid>
-            <link>https://www.fool.com/investing/2026/12/09/why-bitcoin-is-gaining-again/?.tsrc=rss</link>
-            <pubDate>Wed, 09 Dec 2026 23:28:02 +0000</pubDate>
-            <title>Why Bitcoin Is Gaining Again</title>
-        </item>
-        <item>
-            <description>Bitcoin reclaimed $50,000 as sweeping changes to retirement investment rules and new blockchain security initiatives reshaped the outlook for cryptocurrency markets.</description>
-            <guid isPermaLink="false">f3180004-6938-38fc-8ec3-7ebc21d24030</guid>
-            <link>https://www.fool.com/coverage/stock-market-today/2026/12/09/1-crypto-market-today-dec-9-bitcoin-climbs-past-usd50-000-as-fed-raises-rates-and-wall-street-gets-a-major-crypto-policy-boost/?.tsrc=rss</link>
-            <pubDate>Wed, 09 Dec 2026 22:53:06 +0000</pubDate>
-            <title>1. Crypto Market Today, Dec. 9: Bitcoin Climbs Past $50,000 as Fed Raises Rates and Wall Street Gets a Major Crypto Policy Boost</title>
-        </item>
         <language>en-US</language>
-        <lastBuildDate>Thu, 10 Dec 2026 08:24:58 +0000</lastBuildDate>
+        <lastBuildDate>Thu, 10 Dec 2026 09:20:31 +0000</lastBuildDate>
         <link>http://finance.yahoo.com/q/h?s=BTC-USD</link>
         <title>Yahoo! Finance: BTC-USD News</title>
     </channel>
