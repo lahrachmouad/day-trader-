@@ -11,6 +11,13 @@
             <width>144</width>
         </image>
         <item>
+            <description>Broad Market Indicators Broad-market exchange-traded funds IWM and IVV fell. Actively traded I</description>
+            <guid isPermaLink="false">0bc66019-0fd8-3f89-9711-b9a2e7990aaa</guid>
+            <link>https://finance.yahoo.com/markets/articles/exchange-traded-funds-lower-us-181635010.html?.tsrc=rss</link>
+            <pubDate>Thu, 10 Dec 2026 18:16:35 +0000</pubDate>
+            <title>Exchange-Traded Funds Lower as US Equities Decline After Midday</title>
+        </item>
+        <item>
             <description>The broad market exchange-traded fund SPDR S&amp;P 500 ETF Trust (SPY) was down 0.4% and the actively tr</description>
             <guid isPermaLink="false">ed062af0-b415-3d30-a5cf-9df4b5be1476</guid>
             <link>https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-equity-futures-141618662.html?.tsrc=rss</link>
@@ -60,13 +67,6 @@
             <title>Stock Futures Tumbled Wednesday Night After the Fed’s Rate Hike</title>
         </item>
         <item>
-            <description>The Dow Jones index sells off Thursday on the CPI inflation report. Broadcom and Nvidia are key movers.</description>
-            <guid isPermaLink="false">776e7730-6ce1-3c7e-aa3f-9806f79ad674</guid>
-            <link>https://finance.yahoo.com/m/776e7730-6ce1-3c7e-aa3f-9806f79ad674/stock-market-today%3A-dow.html?.tsrc=rss</link>
-            <pubDate>Thu, 10 Dec 2026 14:46:30 +0000</pubDate>
-            <title>Stock Market Today: Dow Slides On Inflation Data; Broadcom, Nvidia Are Key Movers (Live Coverage)</title>
-        </item>
-        <item>
             <description>While tech funds bled and the Nasdaq slid, one payments giant quietly set an all-time high. One cash flow warning sign and a hefty tax bill complicate the case for cashing out now.</description>
             <guid isPermaLink="false">65f40506-990f-364f-8fe3-016a7be00043</guid>
             <link>https://247wallst.com/investing/2026/12/08/mastercard-stock-just-hit-a-record-while-the-market-fell-time-to-take-profits/?.tsrc=rss</link>
@@ -79,6 +79,13 @@
             <link>https://www.trefis.com/stock/amzn/articles/632124/is-ai-a-bubble-for-qqq-follow-the-cash/2026-12-08?.tsrc=rss</link>
             <pubDate>Tue, 08 Dec 2026 14:38:29 +0000</pubDate>
             <title>Is AI A Bubble For QQQ? Follow The Cash</title>
+        </item>
+        <item>
+            <description>Chipotle's shares just jumped on a wave of analyst optimism, yet profits keep shrinking and the rally may owe more to money fleeing AI stocks than to burritos. Who is really driving this move, and how long can it last?</description>
+            <guid isPermaLink="false">e7d681bc-5fb0-35b4-a5b8-d4eaeeb98512</guid>
+            <link>https://247wallst.com/investing/2026/12/10/chipotle-stock-just-hit-its-highest-close-since-january-time-to-take-profits/?.tsrc=rss</link>
+            <pubDate>Thu, 10 Dec 2026 17:28:42 +0000</pubDate>
+            <title>Chipotle Stock Just Hit Its Highest Close Since January. Time to Take Profits?</title>
         </item>
         <item>
             <description>A stalled West Virginia data center has Wall Street asking who will actually pay for the AI buildout. With a hot inflation report landing before the bell, tech faces a double test that could decide the next move.</description>
@@ -136,15 +143,8 @@
             <pubDate>Tue, 08 Dec 2026 14:21:11 +0000</pubDate>
             <title>S&amp;P 500 Today: What Investors Need to Know Before the Stock Market Opens</title>
         </item>
-        <item>
-            <description>The Dow Jones index falls Wednesday after the Fed raises its key interest rate.</description>
-            <guid isPermaLink="false">a2a43f41-6242-376e-8a19-f71f91ed563c</guid>
-            <link>https://finance.yahoo.com/m/a2a43f41-6242-376e-8a19-f71f91ed563c/stock-market-today%3A-nasdaq.html?.tsrc=rss</link>
-            <pubDate>Wed, 09 Dec 2026 21:40:46 +0000</pubDate>
-            <title>Stock Market Today: Nasdaq Reverses Higher As U.S. Shutdown Looms; Nvidia 10-Q On Watch</title>
-        </item>
         <language>en-US</language>
-        <lastBuildDate>Thu, 10 Dec 2026 15:18:07 +0000</lastBuildDate>
+        <lastBuildDate>Thu, 10 Dec 2026 18:22:10 +0000</lastBuildDate>
         <link>http://finance.yahoo.com/q/h?s=QQQ</link>
         <title>Yahoo! Finance: QQQ News</title>
     </channel>
