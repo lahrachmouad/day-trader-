@@ -108,6 +108,22 @@
    "phase": 1,
    "note": "stopped 3 min after entry, real -46.85 USD",
    "warnings": []
+  },
+  {
+   "date": "2026-12-10",
+   "pair": "XAUUSD",
+   "strategy": "London band",
+   "side": "buy",
+   "entry": 3770.087,
+   "sl": 3762.4,
+   "tp": 3784.33,
+   "exit": 3762.329,
+   "result": "loss",
+   "r": -1.0,
+   "pnl": -50.0,
+   "phase": 1,
+   "note": "stopped 09:17 local, -46.55 USD",
+   "warnings": []
   }
  ],
  "phases": [],
