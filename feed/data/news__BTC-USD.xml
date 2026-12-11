@@ -11,6 +11,13 @@
             <width>144</width>
         </image>
         <item>
+            <description>GameStop's plan to double its share count, Principal's 401(k) outage stretching into a second week, and oil's worst day in months all hit investors on Friday.</description>
+            <guid isPermaLink="false">bd8e7b3a-224f-3006-9f0d-a8530e54eeb3</guid>
+            <link>https://www.fool.com/investing/2026/12/11/lunchtime-news-gamestop-dilutes-principal-locks-out-savers-and-oil-crashes-below-usd85/?.tsrc=rss</link>
+            <pubDate>Fri, 11 Dec 2026 18:43:15 +0000</pubDate>
+            <title>Lunchtime News: GameStop Dilutes, Principal Locks Out Savers, and Oil Crashes Below $85</title>
+        </item>
+        <item>
             <description>The threat isn't immediate, but it gives Bitcoin's developers a clock to beat.</description>
             <guid isPermaLink="false">62f2e351-c8d6-34ec-a36a-1a0d91326fb5</guid>
             <link>https://www.fool.com/investing/2026/12/11/the-nsa-issued-a-big-quantum-warning-here-s-what-it-means-for-bitcoin-in-2027/?.tsrc=rss</link>
@@ -143,15 +150,8 @@
             <pubDate>Fri, 11 Dec 2026 15:47:02 +0000</pubDate>
             <title>Ripple Partner SBI Is Down $111 Million on an XRP Stock. What Went Wrong?</title>
         </item>
-        <item>
-            <description>One network already flipped the switch on quantum-proof signatures, yet traders shrugged and its price slid anyway. Four major chains face the same looming threat, but only one has moved beyond promises, and even that protection has a catch.</description>
-            <guid isPermaLink="false">75b269d6-c42f-3515-b797-ebc10f6e8411</guid>
-            <link>https://247wallst.com/investing/cryptocurrency/2026/12/11/could-hedera-and-sui-become-quantum-resistant-before-bitcoin-and-ethereum/?.tsrc=rss</link>
-            <pubDate>Fri, 11 Dec 2026 15:34:53 +0000</pubDate>
-            <title>Could Hedera and Sui Become Quantum-Resistant Before Bitcoin and Ethereum?</title>
-        </item>
         <language>en-US</language>
-        <lastBuildDate>Fri, 11 Dec 2026 18:49:32 +0000</lastBuildDate>
+        <lastBuildDate>Fri, 11 Dec 2026 18:53:48 +0000</lastBuildDate>
         <link>http://finance.yahoo.com/q/h?s=BTC-USD</link>
         <title>Yahoo! Finance: BTC-USD News</title>
     </channel>
