@@ -11,6 +11,13 @@
             <width>144</width>
         </image>
         <item>
+            <description>Energy stocks were lower Friday afternoon, with the NYSE Energy Sector Index and the State Street En</description>
+            <guid isPermaLink="false">03a927b4-bb14-3d01-9173-971607c74448</guid>
+            <link>https://finance.yahoo.com/energy/articles/sector-energy-181843624.html?.tsrc=rss</link>
+            <pubDate>Fri, 11 Dec 2026 18:18:43 +0000</pubDate>
+            <title>Sector Update: Energy</title>
+        </item>
+        <item>
             <description>(Updates with latest market prices and developments.) US benchmark equity indexes were higher int</description>
             <guid isPermaLink="false">015e9927-6844-34f5-a3c3-96d39440e095</guid>
             <link>https://finance.yahoo.com/markets/stocks/articles/equity-markets-rise-intraday-oil-175445165.html?.tsrc=rss</link>
@@ -108,15 +115,8 @@
             <pubDate>Fri, 11 Dec 2026 17:41:29 +0000</pubDate>
             <title>Stock Market Midday, Dec. 11: Tech Shares Show Signs of Recovery, Micron Climbs 7%</title>
         </item>
-        <item>
-            <description>Energy stocks were lower Friday afternoon, with the NYSE Energy Sector Index and the State Street En</description>
-            <guid isPermaLink="false">03a927b4-bb14-3d01-9173-971607c74448</guid>
-            <link>https://finance.yahoo.com/energy/articles/sector-energy-181843624.html?.tsrc=rss</link>
-            <pubDate>Fri, 11 Dec 2026 18:18:43 +0000</pubDate>
-            <title>Sector Update: Energy</title>
-        </item>
         <language>en-US</language>
-        <lastBuildDate>Fri, 11 Dec 2026 18:28:25 +0000</lastBuildDate>
+        <lastBuildDate>Fri, 11 Dec 2026 18:32:38 +0000</lastBuildDate>
         <link>http://finance.yahoo.com/q/h?s=CL=F</link>
         <title>Yahoo! Finance: CL=F News</title>
     </channel>
