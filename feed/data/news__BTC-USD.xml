@@ -11,6 +11,13 @@
             <width>144</width>
         </image>
         <item>
+            <description>The tech-heavy Nasdaq composite falls Friday as oil prices plunge. Anthropic stock rallies Friday.</description>
+            <guid isPermaLink="false">a26165e1-cc34-38e9-b6f2-cf2bfe478853</guid>
+            <link>https://finance.yahoo.com/m/a26165e1-cc34-38e9-b6f2-cf2bfe478853/stock-market-today%3A-nasdaq.html?.tsrc=rss</link>
+            <pubDate>Fri, 11 Dec 2026 15:34:46 +0000</pubDate>
+            <title>Stock Market Today: Nasdaq Rises After Market Sell-Off; Oil Plunges, Airlines Jump (Live Coverage)</title>
+        </item>
+        <item>
             <description>Bitcoin (CRYPTO: $BTC) could reach a new all-time high in 2027, although the next record may not mark the peak of i...</description>
             <guid isPermaLink="false">708b9a33-61d9-3c66-8208-320ea018a035</guid>
             <link>https://www.cryptoprowl.com/releases/bitcoin-to-hit-new-all-time-high-in-2027-21shares-8355?.tsrc=rss</link>
@@ -37,13 +44,6 @@
             <link>https://247wallst.com/investing/cryptocurrency/2026/12/11/you-can-now-borrow-against-your-xrp-what-happens-if-xrps-price-falls/?.tsrc=rss</link>
             <pubDate>Fri, 11 Dec 2026 14:56:11 +0000</pubDate>
             <title>You Can Now Borrow Against Your XRP. What Happens if XRP’s Price Falls?</title>
-        </item>
-        <item>
-            <description>The tech-heavy Nasdaq composite falls Friday as oil prices plunge. Anthropic stock rallies Friday.</description>
-            <guid isPermaLink="false">a26165e1-cc34-38e9-b6f2-cf2bfe478853</guid>
-            <link>https://finance.yahoo.com/m/a26165e1-cc34-38e9-b6f2-cf2bfe478853/stock-market-today%3A-nasdaq.html?.tsrc=rss</link>
-            <pubDate>Fri, 11 Dec 2026 14:51:11 +0000</pubDate>
-            <title>Stock Market Today: Nasdaq Flat After Market Sell-Off As Oil Prices Plunge; Anthropic Moves Up (Live Coverage)</title>
         </item>
         <item>
             <description>Bitcoin (CRYPTO: $BTC) is on the cusp of a record losing streak.</description>
@@ -144,7 +144,7 @@
             <title>Bitcoin Fell Below $50,000 for the First Time Since 2024. Here's What History Says Happens Next.</title>
         </item>
         <language>en-US</language>
-        <lastBuildDate>Fri, 11 Dec 2026 15:41:56 +0000</lastBuildDate>
+        <lastBuildDate>Fri, 11 Dec 2026 15:46:06 +0000</lastBuildDate>
         <link>http://finance.yahoo.com/q/h?s=BTC-USD</link>
         <title>Yahoo! Finance: BTC-USD News</title>
     </channel>
