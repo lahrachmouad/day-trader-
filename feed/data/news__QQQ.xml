@@ -11,6 +11,20 @@
             <width>144</width>
         </image>
         <item>
+            <description>Broad Market Indicators Broad-market exchange-traded funds IWM and IVV rose. Actively traded I</description>
+            <guid isPermaLink="false">a2fb6ac3-be97-31c9-9fdd-d93d49c2f5fc</guid>
+            <link>https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-higher-us-181454732.html?.tsrc=rss</link>
+            <pubDate>Fri, 11 Dec 2026 18:14:54 +0000</pubDate>
+            <title>Exchange-Traded Funds Higher as US Equities Advance After Midday</title>
+        </item>
+        <item>
+            <description>A stalled West Virginia data center, hot inflation, and a surprise Fed hike have rattled the AI trade. Two specific price levels could show whether this selloff is contained or about to spread.</description>
+            <guid isPermaLink="false">fb2b0649-1a6f-309c-8c7e-e5ecd223e80f</guid>
+            <link>https://247wallst.com/investing/2026/12/11/the-nasdaqs-2026-gain-is-almost-gone-after-a-3-plunge/?.tsrc=rss</link>
+            <pubDate>Fri, 11 Dec 2026 17:13:28 +0000</pubDate>
+            <title>The Nasdaq’s 2026 Gain Is Almost Gone After a 3% Plunge</title>
+        </item>
+        <item>
             <description>Has the QQQ already bottomed out from its peak?</description>
             <guid isPermaLink="false">c7ef4fec-cacc-3984-99d5-6906d1406054</guid>
             <link>https://www.fool.com/investing/2026/12/11/is-it-too-late-to-buy-the-invesco-qqq-heres-what-history-actually-shows/?.tsrc=rss</link>
@@ -32,20 +46,6 @@
             <title>Exchange-Traded Funds Lower as US Equities Decline After Midday</title>
         </item>
         <item>
-            <description>The broad market exchange-traded fund SPDR S&amp;P 500 ETF Trust (SPY) was down 0.4% and the actively tr</description>
-            <guid isPermaLink="false">ed062af0-b415-3d30-a5cf-9df4b5be1476</guid>
-            <link>https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-equity-futures-141618662.html?.tsrc=rss</link>
-            <pubDate>Thu, 10 Dec 2026 14:16:18 +0000</pubDate>
-            <title>Exchange-Traded Funds, Equity Futures Lower Pre-Bell Thursday Amid Fed's Interest Rate Hike</title>
-        </item>
-        <item>
-            <description>Broad Market Indicators Broad-market exchange-traded fund IWM rose while IVV fell. Actively tr</description>
-            <guid isPermaLink="false">a115cf1c-b285-31de-8cb2-d0c5af69c901</guid>
-            <link>https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-mixed-us-180918769.html?.tsrc=rss</link>
-            <pubDate>Wed, 09 Dec 2026 18:09:18 +0000</pubDate>
-            <title>Exchange-Traded Funds Mixed as US Equities Fall After Midday</title>
-        </item>
-        <item>
             <description>The broad market exchange-traded fund SPDR S&amp;P 500 ETF Trust (SPY) was down 0.1% and the actively tr</description>
             <guid isPermaLink="false">a9b337c5-e6c4-35ea-8c8b-f82ef0d94874</guid>
             <link>https://finance.yahoo.com/markets/articles/exchange-traded-funds-mixed-equity-140613996.html?.tsrc=rss</link>
@@ -60,11 +60,32 @@
             <title>Invesco QQQ Is Set to Add Anthropic on Dec. 21. I Don't Think That's a Reason to Buy the Fund.</title>
         </item>
         <item>
-            <description>The Fed raised rates and the regular session barely flinched, yet Nasdaq futures sold off after the bell while bond yields and Asian markets sent conflicting signals. One report due before the open could decide which side is right.</description>
-            <guid isPermaLink="false">50d10ff6-9cc2-3ca5-b3c5-ecbab5364ac8</guid>
-            <link>https://247wallst.com/investing/2026/12/10/stock-futures-tumbled-wednesday-night-after-the-feds-rate-hike/?.tsrc=rss</link>
-            <pubDate>Thu, 10 Dec 2026 14:52:20 +0000</pubDate>
-            <title>Stock Futures Tumbled Wednesday Night After the Fed’s Rate Hike</title>
+            <description>Two economic developments could change the Fed's next move.</description>
+            <guid isPermaLink="false">a29675df-3ebd-31de-b391-abcaae338601</guid>
+            <link>https://finance.yahoo.com/economy/policy/articles/vanguard-drops-surprising-fed-rate-172800481.html?.tsrc=rss</link>
+            <pubDate>Fri, 11 Dec 2026 17:28:00 +0000</pubDate>
+            <title>Vanguard Drops Surprising Take on Fed Rate Hikes in 2027</title>
+        </item>
+        <item>
+            <description>A sudden jolt in Wall Street's fear gauge has rattled tech, small caps, and blue chips alike, and a 2:00 p.m. Fed announcement could decide whether the panic fades or deepens. Four forces are pulling the strings.</description>
+            <guid isPermaLink="false">8541f342-4141-3b55-8747-ed6848c085ad</guid>
+            <link>https://247wallst.com/investing/2026/12/11/vix-today-what-wall-streets-fear-gauge-is-telling-investors-this-morning/?.tsrc=rss</link>
+            <pubDate>Fri, 11 Dec 2026 16:50:57 +0000</pubDate>
+            <title>VIX Today: What Wall Street’s Fear Gauge Is Telling Investors This Morning</title>
+        </item>
+        <item>
+            <description>The stock market is starting to rebound, but not every sector is getting in on the action.</description>
+            <guid isPermaLink="false">5a33f28f-b581-3224-9f84-fa39575cb46b</guid>
+            <link>https://finance.yahoo.com/m/5a33f28f-b581-3224-9f84-fa39575cb46b/these-sectors-are-bouncing.html?.tsrc=rss</link>
+            <pubDate>Fri, 11 Dec 2026 15:47:07 +0000</pubDate>
+            <title>These Sectors Are Bouncing Back</title>
+        </item>
+        <item>
+            <description>One missed earnings estimate ended a six-quarter beat streak and erased a huge chunk of ServiceNow's value. Analysts still cling to their Buy ratings, but the numbers underneath are shifting, and one upcoming report could decide who is right.</description>
+            <guid isPermaLink="false">3fddbdc9-e28a-3ad0-a9c1-b28ed5f838f3</guid>
+            <link>https://247wallst.com/investing/2026/12/11/servicenow-dropped-nearly-40-over-3-months-this-analyst-predicts-130-gains-following-post-earnings-adjustments/?.tsrc=rss</link>
+            <pubDate>Fri, 11 Dec 2026 15:45:44 +0000</pubDate>
+            <title>ServiceNow Dropped Nearly 40% Over 3 Months: This Analyst Predicts 130% Gains Following Post-Earnings Adjustments</title>
         </item>
         <item>
             <description>Concerns over AI buildouts in general and NVIDIA in specific helped stock holders sell - sell - sell yesterday.</description>
@@ -122,22 +143,8 @@
             <pubDate>Thu, 10 Dec 2026 17:28:42 +0000</pubDate>
             <title>Chipotle Stock Just Hit Its Highest Close Since January. Time to Take Profits?</title>
         </item>
-        <item>
-            <description>A stalled West Virginia data center has Wall Street asking who will actually pay for the AI buildout. With a hot inflation report landing before the bell, tech faces a double test that could decide the next move.</description>
-            <guid isPermaLink="false">79efa319-0170-3c39-8b34-9192898896c7</guid>
-            <link>https://247wallst.com/investing/2026/12/10/nasdaq-composite-today-inflation-and-ai-financing-jitters-raising-tech-fears/?.tsrc=rss</link>
-            <pubDate>Thu, 10 Dec 2026 13:28:32 +0000</pubDate>
-            <title>Nasdaq Composite Today: Inflation and AI Financing Jitters Raising Tech Fears</title>
-        </item>
-        <item>
-            <description>A paused data-center project has futures wobbling, while ETF quotes tell a calmer story. Before Jensen Huang faces closed-door questions in Congress, one inflation report could decide whether the AI trade holds or cracks.</description>
-            <guid isPermaLink="false">8e74abeb-cd2a-3574-a8dd-556ca997ce7d</guid>
-            <link>https://247wallst.com/?p=1729135&amp;.tsrc=rss</link>
-            <pubDate>Thu, 10 Dec 2026 13:24:27 +0000</pubDate>
-            <title>Stock Market Today: The Fed, Inflation, NVIDIA, and Jensen Huang Set to Make For a Volatile Morning</title>
-        </item>
         <language>en-US</language>
-        <lastBuildDate>Fri, 11 Dec 2026 15:51:48 +0000</lastBuildDate>
+        <lastBuildDate>Fri, 11 Dec 2026 18:22:26 +0000</lastBuildDate>
         <link>http://finance.yahoo.com/q/h?s=QQQ</link>
         <title>Yahoo! Finance: QQQ News</title>
     </channel>
