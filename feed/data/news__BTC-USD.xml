@@ -11,6 +11,13 @@
             <width>144</width>
         </image>
         <item>
+            <description>The threat isn't immediate, but it gives Bitcoin's developers a clock to beat.</description>
+            <guid isPermaLink="false">62f2e351-c8d6-34ec-a36a-1a0d91326fb5</guid>
+            <link>https://www.fool.com/investing/2026/12/11/the-nsa-issued-a-big-quantum-warning-here-s-what-it-means-for-bitcoin-in-2027/?.tsrc=rss</link>
+            <pubDate>Fri, 11 Dec 2026 18:31:01 +0000</pubDate>
+            <title>The NSA Issued a Big Quantum Warning. Here's What It Means for Bitcoin in 2027.</title>
+        </item>
+        <item>
             <description>Strategy now trades below the value of the bitcoin it holds, and that gap once powered a billion-dollar-a-day capital machine. Can the premium return before dilution, dividends, and quantum fears drag the stock lower?</description>
             <guid isPermaLink="false">7fda560e-3328-3a12-87fd-01ea7034a7e9</guid>
             <link>https://247wallst.com/investing/2026/12/11/strategys-valuation-premium-could-become-its-biggest-stock-catalyst/?.tsrc=rss</link>
@@ -143,15 +150,8 @@
             <pubDate>Fri, 11 Dec 2026 15:33:00 +0000</pubDate>
             <title>Bitcoin to Hit New All-Time High in 2027: 21shares</title>
         </item>
-        <item>
-            <description>BitOK found Satoshi's 1.1 million BTC untouched since 2010, traced last week's transfer to another miner, and linked his code to Microsoft.</description>
-            <guid isPermaLink="false">44c0b1b4-ad42-3f31-b633-24f9138e4864</guid>
-            <link>https://beincrypto.com/satoshi-nakamoto-bitcoin-microsoft-code-bitok/?utm_source=yahoo&amp;utm_medium=syndication&amp;.tsrc=rss</link>
-            <pubDate>Fri, 11 Dec 2026 15:19:42 +0000</pubDate>
-            <title>Satoshi's $50 Billion in Bitcoin Never Moved, and His Code Style Points to Microsoft</title>
-        </item>
         <language>en-US</language>
-        <lastBuildDate>Fri, 11 Dec 2026 18:36:51 +0000</lastBuildDate>
+        <lastBuildDate>Fri, 11 Dec 2026 18:41:11 +0000</lastBuildDate>
         <link>http://finance.yahoo.com/q/h?s=BTC-USD</link>
         <title>Yahoo! Finance: BTC-USD News</title>
     </channel>
