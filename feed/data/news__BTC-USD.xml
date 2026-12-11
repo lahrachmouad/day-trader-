@@ -11,18 +11,81 @@
             <width>144</width>
         </image>
         <item>
-            <description>The Dow Jones index rises Friday as oil prices plunge. Anthropic stock rallies premarket Friday.</description>
+            <description>The tech-heavy Nasdaq composite falls Friday as oil prices plunge. Anthropic stock rallies Friday.</description>
             <guid isPermaLink="false">a26165e1-cc34-38e9-b6f2-cf2bfe478853</guid>
             <link>https://finance.yahoo.com/m/a26165e1-cc34-38e9-b6f2-cf2bfe478853/stock-market-today%3A-nasdaq.html?.tsrc=rss</link>
-            <pubDate>Fri, 11 Dec 2026 13:12:17 +0000</pubDate>
-            <title>Stock Market Today: Nasdaq Ticks Higher After Market Sell-Off As Oil Plunges; Anthropic Rallies (Live Coverage)</title>
+            <pubDate>Fri, 11 Dec 2026 14:51:11 +0000</pubDate>
+            <title>Stock Market Today: Nasdaq Flat After Market Sell-Off As Oil Prices Plunge; Anthropic Moves Up (Live Coverage)</title>
+        </item>
+        <item>
+            <description>Bitcoin (CRYPTO: $BTC) is on the cusp of a record losing streak.</description>
+            <guid isPermaLink="false">5d6a9a0a-b3e4-339e-8d93-792eccab79c7</guid>
+            <link>https://www.cryptoprowl.com/releases/bitcoin-heads-for-record-losing-streak-8346?.tsrc=rss</link>
+            <pubDate>Fri, 11 Dec 2026 14:14:00 +0000</pubDate>
+            <title>Bitcoin Heads For Record Losing Streak</title>
+        </item>
+        <item>
+            <description>Wall Street investment bank Goldman Sachs (NYSE: $GS) has canceled its planned Bitcoin Premium Income ETF (CRYPTO: ...</description>
+            <guid isPermaLink="false">aa82505d-23d4-3cc0-bea8-7afad530762d</guid>
+            <link>https://www.cryptoprowl.com/releases/goldman-sachs-cancels-bitcoin-income-etf-before-it-launches-8345?.tsrc=rss</link>
+            <pubDate>Fri, 11 Dec 2026 14:12:00 +0000</pubDate>
+            <title>Goldman Sachs Cancels Bitcoin Income ETF Before It Launches</title>
+        </item>
+        <item>
+            <description>The broad market exchange-traded fund SPDR S&amp;P 500 ETF Trust (SPY) was down 0.1% and the actively tr</description>
+            <guid isPermaLink="false">a9b337c5-e6c4-35ea-8c8b-f82ef0d94874</guid>
+            <link>https://finance.yahoo.com/markets/articles/exchange-traded-funds-mixed-equity-140613996.html?.tsrc=rss</link>
+            <pubDate>Fri, 11 Dec 2026 14:06:13 +0000</pubDate>
+            <title>Exchange-Traded Funds Mixed, Equity Futures Higher Pre-Bell Friday as Oil Prices Fall</title>
+        </item>
+        <item>
+            <description>US stock futures (ES=F, NQ=F, YM=F) remain unsteady Friday morning after yesterday's broader market sell-off. The 8:30 Hosts Julie Hyman, Jake Conley, and Pras Subramanian outline the wave of uncertainty written in various economic data that investors are digesting.</description>
+            <guid isPermaLink="false">00d5933e-f9f1-4197-a122-530db48e9f90</guid>
+            <link>https://finance.yahoo.com/video/fed-inflation-uncertainties-persist-after-brutal-sell-off-135423344.html?.tsrc=rss</link>
+            <pubDate>Fri, 11 Dec 2026 13:54:23 +0000</pubDate>
+            <title>Fed, inflation uncertainties persist after brutal sell-off</title>
+        </item>
+        <item>
+            <description>Scott Melker discusses stablecoin issuer Tether's plans to invest in Ethena Labs "The Daily Wolf with Scott Melker" airs every day at 12:00 p.m. Tune in for your daily dose of all things crypto.</description>
+            <guid isPermaLink="false">a41ed39c-d598-4d6e-8b75-003f40e3c9a7</guid>
+            <link>https://finance.yahoo.com/video/tether-backs-ethenas-digital-dollar-expansion-132959791.html?.tsrc=rss</link>
+            <pubDate>Fri, 11 Dec 2026 13:29:59 +0000</pubDate>
+            <title>Tether backs Ethena's digital dollar expansion</title>
+        </item>
+        <item>
+            <description>News of the Day for Dec. 11, 2026</description>
+            <guid isPermaLink="false">cb822ca1-c277-3c9e-8d18-01303e0f53a6</guid>
+            <link>https://www.investopedia.com/5-things-to-know-stock-market-december-11-2026-12363267?.tsrc=rss</link>
+            <pubDate>Fri, 11 Dec 2026 13:24:17 +0000</pubDate>
+            <title>5 Things Investors Need to Know About Friday’s Markets</title>
+        </item>
+        <item>
+            <description>GameStop stock sinks after the company says it plans a massive share offering.</description>
+            <guid isPermaLink="false">e6b00f1b-f23d-3225-acfe-a0339d7bbc6a</guid>
+            <link>https://finance.yahoo.com/m/e6b00f1b-f23d-3225-acfe-a0339d7bbc6a/gamestop-stock-sinks-as.html?.tsrc=rss</link>
+            <pubDate>Fri, 11 Dec 2026 12:39:00 +0000</pubDate>
+            <title>GameStop Stock Sinks as Planned Offering Threatens Dilution</title>
+        </item>
+        <item>
+            <description>Oil prices ride to the rescue in the wake of political change in Israel.</description>
+            <guid isPermaLink="false">29b1b505-ac05-3786-9df0-05cf4cc3be2d</guid>
+            <link>https://finance.yahoo.com/m/29b1b505-ac05-3786-9df0-05cf4cc3be2d/an-unlikely-hero-halts-the.html?.tsrc=rss</link>
+            <pubDate>Fri, 11 Dec 2026 12:39:00 +0000</pubDate>
+            <title>An Unlikely Hero Halts the Brutal Stock Market Selloff</title>
         </item>
         <item>
             <description>The European Central Bank will decide how much of its new digital currency you can hold, offering a timely reminder of what makes Bitcoin different.</description>
             <guid isPermaLink="false">e8e68d6c-d981-366a-b79f-e36129e91f83</guid>
             <link>https://thewolfden.substack.com/p/europe-wants-to-cap-your-digital?.tsrc=rss</link>
             <pubDate>Fri, 11 Dec 2026 12:02:28 +0000</pubDate>
-            <title>Europe Wants to Cap Your Digital Euro Wallet at €3,000</title>
+            <title>Europe's Digital Euro Will Automatically Send Excess Money Back to Your Bank</title>
+        </item>
+        <item>
+            <description>Key TakeawaysDoubleLine CEO Jeffrey Gundlach told CNBC’s Closing Bell that he has always felt bitcoin would go to zero. Strategy has the most to lose, with about $21 billion of convertible notes and preferred stock ranking ahead of its common shareholders.</description>
+            <guid isPermaLink="false">471e1303-3379-3969-b769-ae6ae10d5c6a</guid>
+            <link>https://www.tikr.com/blog/bitcoin-would-go-to-zero-says-jeffrey-gundlach-strategy-has-the-most-to-lose?ref=yahoofinance&amp;tlnk=yf-261211-q7grxfv8&amp;.tsrc=rss</link>
+            <pubDate>Fri, 11 Dec 2026 11:39:43 +0000</pubDate>
+            <title>Bitcoin “Would Go to Zero,” Says Jeffrey Gundlach. Strategy Has the Most to Lose</title>
         </item>
         <item>
             <description>Baltimore says Bitstop and Express BTM failed to stop scams at their kiosks, as cities and states move to curb or ban crypto ATMs.</description>
@@ -74,69 +137,6 @@
             <title>Matt Corallo says 18 million BTC can migrate by end-2027; peers doubt half can move</title>
         </item>
         <item>
-            <description>Jim Cramer's margin warning on stocks with no earnings or dividends fits Bitcoin, as a hiking Fed tests leveraged traders.</description>
-            <guid isPermaLink="false">ec42d252-b6c9-353f-8c36-aeb76576b543</guid>
-            <link>https://beincrypto.com/cramer-margin-warning-bitcoin-leverage/?.tsrc=rss</link>
-            <pubDate>Fri, 11 Dec 2026 06:00:00 +0000</pubDate>
-            <title>Cramer's Margin Warning Extends to Bitcoin as Leverage Meets a Hiking Fed</title>
-        </item>
-        <item>
-            <description>Just weeks after telling investors to buy the crash, Robert Kiyosaki has sold all his crypto.</description>
-            <guid isPermaLink="false">e66d8097-81f5-38be-8946-cf5f2a2205cb</guid>
-            <link>https://www.fool.com/investing/2026/12/10/rich-dad-poor-dad-author-robert-kiyosaki-just-sold-all-his-bitcoin-here-s-why-that-s-a-misguided-move/?.tsrc=rss</link>
-            <pubDate>Fri, 11 Dec 2026 04:39:29 +0000</pubDate>
-            <title>"Rich Dad Poor Dad" Author Robert Kiyosaki Just Sold All His Bitcoin. Here's Why That's a Misguided Move.</title>
-        </item>
-        <item>
-            <description>Key TakeawaysStrategy is down 58% in 2026, nearly all of it since Sept. 30, as bitcoin fell from $83,554 to about $47,400.</description>
-            <guid isPermaLink="false">e5d0bb41-be7f-371c-b274-db1cd15b1a6f</guid>
-            <link>https://www.tikr.com/blog/strategy-is-down-58-in-2026-and-trades-below-its-bitcoin-dead-money-or-due-for-a-bounce?ref=yahoofinance&amp;tlnk=yf-261211-4xm34jr2&amp;.tsrc=rss</link>
-            <pubDate>Fri, 11 Dec 2026 04:35:08 +0000</pubDate>
-            <title>Strategy Is Down 58% in 2026 and Trades Below Its Bitcoin: Dead Money, or Due for a Bounce?</title>
-        </item>
-        <item>
-            <description>Strive Inc. (NASDAQ:ASST) is one of the 10 Stocks Bearing the Brunt of Wall Street’s Sell-Off. Strive Inc. (NASDAQ:ASST) dropped its share price by 11.17 percent on Thursday to close at $9.35 apiece, as investors cut their exposure to the stock amid the decline in the price of Bitcoin. The cryptocurrency lost another 6 percent […]</description>
-            <guid isPermaLink="false">8883727a-2a9a-3e5c-985a-658a053795b2</guid>
-            <link>https://finance.yahoo.com/markets/stocks/articles/strive-inc-asst-investors-head-031351426.html?.tsrc=rss</link>
-            <pubDate>Fri, 11 Dec 2026 03:13:51 +0000</pubDate>
-            <title>Strive Inc. (ASST) Investors Head for the Exits. What’s Happening?</title>
-        </item>
-        <item>
-            <description>Investing.com-- Bitcoin dipped on Friday, cutting short a recent rebound amid persistent pressure from rising interest rates and concerns that advances in AI could compromise blockchain encryption.</description>
-            <guid isPermaLink="false">d6aea777-63e8-380b-b413-abe3a5c74a77</guid>
-            <link>https://finance.yahoo.com/markets/crypto/articles/bitcoin-dips-below-47k-set-024452951.html?.tsrc=rss</link>
-            <pubDate>Fri, 11 Dec 2026 02:44:52 +0000</pubDate>
-            <title>Bitcoin slides to $47k, but set for first positive week in 10</title>
-        </item>
-        <item>
-            <description>Matthew Prince now says breaking Bitcoin may not even require a quantum computer. Here’s what the fight means for your money.</description>
-            <guid isPermaLink="false">69344513-6d27-3be3-835c-093961c65354</guid>
-            <link>https://www.thestreet.com/investing/cloudflare-ceo-bitcoin-warning-without-proof-cybersecurity-cyber-threat?.tsrc=rss</link>
-            <pubDate>Fri, 11 Dec 2026 02:17:00 +0000</pubDate>
-            <title>Cloudflare CEO doubles down on Bitcoin warning without proof</title>
-        </item>
-        <item>
-            <description>Goldman Sachs 2027 outlook ties the selloff to AI worries, not the Fed, and flags 2028 earnings as the real test.</description>
-            <guid isPermaLink="false">ed9a8c1c-09ad-383e-b0db-26012b57e16a</guid>
-            <link>https://beincrypto.com/goldman-sachs-2027-outlook-ai-risk/?.tsrc=rss</link>
-            <pubDate>Fri, 11 Dec 2026 01:03:00 +0000</pubDate>
-            <title>Goldman Sachs 2027 Outlook Ties Selloff to AI Worries, Not the Fed</title>
-        </item>
-        <item>
-            <description>A bearish chart pattern has Ali Martinez warning of a deeper slide for Bitcoin, Ether and XRP.</description>
-            <guid isPermaLink="false">41f59ae0-d206-3c46-970a-a735facfd5ce</guid>
-            <link>https://www.thestreet.com/crypto/markets/analyst-sees-bitcoin-crashing-to-27k?.tsrc=rss</link>
-            <pubDate>Fri, 11 Dec 2026 00:45:00 +0000</pubDate>
-            <title>Analyst sees Bitcoin crashing to $27K</title>
-        </item>
-        <item>
-            <description>In early December 2026, activist investor Starboard Value pressed Riot Platforms to pivot more of its business toward AI and high performance computing, floating options such as a REIT conversion or asset sale tied to contracted lease revenue. The tension between Riot Platforms’ Bitcoin mining exposure and its large book of long duration AI data center leases has moved into sharper focus as activist pressure meets lender caution and tighter credit conditions. We will now examine how Riot...</description>
-            <guid isPermaLink="false">dc4e1205-1c73-3e49-a434-b94d74408b38</guid>
-            <link>https://finance.yahoo.com/markets/stocks/articles/riot-platforms-stock-bull-case-001736072.html?.tsrc=rss</link>
-            <pubDate>Fri, 11 Dec 2026 00:17:36 +0000</pubDate>
-            <title>Riot Platforms Stock Has The Bull Case Changed After Activist Pressure?</title>
-        </item>
-        <item>
             <description>Investing.com -- The Reserve Bank of India (RBI) is expected to maintain interest rates at its June monetary policy meeting while adopting a more hawkish tone, according to a new report by Bank of America (BofA) Global Research.</description>
             <guid isPermaLink="false">83ef7356-8c6b-31e9-a107-a4e3e71b5642</guid>
             <link>https://finance.yahoo.com/economy/policy/articles/rupee-under-pressure-rbi-unlikely-190501412.html?.tsrc=rss</link>
@@ -144,7 +144,7 @@
             <title>Rupee under pressure, but RBI unlikely to rush into rate hikes</title>
         </item>
         <language>en-US</language>
-        <lastBuildDate>Fri, 11 Dec 2026 13:21:13 +0000</lastBuildDate>
+        <lastBuildDate>Fri, 11 Dec 2026 15:02:59 +0000</lastBuildDate>
         <link>http://finance.yahoo.com/q/h?s=BTC-USD</link>
         <title>Yahoo! Finance: BTC-USD News</title>
     </channel>
