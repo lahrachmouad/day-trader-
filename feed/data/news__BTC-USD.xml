@@ -11,6 +11,13 @@
             <width>144</width>
         </image>
         <item>
+            <description>GameStop dumped its Bitcoin below what it paid, yet its filing still shows a gain. The accounting quirk is odd, but the bigger question is whether staying in the trade would have hurt far more.</description>
+            <guid isPermaLink="false">3b7fd0fd-7848-3717-84c3-7c3756588c9a</guid>
+            <link>https://247wallst.com/investing/cryptocurrency/2026/12/11/gamestop-sold-all-its-bitcoin-at-a-loss-how-much-worse-could-it-have-been/?.tsrc=rss</link>
+            <pubDate>Fri, 11 Dec 2026 15:13:40 +0000</pubDate>
+            <title>GameStop Sold All Its Bitcoin at a Loss. How Much Worse Could It Have Been?</title>
+        </item>
+        <item>
             <description>Bitcoin fell further Friday as the dollar neared resistance, with CoinShares saying quantum fears may have deepened the crypto selloff.</description>
             <guid isPermaLink="false">e0d15921-ea4f-380b-bfbf-228e1f1133b2</guid>
             <link>https://decrypt.co/385009/bitcoin-slides-under-46k-as-dollar-strength-and-fed-rate-hikes-weigh-on-crypto?.tsrc=rss</link>
@@ -136,15 +143,8 @@
             <pubDate>Fri, 11 Dec 2026 10:00:07 +0000</pubDate>
             <title>Nestlé Says It Was Breached Amid $80 Million Bitcoin Demand</title>
         </item>
-        <item>
-            <description>Investing.com -- The Reserve Bank of India (RBI) is expected to maintain interest rates at its June monetary policy meeting while adopting a more hawkish tone, according to a new report by Bank of America (BofA) Global Research.</description>
-            <guid isPermaLink="false">83ef7356-8c6b-31e9-a107-a4e3e71b5642</guid>
-            <link>https://finance.yahoo.com/economy/policy/articles/rupee-under-pressure-rbi-unlikely-190501412.html?.tsrc=rss</link>
-            <pubDate>Sun, 31 May 2026 19:05:01 +0000</pubDate>
-            <title>Rupee under pressure, but RBI unlikely to rush into rate hikes</title>
-        </item>
         <language>en-US</language>
-        <lastBuildDate>Fri, 11 Dec 2026 15:25:36 +0000</lastBuildDate>
+        <lastBuildDate>Fri, 11 Dec 2026 15:29:51 +0000</lastBuildDate>
         <link>http://finance.yahoo.com/q/h?s=BTC-USD</link>
         <title>Yahoo! Finance: BTC-USD News</title>
     </channel>
