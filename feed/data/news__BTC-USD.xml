@@ -11,6 +11,20 @@
             <width>144</width>
         </image>
         <item>
+            <description>Bitcoin fell further Friday as the dollar neared resistance, with CoinShares saying quantum fears may have deepened the crypto selloff.</description>
+            <guid isPermaLink="false">e0d15921-ea4f-380b-bfbf-228e1f1133b2</guid>
+            <link>https://decrypt.co/385009/bitcoin-slides-under-46k-as-dollar-strength-and-fed-rate-hikes-weigh-on-crypto?.tsrc=rss</link>
+            <pubDate>Fri, 11 Dec 2026 15:03:37 +0000</pubDate>
+            <title>Bitcoin Slides Under $46K as Dollar Strength and Fed Rate Hikes Weigh on Crypto</title>
+        </item>
+        <item>
+            <description>Uphold will lend you up to 55% of your XRP's value without selling a coin, but the fine print hides a number borrowers can't see. Miss it in a falling market, and the sale happens with no further warning.</description>
+            <guid isPermaLink="false">872baa8d-f604-38d4-aff3-b31a8a73b7df</guid>
+            <link>https://247wallst.com/investing/cryptocurrency/2026/12/11/you-can-now-borrow-against-your-xrp-what-happens-if-xrps-price-falls/?.tsrc=rss</link>
+            <pubDate>Fri, 11 Dec 2026 14:56:11 +0000</pubDate>
+            <title>You Can Now Borrow Against Your XRP. What Happens if XRP’s Price Falls?</title>
+        </item>
+        <item>
             <description>The tech-heavy Nasdaq composite falls Friday as oil prices plunge. Anthropic stock rallies Friday.</description>
             <guid isPermaLink="false">a26165e1-cc34-38e9-b6f2-cf2bfe478853</guid>
             <link>https://finance.yahoo.com/m/a26165e1-cc34-38e9-b6f2-cf2bfe478853/stock-market-today%3A-nasdaq.html?.tsrc=rss</link>
@@ -58,13 +72,6 @@
             <link>https://www.investopedia.com/5-things-to-know-stock-market-december-11-2026-12363267?.tsrc=rss</link>
             <pubDate>Fri, 11 Dec 2026 13:24:17 +0000</pubDate>
             <title>5 Things Investors Need to Know About Friday’s Markets</title>
-        </item>
-        <item>
-            <description>GameStop stock sinks after the company says it plans a massive share offering.</description>
-            <guid isPermaLink="false">e6b00f1b-f23d-3225-acfe-a0339d7bbc6a</guid>
-            <link>https://finance.yahoo.com/m/e6b00f1b-f23d-3225-acfe-a0339d7bbc6a/gamestop-stock-sinks-as.html?.tsrc=rss</link>
-            <pubDate>Fri, 11 Dec 2026 12:39:00 +0000</pubDate>
-            <title>GameStop Stock Sinks as Planned Offering Threatens Dilution</title>
         </item>
         <item>
             <description>Oil prices ride to the rescue in the wake of political change in Israel.</description>
@@ -130,13 +137,6 @@
             <title>Nestlé Says It Was Breached Amid $80 Million Bitcoin Demand</title>
         </item>
         <item>
-            <description>Bitcoin Core developer Matt Corallo says a fork activated in February could move roughly 18 million BTC off secp256k1-only security by the end of 2027. He is backing the timeline with his own money: in a post on X on Wednesday, Corallo said that if developers are still debating the ...</description>
-            <guid isPermaLink="false">ea78a373-7745-3cfe-8642-0acd72d7b9b0</guid>
-            <link>https://99bitcoins.com/news/corallo-18m-btc-migration-timeline-doubted/?.tsrc=rss</link>
-            <pubDate>Fri, 11 Dec 2026 08:07:34 +0000</pubDate>
-            <title>Matt Corallo says 18 million BTC can migrate by end-2027; peers doubt half can move</title>
-        </item>
-        <item>
             <description>Investing.com -- The Reserve Bank of India (RBI) is expected to maintain interest rates at its June monetary policy meeting while adopting a more hawkish tone, according to a new report by Bank of America (BofA) Global Research.</description>
             <guid isPermaLink="false">83ef7356-8c6b-31e9-a107-a4e3e71b5642</guid>
             <link>https://finance.yahoo.com/economy/policy/articles/rupee-under-pressure-rbi-unlikely-190501412.html?.tsrc=rss</link>
@@ -144,7 +144,7 @@
             <title>Rupee under pressure, but RBI unlikely to rush into rate hikes</title>
         </item>
         <language>en-US</language>
-        <lastBuildDate>Fri, 11 Dec 2026 15:14:29 +0000</lastBuildDate>
+        <lastBuildDate>Fri, 11 Dec 2026 15:18:40 +0000</lastBuildDate>
         <link>http://finance.yahoo.com/q/h?s=BTC-USD</link>
         <title>Yahoo! Finance: BTC-USD News</title>
     </channel>
