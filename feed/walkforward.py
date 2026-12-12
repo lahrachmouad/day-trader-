@@ -43,7 +43,7 @@ def run(bars, days, open_local, tz, rng, window, hold, rr, trend, minr, maxr, se
             hist[res] += 1
             pl = r["plan"]
             risk = abs(pl["entry"] - pl["stop"])
-            rm = rr if res == "target" else (-1.0 if res == "stop" else
+            rm = (round(abs(pl["target"] - pl["entry"]) / risk, 2) if risk else rr) if res == "target" else (-1.0 if res == "stop" else
                                              (round((r["outcome"]["last"] - pl["entry"]) / risk * (1 if pl["side"] == "buy" else -1), 2) if risk else 0))
             hist["trades"].append((d.isoformat(), pl["time"], pl["side"], pl["entry"], pl["stop"], pl["target"], res, rm))
     n = hist["fired"]
