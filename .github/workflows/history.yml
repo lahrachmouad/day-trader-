@@ -1,17 +1,11 @@
 name: history
 
 # Six months of 5-minute XAUUSD and EURUSD bars from Dukascopy, for backtests.
-# Manual: Actions > history > Run workflow. Also on push of feed/history.py.
+# Dukascopy answers slowly from GitHub (~15-20 s a file), so each pair x month is its own parallel job;
+# a final job merges the chunks into feed/data/<SYM>__6mo__5m.json and commits.
 
 on:
   workflow_dispatch:
-    inputs:
-      months:
-        description: months of history
-        default: "6"
-  push:
-    branches: [main]
-    paths: ["feed/history.py", ".github/workflows/history.yml"]
 
 permissions:
   contents: write
@@ -21,26 +15,53 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  history:
+  chunk:
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        sym: [XAUUSD, EURUSD]
+        m: [0, 1, 2, 3, 4, 5]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Probe
+      - name: Download one month
         run: |
-          curl -sS -o /tmp/p.bi5 -w "dukascopy HTTP %{http_code}, %{size_download} bytes in %{time_total}s\n" --max-time 20 \
-            -A "Mozilla/5.0" "https://datafeed.dukascopy.com/datafeed/EURUSD/2026/10/03/BID_candles_min_1.bi5" || echo "probe failed"
-      - name: Download
-        run: python3 -u feed/history.py --months "${{ github.event.inputs.months || '6' }}"
-      - name: Commit
+          END=$(date -u -d "today - $(( ${{ matrix.m }} * 31 )) days" +%F)
+          START=$(date -u -d "today - $(( ${{ matrix.m }} * 31 + 30 )) days" +%F)
+          echo "$START .. $END"
+          rm -f feed/data/${{ matrix.sym }}__c${{ matrix.m }}__5m.json
+          timeout 110m python3 -u feed/history.py --symbols ${{ matrix.sym }} --start $START --end $END --tag c${{ matrix.m }} || true
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ${{ matrix.sym }}-c${{ matrix.m }}
+          path: feed/data/${{ matrix.sym }}__c${{ matrix.m }}__5m.json
+          if-no-files-found: warn
+  merge:
+    needs: chunk
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/download-artifact@v4
+        with:
+          path: /tmp/chunks
+          merge-multiple: true
+      - name: Merge and commit
         run: |
+          cp /tmp/chunks/*.json feed/data/ 2>/dev/null || true
+          python3 feed/history.py --merge c0 c1 c2 c3 c4 c5
+          rm -f feed/data/*__c[0-9]__5m.json
           git config user.name "feed-bot"
           git config user.email "feed-bot@users.noreply.github.com"
-          git add feed/data
+          git add -A feed/data
           if git diff --cached --quiet; then echo "nothing new"; exit 0; fi
           git commit -q -m "history: dukascopy 6mo 5m $(date -u +%Y-%m-%dT%H:%MZ)"
-          git pull --rebase -q origin main || true
-          git push -q origin HEAD:main
+          for i in 1 2 3; do git pull --rebase -q origin main && git push -q origin HEAD:main && break; sleep 5; done

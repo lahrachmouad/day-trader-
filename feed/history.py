@@ -33,7 +33,7 @@ def fetch_day(sym, day):
     raw, err = None, ""
     for attempt in range(6):
         try:
-            with urllib.request.urlopen(req, timeout=20) as r:
+            with urllib.request.urlopen(req, timeout=45) as r:
                 raw = r.read()
             break
         except urllib.error.HTTPError as e:
@@ -99,9 +99,23 @@ def main(argv=None):
     ap.add_argument("--symbols", nargs="+", default=["XAUUSD", "EURUSD"])
     ap.add_argument("--months", type=int, default=6)
     ap.add_argument("--tag", default="6mo")
+    ap.add_argument("--start", help="YYYY-MM-DD (overrides --months)")
+    ap.add_argument("--end", help="YYYY-MM-DD")
+    ap.add_argument("--merge", nargs="*", help="chunk tags to merge into --tag, then exit")
     a = ap.parse_args(argv)
-    end = dt.datetime.now(dt.timezone.utc).date()
-    start = end - dt.timedelta(days=31 * a.months)
+    if a.merge is not None:
+        for sym in a.symbols:
+            allb = load_existing(sym, a.tag)
+            for t in a.merge:
+                allb += load_existing(sym, t)
+            bars5 = sorted({b[0]: b for b in allb}.values())
+            if bars5:
+                p = save(sym, bars5, a.tag)
+                days = {dt.datetime.fromtimestamp(b[0], dt.timezone.utc).date() for b in bars5}
+                print("%s: %d 5-min bars, %d days, %s .. %s -> %s" % (sym, len(bars5), len(days), min(days), max(days), p))
+        return 0
+    end = dt.date.fromisoformat(a.end) if a.end else dt.datetime.now(dt.timezone.utc).date()
+    start = dt.date.fromisoformat(a.start) if a.start else end - dt.timedelta(days=31 * a.months)
     for sym in a.symbols:
         days = []
         d = start
@@ -120,6 +134,8 @@ def main(argv=None):
             time.sleep(0.7)
             if bars:
                 m1.extend(bars)
+                if len(m1) // 1440 != (len(m1) - len(bars)) // 1440:   # save about every day of data
+                    save(sym, sorted({b[0]: b for b in have + to_5m(sorted(m1))}.values()), a.tag)
             elif d.weekday() < 5:
                 missing += 1
                 print("  %s %s: %s" % (sym, d, err), flush=True)
