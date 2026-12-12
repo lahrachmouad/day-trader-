@@ -54,6 +54,8 @@ def fetch_day(sym, day):
     out = []
     for i in range(0, len(data) - 23, 24):
         t, o, c, lo, hi, v = struct.unpack(">iiiiif", data[i:i + 24])
+        if v <= 0 and hi == lo:   # market closed: Dukascopy fills these minutes with flat zero-volume candles
+            continue
         out.append((base + t, o / scale, hi / scale, lo / scale, c / scale))
     return out, ""
 
