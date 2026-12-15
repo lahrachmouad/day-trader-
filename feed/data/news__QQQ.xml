@@ -11,6 +11,20 @@
             <width>144</width>
         </image>
         <item>
+            <description>The math says the signal is locked in, and chip stocks already tripped their own alarm. Four past crosses split evenly between rallies and rout, so does this one still matter for anyone holding QQQ?</description>
+            <guid isPermaLink="false">52c90665-ba77-3ff3-8238-3c65eedbb52e</guid>
+            <link>https://247wallst.com/investing/2026/12/15/the-nasdaq-100-is-about-to-flash-a-death-cross/?.tsrc=rss</link>
+            <pubDate>Tue, 15 Dec 2026 12:13:32 +0000</pubDate>
+            <title>The Nasdaq-100 Is About to Flash a Death Cross</title>
+        </item>
+        <item>
+            <description>Anthropic joins the Nasdaq-100, while CoreWeave exits. What do the latest index changes mean for QQQ and other Nasdaq-100 ETFs?</description>
+            <guid isPermaLink="false">56c2dd66-6c28-3766-bb2e-29acf522aafe</guid>
+            <link>https://finance.yahoo.com/markets/stocks/articles/nasdaq-100-rebalancing-qqq-etf-120000022.html?.tsrc=rss</link>
+            <pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
+            <title>Nasdaq-100 Rebalancing: What QQQ ETF Investors Should Know</title>
+        </item>
+        <item>
             <description>Broad Market Indicators Broad-market exchange-traded funds IWM and IVV fell. Actively traded I</description>
             <guid isPermaLink="false">8941679e-a144-3bd4-8f74-2e471b13ce3e</guid>
             <link>https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-fall-us-181356998.html?.tsrc=rss</link>
@@ -39,11 +53,11 @@
             <title>Exchange-Traded Funds Higher as US Equities Advance After Midday</title>
         </item>
         <item>
-            <description>A stalled West Virginia data center, hot inflation, and a surprise Fed hike have rattled the AI trade. Two specific price levels could show whether this selloff is contained or about to spread.</description>
-            <guid isPermaLink="false">fb2b0649-1a6f-309c-8c7e-e5ecd223e80f</guid>
-            <link>https://247wallst.com/investing/2026/12/11/the-nasdaqs-2026-gain-is-almost-gone-after-a-3-plunge/?.tsrc=rss</link>
-            <pubDate>Fri, 11 Dec 2026 17:13:28 +0000</pubDate>
-            <title>The Nasdaq’s 2026 Gain Is Almost Gone After a 3% Plunge</title>
+            <description>Two funds on your 401(k) menu look like separate bets, but a handful of megacaps quietly runs both. For retirees already holding more stock than planned, that hidden overlap raises a question few portfolios ever ask.</description>
+            <guid isPermaLink="false">99f84a6b-a3d4-3a99-92d3-e7ac4aa45835</guid>
+            <link>https://247wallst.com/investing/2026/12/15/you-own-an-sp-500-fund-and-a-nasdaq-fund-you-didnt-diversify-you-doubled-down/?.tsrc=rss</link>
+            <pubDate>Tue, 15 Dec 2026 11:13:28 +0000</pubDate>
+            <title>You Own an S&amp;P 500 Fund and a Nasdaq Fund. You Didn’t Diversify. You Doubled Down.</title>
         </item>
         <item>
             <description>Anthropic's record-breaking IPO just survived a wild debut, but lock-ups are about to unleash a wave of new shares. Can a $1.5 trillion AI darling keep climbing while insiders get their first chance to sell?</description>
@@ -130,28 +144,14 @@
             <title>Vanguard Drops Surprising Take on Fed Rate Hikes in 2027</title>
         </item>
         <item>
-            <description>A sudden jolt in Wall Street's fear gauge has rattled tech, small caps, and blue chips alike, and a 2:00 p.m. Fed announcement could decide whether the panic fades or deepens. Four forces are pulling the strings.</description>
-            <guid isPermaLink="false">8541f342-4141-3b55-8747-ed6848c085ad</guid>
-            <link>https://247wallst.com/investing/2026/12/11/vix-today-what-wall-streets-fear-gauge-is-telling-investors-this-morning/?.tsrc=rss</link>
-            <pubDate>Fri, 11 Dec 2026 16:50:57 +0000</pubDate>
-            <title>VIX Today: What Wall Street’s Fear Gauge Is Telling Investors This Morning</title>
-        </item>
-        <item>
-            <description>The stock market is starting to rebound, but not every sector is getting in on the action.</description>
-            <guid isPermaLink="false">5a33f28f-b581-3224-9f84-fa39575cb46b</guid>
-            <link>https://finance.yahoo.com/m/5a33f28f-b581-3224-9f84-fa39575cb46b/these-sectors-are-bouncing.html?.tsrc=rss</link>
-            <pubDate>Fri, 11 Dec 2026 15:47:07 +0000</pubDate>
-            <title>These Sectors Are Bouncing Back</title>
-        </item>
-        <item>
-            <description>One missed earnings estimate ended a six-quarter beat streak and erased a huge chunk of ServiceNow's value. Analysts still cling to their Buy ratings, but the numbers underneath are shifting, and one upcoming report could decide who is right.</description>
-            <guid isPermaLink="false">3fddbdc9-e28a-3ad0-a9c1-b28ed5f838f3</guid>
-            <link>https://247wallst.com/investing/2026/12/11/servicenow-dropped-nearly-40-over-3-months-this-analyst-predicts-130-gains-following-post-earnings-adjustments/?.tsrc=rss</link>
-            <pubDate>Fri, 11 Dec 2026 15:45:44 +0000</pubDate>
-            <title>ServiceNow Dropped Nearly 40% Over 3 Months: This Analyst Predicts 130% Gains Following Post-Earnings Adjustments</title>
+            <description>The Dow Jones index rises Tuesday ahead of the PPI inflation report. Oracle stock jumps on earnings.</description>
+            <guid isPermaLink="false">01175a71-c07d-3d2c-a49f-db8f8b48aa0d</guid>
+            <link>https://finance.yahoo.com/m/01175a71-c07d-3d2c-a49f-db8f8b48aa0d/stock-market-today%3A-dow-rises.html?.tsrc=rss</link>
+            <pubDate>Tue, 15 Dec 2026 13:00:19 +0000</pubDate>
+            <title>Stock Market Today: Dow Rises Ahead Of Critical Inflation Report; Oracle Jumps On Earnings News (Live Coverage)</title>
         </item>
         <language>en-US</language>
-        <lastBuildDate>Tue, 15 Dec 2026 10:23:01 +0000</lastBuildDate>
+        <lastBuildDate>Tue, 15 Dec 2026 13:21:19 +0000</lastBuildDate>
         <link>http://finance.yahoo.com/q/h?s=QQQ</link>
         <title>Yahoo! Finance: QQQ News</title>
     </channel>
