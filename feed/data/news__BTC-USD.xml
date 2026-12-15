@@ -11,11 +11,25 @@
             <width>144</width>
         </image>
         <item>
+            <description>The first-of-its-kind no-action letter lets a single 1940 Act fund issue shares in both conventional and tokenized form, convertible one-for-one, with the token serving as the actual fund share.</description>
+            <guid isPermaLink="false">cb41d094-f2a4-3163-8736-9b1298a8e081</guid>
+            <link>https://decrypt.co/385204/sec-clears-wisdomtree-etf-shares-onchain?.tsrc=rss</link>
+            <pubDate>Tue, 15 Dec 2026 18:46:03 +0000</pubDate>
+            <title>The SEC Just Cleared the Way for WisdomTree to Put ETF Shares Directly Onchain</title>
+        </item>
+        <item>
             <description>Financial stocks were lower in Tuesday afternoon trading, with the NYSE Financial Index falling 1.5%</description>
             <guid isPermaLink="false">422a663f-c79e-3c4e-a2a1-37399bb201a7</guid>
             <link>https://finance.yahoo.com/markets/stocks/articles/sector-financial-stocks-fall-tuesday-184132719.html?.tsrc=rss</link>
             <pubDate>Tue, 15 Dec 2026 18:41:32 +0000</pubDate>
             <title>Sector Update: Financial Stocks Fall Tuesday Afternoon</title>
+        </item>
+        <item>
+            <description>Michael Saylor calls Bitcoin’s 64% slide a sale. Not everyone agrees.</description>
+            <guid isPermaLink="false">2e32b2b5-8f38-3c87-b682-33ef62e11d93</guid>
+            <link>https://www.thestreet.com/crypto/markets/economist-who-called-2008-crash-says-bitcoins-sale-is-a-closeout?.tsrc=rss</link>
+            <pubDate>Tue, 15 Dec 2026 18:40:00 +0000</pubDate>
+            <title>Economist who called 2008 crash says Bitcoin’s ‘sale’ is a closeout</title>
         </item>
         <item>
             <description>Bitcoin lost more than 7% in 24 hours, deepening pressure on an exchange whose trading revenue already fell 44%.</description>
@@ -123,20 +137,6 @@
             <title>Bitcoin's roller-coaster ride could get even wilder</title>
         </item>
         <item>
-            <description>The S&amp;P 500 is on track to fall four months in a row, and Bitcoin is having a worse December.</description>
-            <guid isPermaLink="false">3a53073f-dcae-3dca-8857-b7f49023df8e</guid>
-            <link>https://www.thestreet.com/crypto/markets/before-the-bell-bitcoin-s-p-500-sink-amid-investor-fear?.tsrc=rss</link>
-            <pubDate>Tue, 15 Dec 2026 16:23:35 +0000</pubDate>
-            <title>Before the bell: Bitcoin, S&amp;P 500 sink amid investor fear</title>
-        </item>
-        <item>
-            <description>Host Scott Melker breaks down all the top stories in the world of crypto. Today, Melker discusses Strategy (MSTR) hitting its lowest stock close since February 2024 as bitcoin  (BTC-USD) holders and miners contend with a bearish market. "The Daily Wolf with Scott Melker" airs every day at 12:00 p.m. Tune in for your daily dose of all things crypto.</description>
-            <guid isPermaLink="false">95c7af31-8a54-439c-890c-97d9c5a6adcc</guid>
-            <link>https://finance.yahoo.com/video/bitcoin-blinks-overnight-as-dip-buyers-show-up-strategy-stock-tests-saylors-patience-161352964.html?.tsrc=rss</link>
-            <pubDate>Tue, 15 Dec 2026 16:13:52 +0000</pubDate>
-            <title>Bitcoin blinks overnight as dip buyers show up, Strategy stock tests Saylor's patience</title>
-        </item>
-        <item>
             <description>Scott Melker discusses Strategy (MSTR) hitting its lowest stock close since February 2024 as bitcoin (BTC-USD) holders and miners contend with a bearish market. "The Daily Wolf with Scott Melker" airs every day at 12:00 p.m. Tune in for your daily dose of all things crypto.</description>
             <guid isPermaLink="false">bfe02886-f1e0-4dfa-bfbc-3dd30b67abb0</guid>
             <link>https://finance.yahoo.com/video/strategys-weak-stock-close-tests-180000128.html?.tsrc=rss</link>
@@ -151,7 +151,7 @@
             <title>Rupee under pressure, but RBI unlikely to rush into rate hikes</title>
         </item>
         <language>en-US</language>
-        <lastBuildDate>Tue, 15 Dec 2026 18:49:40 +0000</lastBuildDate>
+        <lastBuildDate>Tue, 15 Dec 2026 18:53:48 +0000</lastBuildDate>
         <link>http://finance.yahoo.com/q/h?s=BTC-USD</link>
         <title>Yahoo! Finance: BTC-USD News</title>
     </channel>
