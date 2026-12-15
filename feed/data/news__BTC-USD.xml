@@ -11,6 +11,20 @@
             <width>144</width>
         </image>
         <item>
+            <description>Bitcoin is down roughly half over the past year, but Jamie Coutts, founder of Helios Analytics and chief crypto analyst at Real Vision, says it's "very, very close to the bottom."</description>
+            <guid isPermaLink="false">754cdeb0-6391-3bf5-91a6-bbee11cc7236</guid>
+            <link>http://videos.coindesk.com/previews/QIDjhRdf?.tsrc=rss</link>
+            <pubDate>Tue, 15 Dec 2026 16:29:10 +0000</pubDate>
+            <title>Is Bitcoin Close to the Bottom?</title>
+        </item>
+        <item>
+            <description>The Dow Jones index falls Tuesday on wholesale inflation worries. Oracle stock soars after earnings.</description>
+            <guid isPermaLink="false">01175a71-c07d-3d2c-a49f-db8f8b48aa0d</guid>
+            <link>https://finance.yahoo.com/m/01175a71-c07d-3d2c-a49f-db8f8b48aa0d/stock-market-today%3A-dow.html?.tsrc=rss</link>
+            <pubDate>Tue, 15 Dec 2026 16:26:34 +0000</pubDate>
+            <title>Stock Market Today: Dow Slumps On Hot Inflation Data; Cloudflare Soars On AI Deal (Live Coverage)</title>
+        </item>
+        <item>
             <description>Scott Melker breaks down the latest volatility in bitcoin (BTC-USD) after the world's largest cryptocurrency briefly dipped below $44,000 overnight before rebounding. Melker cautions traders against using excessive leverage amid heightened volatility and explains how the Federal Reserve's upcoming interest rate decision could trigger further price swings. "The Daily Wolf with Scott Melker" airs every day at 12:00 p.m. Tune in for your daily dose of all things crypto.</description>
             <guid isPermaLink="false">f0441139-37b5-4d20-b467-5b627d18cec9</guid>
             <link>https://finance.yahoo.com/video/bitcoins-roller-coaster-ride-could-get-even-wilder-162511905.html?.tsrc=rss</link>
@@ -37,13 +51,6 @@
             <link>https://finance.yahoo.com/markets/article/copy-bitcoin-hovers-above-46000-as-odds-of-more-rate-hikes-weigh-on-the-crypto-market-154556948.html?.tsrc=rss</link>
             <pubDate>Tue, 15 Dec 2026 15:45:56 +0000</pubDate>
             <title>Bitcoin's tumble could be 'a guide for most risk assets' as token hovers near $45,000</title>
-        </item>
-        <item>
-            <description>The Dow Jones index wavers Tuesday after a surprise PPI inflation report. Oracle stock and Tesla rally in morning trade.</description>
-            <guid isPermaLink="false">01175a71-c07d-3d2c-a49f-db8f8b48aa0d</guid>
-            <link>https://finance.yahoo.com/m/01175a71-c07d-3d2c-a49f-db8f8b48aa0d/stock-market-today%3A-dow.html?.tsrc=rss</link>
-            <pubDate>Tue, 15 Dec 2026 15:17:54 +0000</pubDate>
-            <title>Stock Market Today: Dow Pressured By Hot Inflation Report; Oracle Lifts These Tech Stocks (Live Coverage)</title>
         </item>
         <item>
             <description>Circle plans to open a registry this week where existing wallets can file a quantum-safe proof of ownership, a fallback in case the signatures protecting them today are ever cracked.</description>
@@ -130,13 +137,6 @@
             <title>Wall Street Futures Rise Pre-Bell Tuesday as Investors Await Key Inflation Data</title>
         </item>
         <item>
-            <description>After watching $18.6 billion leave his bank in hours, Scott Shay is building a bank that makes no loans for a world Bitcoin has operated in since 2009.</description>
-            <guid isPermaLink="false">b9498721-13b7-38a1-83f8-37709262b711</guid>
-            <link>https://thewolfden.substack.com/p/signature-banks-co-founder-says-ai?.tsrc=rss</link>
-            <pubDate>Tue, 15 Dec 2026 12:02:43 +0000</pubDate>
-            <title>The Banker Who Survived an $18.6 Billion Bank Run Is Building a Bank That Makes No Loans</title>
-        </item>
-        <item>
             <description>Investing.com -- The Reserve Bank of India (RBI) is expected to maintain interest rates at its June monetary policy meeting while adopting a more hawkish tone, according to a new report by Bank of America (BofA) Global Research.</description>
             <guid isPermaLink="false">83ef7356-8c6b-31e9-a107-a4e3e71b5642</guid>
             <link>https://finance.yahoo.com/economy/policy/articles/rupee-under-pressure-rbi-unlikely-190501412.html?.tsrc=rss</link>
@@ -151,7 +151,7 @@
             <title>This Indonesian ETF Has A High Yield But Has Notable Risks</title>
         </item>
         <language>en-US</language>
-        <lastBuildDate>Tue, 15 Dec 2026 16:28:12 +0000</lastBuildDate>
+        <lastBuildDate>Tue, 15 Dec 2026 16:32:02 +0000</lastBuildDate>
         <link>http://finance.yahoo.com/q/h?s=BTC-USD</link>
         <title>Yahoo! Finance: BTC-USD News</title>
     </channel>
