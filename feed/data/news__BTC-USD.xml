@@ -11,6 +11,13 @@
             <width>144</width>
         </image>
         <item>
+            <description>Bitcoin's plunge is emerging as a warning sign for other risk assets.</description>
+            <guid isPermaLink="false">ba623f59-d598-4a3b-a040-bbb09dd895b4</guid>
+            <link>https://finance.yahoo.com/markets/article/copy-bitcoin-hovers-above-46000-as-odds-of-more-rate-hikes-weigh-on-the-crypto-market-154556948.html?.tsrc=rss</link>
+            <pubDate>Tue, 15 Dec 2026 15:45:56 +0000</pubDate>
+            <title>Bitcoin's tumble could be 'a guide for most risk assets' as token hovers near $45,000</title>
+        </item>
+        <item>
             <description>The Dow Jones index wavers Tuesday after a surprise PPI inflation report. Oracle stock and Tesla rally in morning trade.</description>
             <guid isPermaLink="false">01175a71-c07d-3d2c-a49f-db8f8b48aa0d</guid>
             <link>https://finance.yahoo.com/m/01175a71-c07d-3d2c-a49f-db8f8b48aa0d/stock-market-today%3A-dow.html?.tsrc=rss</link>
@@ -130,13 +137,6 @@
             <title>Is Zcash (ZEC) the Best Cryptocurrency to Buy Before 2027?</title>
         </item>
         <item>
-            <description>Bitcoin’s downturn has exposed financial pressure points across an industry that spent much of the boom finding new ways to put the cryptocurrency to work, from corporate borrowing to the reserves underpinning the world’s largest stablecoin.</description>
-            <guid isPermaLink="false">9e49dda1-9047-3024-92aa-3ac7a4486303</guid>
-            <link>https://finance.yahoo.com/markets/crypto/articles/tether-27-billion-gold-bitcoin-111731243.html?.tsrc=rss</link>
-            <pubDate>Tue, 15 Dec 2026 11:17:31 +0000</pubDate>
-            <title>Tether’s $27 Billion Gold and Bitcoin Bets in Focus After Rout</title>
-        </item>
-        <item>
             <description>Investing.com -- The Reserve Bank of India (RBI) is expected to maintain interest rates at its June monetary policy meeting while adopting a more hawkish tone, according to a new report by Bank of America (BofA) Global Research.</description>
             <guid isPermaLink="false">83ef7356-8c6b-31e9-a107-a4e3e71b5642</guid>
             <link>https://finance.yahoo.com/economy/policy/articles/rupee-under-pressure-rbi-unlikely-190501412.html?.tsrc=rss</link>
@@ -151,7 +151,7 @@
             <title>This Indonesian ETF Has A High Yield But Has Notable Risks</title>
         </item>
         <language>en-US</language>
-        <lastBuildDate>Tue, 15 Dec 2026 15:46:48 +0000</lastBuildDate>
+        <lastBuildDate>Tue, 15 Dec 2026 15:54:16 +0000</lastBuildDate>
         <link>http://finance.yahoo.com/q/h?s=BTC-USD</link>
         <title>Yahoo! Finance: BTC-USD News</title>
     </channel>
