@@ -25,13 +25,6 @@
             <title>BC-Crude Oil Futures</title>
         </item>
         <item>
-            <description>The Dow Jones index wavers Tuesday after a surprise PPI inflation report. Oracle stock and Tesla rally in morning trade.</description>
-            <guid isPermaLink="false">01175a71-c07d-3d2c-a49f-db8f8b48aa0d</guid>
-            <link>https://finance.yahoo.com/m/01175a71-c07d-3d2c-a49f-db8f8b48aa0d/stock-market-today%3A-dow.html?.tsrc=rss</link>
-            <pubDate>Tue, 15 Dec 2026 14:43:23 +0000</pubDate>
-            <title>Stock Market Today: Dow Wavers After Surprise Inflation Data; Oracle, Tesla Rally (Live Coverage)</title>
-        </item>
-        <item>
             <description>Energy stocks were mostly lower premarket Tuesday, with the State Street Energy Select Sector SPDR E</description>
             <guid isPermaLink="false">4c64935a-1679-3403-aab1-0b5c125e69c2</guid>
             <link>https://finance.yahoo.com/energy/articles/sector-energy-stocks-mostly-lower-142739882.html?.tsrc=rss</link>
@@ -44,6 +37,13 @@
             <link>https://finance.yahoo.com/markets/stocks/articles/us-equity-futures-rise-pre-135459774.html?.tsrc=rss</link>
             <pubDate>Tue, 15 Dec 2026 13:54:59 +0000</pubDate>
             <title>Update: US Equity Futures Rise Pre-Bell as Traders Assess Major Inflation Report</title>
+        </item>
+        <item>
+            <description>Iran says it continues to sell oil despite the U.S. blockade, as falling global demand, attacks on energy infrastructure and pressure on Tehran intensify concerns over its economy.</description>
+            <guid isPermaLink="false">9a6c5525-047b-3682-bdc6-3b72abe6ed2d</guid>
+            <link>https://www.ibtimes.com/iran-continues-selling-oil-despite-us-blockade-3810895?.tsrc=rss</link>
+            <pubDate>Tue, 15 Dec 2026 13:08:48 +0000</pubDate>
+            <title>Washington Claimed Iran is Not Selling Any Oil Under its Blockade. Tehran Says Otherwise.</title>
         </item>
         <item>
             <description>AI-linked stocks were swinging between gains and losses ahead of the opening bell on December 14 after a selloff driven by worries about how the technology will be financed. On December 11, a dip in oil prices had helped the S&amp;P 500 and the Nasdaq close higher, pausing the decline. The S&amp;P 500 gained 0.3% […]</description>
@@ -123,7 +123,7 @@
             <title>5 Things Investors Need to Know About Tuesday’s Markets</title>
         </item>
         <language>en-US</language>
-        <lastBuildDate>Tue, 15 Dec 2026 15:20:24 +0000</lastBuildDate>
+        <lastBuildDate>Tue, 15 Dec 2026 15:24:13 +0000</lastBuildDate>
         <link>http://finance.yahoo.com/q/h?s=CL=F</link>
         <title>Yahoo! Finance: CL=F News</title>
     </channel>
