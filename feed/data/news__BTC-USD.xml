@@ -11,6 +11,13 @@
             <width>144</width>
         </image>
         <item>
+            <description>Bitcoin lost more than 7% in 24 hours, deepening pressure on an exchange whose trading revenue already fell 44%.</description>
+            <guid isPermaLink="false">4143e84f-5b2b-340f-93ad-6270de7b0e01</guid>
+            <link>https://finance.yahoo.com/markets/crypto/articles/coinbase-stocks-fall-3-96-183730969.html?.tsrc=rss</link>
+            <pubDate>Tue, 15 Dec 2026 18:37:30 +0000</pubDate>
+            <title>Coinbase Stocks Fall 3.96% as Bitcoin Slides Below $45,000</title>
+        </item>
+        <item>
             <description>Strategy's paper loss now exceeds the value of the entire company, and last week's share sales barely touched bitcoin. Where did the money actually go, and why is the stock falling harder than the coin it was built around?</description>
             <guid isPermaLink="false">3be0015b-8ead-3f24-ab89-3681d2c04752</guid>
             <link>https://247wallst.com/investing/2026/12/15/saylors-strategy-is-now-25-billion-underwater-on-its-bitcoin/?.tsrc=rss</link>
@@ -143,15 +150,8 @@
             <pubDate>Sun, 31 May 2026 19:05:01 +0000</pubDate>
             <title>Rupee under pressure, but RBI unlikely to rush into rate hikes</title>
         </item>
-        <item>
-            <description>The iShares MSCI Indonesia ETF (NYSEARCA:EIDO) gives U.S. investors a single-ticker route into Southeast Asia’s largest economy, but the trip has been bumpy. Shares trade around $15 after sliding roughly 20% year to date and about 9% over the past year. The ten-year chart is no kinder: the fund is down about 18% over the ... This Indonesian ETF Has A High Yield But Has Notable Risks</description>
-            <guid isPermaLink="false">5af27706-91c8-3428-9988-4fc330ac924d</guid>
-            <link>https://247wallst.com/investing/2026/04/30/this-indonesian-etf-has-a-high-yield-but-has-notable-risks/?.tsrc=rss</link>
-            <pubDate>Thu, 30 Apr 2026 19:05:32 +0000</pubDate>
-            <title>This Indonesian ETF Has A High Yield But Has Notable Risks</title>
-        </item>
         <language>en-US</language>
-        <lastBuildDate>Tue, 15 Dec 2026 18:41:06 +0000</lastBuildDate>
+        <lastBuildDate>Tue, 15 Dec 2026 18:45:17 +0000</lastBuildDate>
         <link>http://finance.yahoo.com/q/h?s=BTC-USD</link>
         <title>Yahoo! Finance: BTC-USD News</title>
     </channel>
