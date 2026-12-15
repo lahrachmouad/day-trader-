@@ -11,6 +11,13 @@
             <width>144</width>
         </image>
         <item>
+            <description>Energy stocks fell Tuesday afternoon with the NYSE Energy Sector Index dropping 1.6% and the State S</description>
+            <guid isPermaLink="false">41fa5545-7966-3597-a8c7-7070c7f31dab</guid>
+            <link>https://finance.yahoo.com/energy/articles/sector-energy-stocks-fall-tuesday-183907299.html?.tsrc=rss</link>
+            <pubDate>Tue, 15 Dec 2026 18:39:07 +0000</pubDate>
+            <title>Sector Update: Energy Stocks Fall Tuesday Afternoon</title>
+        </item>
+        <item>
             <description>The Dow Jones index falls Tuesday on wholesale inflation worries. Oracle stock soars after earnings.</description>
             <guid isPermaLink="false">01175a71-c07d-3d2c-a49f-db8f8b48aa0d</guid>
             <link>https://finance.yahoo.com/m/01175a71-c07d-3d2c-a49f-db8f8b48aa0d/stock-market-today%3A-dow-sinks.html?.tsrc=rss</link>
@@ -74,13 +81,6 @@
             <title>Halliburton Hits a 52-Week Low: Is It Time to Buy or Hold the Stock?</title>
         </item>
         <item>
-            <description>Lower crude costs and favorable gasoline prices may lift VLO's refining margins, even as its 2026 earnings estimates face downward revisions.</description>
-            <guid isPermaLink="false">6ac04fc7-077c-3516-b393-a10662e96839</guid>
-            <link>https://finance.yahoo.com/energy/articles/lower-oil-costs-set-stage-152100697.html?.tsrc=rss</link>
-            <pubDate>Tue, 15 Dec 2026 15:21:00 +0000</pubDate>
-            <title>Lower Oil Costs Set the Stage for Valero Energy's Refining Gains</title>
-        </item>
-        <item>
             <description>Virtus Zevenbergen Technology Fund, managed by Virtus Investment Partners and sub-advised by Zevenbergen Capital Investments, released its Q3 2026 investor letter. The letter can be downloaded here. U.S. equity markets experienced modest gains in Q3, influenced by large-cap tech and AI company volatility. Rising tensions with Iran led to higher oil prices, raising inflation concerns. […]</description>
             <guid isPermaLink="false">652f2012-ecac-35d1-ac71-52d97c0af72b</guid>
             <link>https://finance.yahoo.com/technology/articles/nvidia-nvda-quarterly-revenue-doubles-165654771.html?.tsrc=rss</link>
@@ -130,7 +130,7 @@
             <title>Exchange-Traded Funds Fall as US Equities Decline After Midday</title>
         </item>
         <language>en-US</language>
-        <lastBuildDate>Tue, 15 Dec 2026 18:45:16 +0000</lastBuildDate>
+        <lastBuildDate>Tue, 15 Dec 2026 18:49:40 +0000</lastBuildDate>
         <link>http://finance.yahoo.com/q/h?s=CL=F</link>
         <title>Yahoo! Finance: CL=F News</title>
     </channel>

@@ -11,6 +11,13 @@
             <width>144</width>
         </image>
         <item>
+            <description>Financial stocks were lower in Tuesday afternoon trading, with the NYSE Financial Index falling 1.5%</description>
+            <guid isPermaLink="false">422a663f-c79e-3c4e-a2a1-37399bb201a7</guid>
+            <link>https://finance.yahoo.com/markets/stocks/articles/sector-financial-stocks-fall-tuesday-184132719.html?.tsrc=rss</link>
+            <pubDate>Tue, 15 Dec 2026 18:41:32 +0000</pubDate>
+            <title>Sector Update: Financial Stocks Fall Tuesday Afternoon</title>
+        </item>
+        <item>
             <description>Bitcoin lost more than 7% in 24 hours, deepening pressure on an exchange whose trading revenue already fell 44%.</description>
             <guid isPermaLink="false">4143e84f-5b2b-340f-93ad-6270de7b0e01</guid>
             <link>https://finance.yahoo.com/markets/crypto/articles/coinbase-stocks-fall-3-96-183730969.html?.tsrc=rss</link>
@@ -30,6 +37,13 @@
             <link>https://decrypt.co/385190/saylos-strategy-admits-overissued-strc-fuel-bitcoin-buying?.tsrc=rss</link>
             <pubDate>Tue, 15 Dec 2026 18:16:03 +0000</pubDate>
             <title>Saylor's Strategy Admits It Overissued STRC to Fuel Its Bitcoin Buying</title>
+        </item>
+        <item>
+            <description>Bitcoin futures leverage is back at pre-ETF levels as holders book record losses and $250M in bids wait near $40,000.</description>
+            <guid isPermaLink="false">78673e90-cde7-31b4-856d-fbc1f2565de6</guid>
+            <link>https://beincrypto.com/bitcoin-leverage-resets-pre-etf-levels/?utm_source=yahoo&amp;utm_medium=syndication&amp;.tsrc=rss</link>
+            <pubDate>Tue, 15 Dec 2026 18:10:04 +0000</pubDate>
+            <title>Bitcoin ETF Trade Finally Unwinds and Now $250 Million Is Waiting at $40,000</title>
         </item>
         <item>
             <description>Researchers recovered the private keys from public data alone, and no quantum computer was needed.</description>
@@ -130,20 +144,6 @@
             <title>Strategy's weak stock close tests Saylor's patience during bitcoin bear market</title>
         </item>
         <item>
-            <description>Bitcoin’s slide is pressuring leveraged crypto firms, shining a harsh light on Tether’s reserves and pushing regulators to lean harder on stablecoin issuers. That stress can reframe how investors think about risk, and where they feel safer parking cash. In this article you will see 3 traditional financial stocks from our screener that could be influenced by this reset in confidence, and why each one deserves a closer look. The three stocks that follow are only a sample, and the full screen...</description>
-            <guid isPermaLink="false">c439d05b-cf35-3d86-8917-d7e585ef2681</guid>
-            <link>https://finance.yahoo.com/markets/stocks/articles/3-financial-stocks-investors-may-160947825.html?.tsrc=rss</link>
-            <pubDate>Tue, 15 Dec 2026 16:09:47 +0000</pubDate>
-            <title>3 Financial Stocks Investors May Prefer As Crypto Trust Weakens</title>
-        </item>
-        <item>
-            <description>Bitcoin's plunge is emerging as a warning sign for other risk assets.</description>
-            <guid isPermaLink="false">ba623f59-d598-4a3b-a040-bbb09dd895b4</guid>
-            <link>https://finance.yahoo.com/markets/article/copy-bitcoin-hovers-above-46000-as-odds-of-more-rate-hikes-weigh-on-the-crypto-market-154556948.html?.tsrc=rss</link>
-            <pubDate>Tue, 15 Dec 2026 15:45:56 +0000</pubDate>
-            <title>Bitcoin's tumble could be 'a guide for most risk assets' as token hovers near $45,000</title>
-        </item>
-        <item>
             <description>Investing.com -- The Reserve Bank of India (RBI) is expected to maintain interest rates at its June monetary policy meeting while adopting a more hawkish tone, according to a new report by Bank of America (BofA) Global Research.</description>
             <guid isPermaLink="false">83ef7356-8c6b-31e9-a107-a4e3e71b5642</guid>
             <link>https://finance.yahoo.com/economy/policy/articles/rupee-under-pressure-rbi-unlikely-190501412.html?.tsrc=rss</link>
@@ -151,7 +151,7 @@
             <title>Rupee under pressure, but RBI unlikely to rush into rate hikes</title>
         </item>
         <language>en-US</language>
-        <lastBuildDate>Tue, 15 Dec 2026 18:45:17 +0000</lastBuildDate>
+        <lastBuildDate>Tue, 15 Dec 2026 18:49:40 +0000</lastBuildDate>
         <link>http://finance.yahoo.com/q/h?s=BTC-USD</link>
         <title>Yahoo! Finance: BTC-USD News</title>
     </channel>
