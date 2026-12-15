@@ -11,6 +11,13 @@
             <width>144</width>
         </image>
         <item>
+            <description>TRM Labs says North Korea’s hackers drove a record year, with Binance’s $6.36 billion theft at the center.</description>
+            <guid isPermaLink="false">e9adf20c-5bcf-3945-8a25-3eab5d8c99f0</guid>
+            <link>https://www.thestreet.com/crypto/markets/crypto-theft-hits-9-billion-in-2026-this-country-took-83-of-it?.tsrc=rss</link>
+            <pubDate>Tue, 15 Dec 2026 19:40:00 +0000</pubDate>
+            <title>Crypto theft hits $9 billion in 2026, this country took 83% of it</title>
+        </item>
+        <item>
             <description>Key TakeawaysCoinbase fell 4% today as bitcoin slid below $45,000, while tech stocks rebounded on Oracle’s results. Trading still brings in about half of Coinbase’s revenue, leaving it far more exposed to a crypto slump than Robinhood.</description>
             <guid isPermaLink="false">cee3374c-7bf8-3f68-a56d-c412ee31740e</guid>
             <link>https://www.tikr.com/blog/coinbase-falls-4-as-bitcoin-slides-below-45000-and-misses-tech-rebound?ref=yahoofinance&amp;tlnk=yf-261215-4qfx3f5m&amp;.tsrc=rss</link>
@@ -123,13 +130,6 @@
             <title>Circle Sinks 7%, Coinbase Down 6% as Bitcoin Slides on Rate-Rise Expectations</title>
         </item>
         <item>
-            <description>Investing.com -- Bitcoin is a decent gauge of speculative appetite, but it is a noisy one, and right now it is flashing a louder warning than stocks are.</description>
-            <guid isPermaLink="false">a2774839-281c-34d1-9d49-b13a97f0e6a7</guid>
-            <link>https://finance.yahoo.com/markets/crypto/articles/bitcoin-market-sentiment-indicator-signals-164409807.html?.tsrc=rss</link>
-            <pubDate>Tue, 15 Dec 2026 16:44:09 +0000</pubDate>
-            <title>Bitcoin as a market sentiment indicator: what it signals and where it falls short</title>
-        </item>
-        <item>
             <description>Scott Melker discusses Strategy (MSTR) hitting its lowest stock close since February 2024 as bitcoin (BTC-USD) holders and miners contend with a bearish market. "The Daily Wolf with Scott Melker" airs every day at 12:00 p.m. Tune in for your daily dose of all things crypto.</description>
             <guid isPermaLink="false">bfe02886-f1e0-4dfa-bfbc-3dd30b67abb0</guid>
             <link>https://finance.yahoo.com/video/strategys-weak-stock-close-tests-180000128.html?.tsrc=rss</link>
@@ -144,7 +144,7 @@
             <title>Rupee under pressure, but RBI unlikely to rush into rate hikes</title>
         </item>
         <language>en-US</language>
-        <lastBuildDate>Tue, 15 Dec 2026 19:40:44 +0000</lastBuildDate>
+        <lastBuildDate>Tue, 15 Dec 2026 19:45:00 +0000</lastBuildDate>
         <link>http://finance.yahoo.com/q/h?s=BTC-USD</link>
         <title>Yahoo! Finance: BTC-USD News</title>
     </channel>
