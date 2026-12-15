@@ -88,13 +88,6 @@
             <title>Oil Prices Slip Despite Fresh Attacks on Shipping in Strait of Hormuz, Gulf of Aden</title>
         </item>
         <item>
-            <description>NEW YORK (AP) — Prices as of 10:00:00 AM Tuesday, December 15.Light Sweet Crude (NYMX)1,000 bbl.</description>
-            <guid isPermaLink="false">d071b423-fb84-3d6c-8c42-b4d88de72959</guid>
-            <link>https://finance.yahoo.com/markets/commodities/articles/bc-crude-oil-futures-150111377.html?.tsrc=rss</link>
-            <pubDate>Tue, 15 Dec 2026 15:01:11 +0000</pubDate>
-            <title>BC-Crude Oil Futures</title>
-        </item>
-        <item>
             <description>Virtus Zevenbergen Technology Fund, managed by Virtus Investment Partners and sub-advised by Zevenbergen Capital Investments, released its Q3 2026 investor letter. The letter can be downloaded here. U.S. equity markets experienced modest gains in Q3, influenced by large-cap tech and AI company volatility. Rising tensions with Iran led to higher oil prices, raising inflation concerns. […]</description>
             <guid isPermaLink="false">652f2012-ecac-35d1-ac71-52d97c0af72b</guid>
             <link>https://finance.yahoo.com/technology/articles/nvidia-nvda-quarterly-revenue-doubles-165654771.html?.tsrc=rss</link>
@@ -136,8 +129,15 @@
             <pubDate>Tue, 15 Dec 2026 15:31:11 +0000</pubDate>
             <title>Credo Technology Group Holding Ltd (CRDO) Retracted Despite Top-Line Growth Doubling Year-Over-Year</title>
         </item>
+        <item>
+            <description>Broad Market Indicators Broad-market exchange-traded funds IWM and IVV fell. Actively traded I</description>
+            <guid isPermaLink="false">1a62fbd8-76f3-3bb9-9569-e33fbd97987b</guid>
+            <link>https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-fall-us-181653315.html?.tsrc=rss</link>
+            <pubDate>Tue, 15 Dec 2026 18:16:53 +0000</pubDate>
+            <title>Exchange-Traded Funds Fall as US Equities Decline After Midday</title>
+        </item>
         <language>en-US</language>
-        <lastBuildDate>Tue, 15 Dec 2026 18:23:58 +0000</lastBuildDate>
+        <lastBuildDate>Tue, 15 Dec 2026 18:28:13 +0000</lastBuildDate>
         <link>http://finance.yahoo.com/q/h?s=CL=F</link>
         <title>Yahoo! Finance: CL=F News</title>
     </channel>
