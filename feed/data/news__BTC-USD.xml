@@ -11,6 +11,13 @@
             <width>144</width>
         </image>
         <item>
+            <description>Head of investor relations CJ Jain said on a podcast that Strategy sold too much Stretch preferred stock during early-2026's enthusiasm, a rare admission of error from the Bitcoin treasury giant.</description>
+            <guid isPermaLink="false">da25d955-2288-302c-98b0-156ce180799b</guid>
+            <link>https://decrypt.co/385190/saylos-strategy-admits-overissued-strc-fuel-bitcoin-buying?.tsrc=rss</link>
+            <pubDate>Tue, 15 Dec 2026 18:16:03 +0000</pubDate>
+            <title>Saylor's Strategy Admits It Overissued STRC to Fuel Its Bitcoin Buying</title>
+        </item>
+        <item>
             <description>Researchers recovered the private keys from public data alone, and no quantum computer was needed.</description>
             <guid isPermaLink="false">e5817e95-28fe-3ee7-af5c-e9a343a31e59</guid>
             <link>https://www.thestreet.com/crypto/markets/urgent-410000-crypto-keys-exposed-is-your-crypto-safe?.tsrc=rss</link>
@@ -123,20 +130,6 @@
             <title>Bitcoin's tumble could be 'a guide for most risk assets' as token hovers near $45,000</title>
         </item>
         <item>
-            <description>Circle plans to open a registry this week where existing wallets can file a quantum-safe proof of ownership, a fallback in case the signatures protecting them today are ever cracked.</description>
-            <guid isPermaLink="false">2031b7f3-6afd-32c0-8853-284160388a32</guid>
-            <link>https://unchainedcrypto.com/circle-sets-march-31-2027-target-for-post-quantum-keys-behind-usdc-minting-and-custody/?.tsrc=rss</link>
-            <pubDate>Tue, 15 Dec 2026 14:30:40 +0000</pubDate>
-            <title>Circle Sets March 31, 2027 Target for Post-Quantum Keys Behind USDC Minting and Custody</title>
-        </item>
-        <item>
-            <description>Quick Read Eric Trump Co-Launches Perigon Capital Partners, a New Investment Firm Targeting Technology and Defense. Eric Trump’s Net Worth Has Fallen to an Estimated $270 Million as American Bitcoin and World Liberty Financial Lose Value. $1M+ in Investments or...</description>
-            <guid isPermaLink="false">7e48d90c-57c7-339e-b77f-0b9453fd2271</guid>
-            <link>https://finance.yahoo.com/markets/crypto/articles/eric-trump-launches-perigon-capital-143006009.html?.tsrc=rss</link>
-            <pubDate>Tue, 15 Dec 2026 14:30:06 +0000</pubDate>
-            <title>Eric Trump Launches Perigon Capital Partners Even as His Net Worth Takes a $1 Billion Hit</title>
-        </item>
-        <item>
             <description>Investing.com -- The Reserve Bank of India (RBI) is expected to maintain interest rates at its June monetary policy meeting while adopting a more hawkish tone, according to a new report by Bank of America (BofA) Global Research.</description>
             <guid isPermaLink="false">83ef7356-8c6b-31e9-a107-a4e3e71b5642</guid>
             <link>https://finance.yahoo.com/economy/policy/articles/rupee-under-pressure-rbi-unlikely-190501412.html?.tsrc=rss</link>
@@ -150,8 +143,15 @@
             <pubDate>Thu, 30 Apr 2026 19:05:32 +0000</pubDate>
             <title>This Indonesian ETF Has A High Yield But Has Notable Risks</title>
         </item>
+        <item>
+            <description>War shock reshapes central-bank calculus: downside for growth, upside for inflation, making precautionary rate increases an option for the coming months. As for today, the ECB and Bank of England are seen keeping rates unchanged. (Published on 30 April 2026)</description>
+            <guid isPermaLink="false">d4f767c1-9a1a-3f90-8cd0-eed7b2f4c2fe</guid>
+            <link>https://finance.yahoo.com/economy/policy/articles/ecb-bank-england-set-hold-102435857.html?.tsrc=rss</link>
+            <pubDate>Thu, 30 Apr 2026 10:24:35 +0000</pubDate>
+            <title>ECB, Bank of England Set to Hold Rates Unchanged Today</title>
+        </item>
         <language>en-US</language>
-        <lastBuildDate>Tue, 15 Dec 2026 18:28:14 +0000</lastBuildDate>
+        <lastBuildDate>Tue, 15 Dec 2026 18:32:35 +0000</lastBuildDate>
         <link>http://finance.yahoo.com/q/h?s=BTC-USD</link>
         <title>Yahoo! Finance: BTC-USD News</title>
     </channel>
