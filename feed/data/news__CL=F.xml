@@ -11,11 +11,32 @@
             <width>144</width>
         </image>
         <item>
-            <description>TOKYO (AP) — Japan said Wednesday it recorded its eighth straight month of trade deficits, logging a 1.5 billion) negative balance in November, as the soaring costs of energy imports continued to outpace exports.</description>
-            <guid isPermaLink="false">d225eb8d-94bb-3b8c-b5ed-097c8b4eb2a9</guid>
-            <link>https://finance.yahoo.com/economy/articles/japans-imports-soar-energy-costs-040730297.html?.tsrc=rss</link>
-            <pubDate>Wed, 16 Dec 2026 04:07:30 +0000</pubDate>
-            <title>Japan's imports soar as energy costs rise, resulting in a bigger trade deficit</title>
+            <description>Japan’s yen-denominated crude oil import prices surged 82.1% year-over-year to a record high in November as a weakening currency and Middle East supply disruptions drove up costs.</description>
+            <guid isPermaLink="false">01844aa2-b60e-3ee8-af2a-67cb7447dcc7</guid>
+            <link>https://finance.yahoo.com/energy/articles/japan-crude-oil-import-prices-073000583.html?.tsrc=rss</link>
+            <pubDate>Wed, 16 Dec 2026 07:30:00 +0000</pubDate>
+            <title>Japan’s Crude Oil Import Prices Soar 82% to Record High</title>
+        </item>
+        <item>
+            <description>Brent crude, the global oil benchmark, settled down 1.9% to $83.17 a barrel on Tuesday, marking its lowest close in four months amid growing supply concerns.</description>
+            <guid isPermaLink="false">32390bf6-8c07-34d2-a8d4-426a2ea4c207</guid>
+            <link>https://stocktwits.com/news-articles/markets/equity/midweek-oil-wrap-brent-tumbles-below-85-on-supply-concerns-us-strategic-petroleum-reserve-hits-44-year-low-analyst-price-targets-on-top-companies/cN56yuKRaRh?.tsrc=rss</link>
+            <pubDate>Wed, 16 Dec 2026 05:56:23 +0000</pubDate>
+            <title>Midweek Oil Wrap: Brent Tumbles Below $85 On Supply Concerns, US Strategic Petroleum Reserve Hits 44-Year Low, Analyst Price Targets On Top Companies</title>
+        </item>
+        <item>
+            <description>Higher crude costs, elevated freight rates and weaker Asian refining margins are squeezing earnings at Australia’s Geelong refinery.</description>
+            <guid isPermaLink="false">6c78cb9a-500e-3780-9da3-134ac7df272f</guid>
+            <link>https://finance.yahoo.com/energy/articles/viva-energy-warns-q4-loss-050000863.html?.tsrc=rss</link>
+            <pubDate>Wed, 16 Dec 2026 05:00:00 +0000</pubDate>
+            <title>Viva Energy Warns of Q4 Loss as Geelong Refining Margins Plunge 51%</title>
+        </item>
+        <item>
+            <description>Broader concerns around technology names persisted early this week, even as Nvidia shares plunged to a 20-month low.</description>
+            <guid isPermaLink="false">6974b286-5355-3223-af06-03c50902c5b1</guid>
+            <link>https://stocktwits.com/news-articles/markets/equity/dow-s-and-p-500-nasdaq-futures-climb-overnight-after-steep-market-loss-on-oil-plunge-spy-nvda-qqq-ant-in-focus/cN56xckRaR9?.tsrc=rss</link>
+            <pubDate>Wed, 16 Dec 2026 04:50:25 +0000</pubDate>
+            <title>Dow, S&amp;P 500, Nasdaq Futures Climb Overnight After Steep Market Loss On Oil Plunge — SPY, NVDA, QQQ, ANT In Focus</title>
         </item>
         <item>
             <description>Investing.com-- Oil prices edged higher in Asian trading on Wednesday, but remained near four-month lows touched in the previous session, as investors weighed a looming global supply surplus and assessed U.S. inventory figures.</description>
@@ -32,39 +53,25 @@
             <title>How Lower Oil Prices Will Impact Halliburton Stock Investors</title>
         </item>
         <item>
-            <description>Bullish lists a token backed by real barrels of WTI crude, but weekend price gaps may be the real story.</description>
-            <guid isPermaLink="false">588b7703-f8f1-3537-9278-064c54daba91</guid>
-            <link>https://www.barchart.com/story/news/9299141/here-s-what-you-need-to-know-about-trading-tokenized-crude-oil-on-bullish?.tsrc=rss</link>
-            <pubDate>Tue, 15 Dec 2026 21:46:01 +0000</pubDate>
-            <title>Here's What You Need to Know About Trading Tokenized Crude Oil on Bullish</title>
-        </item>
-        <item>
-            <description>US equity indexes ended lower Tuesday amid a broad-based decline led by interest-rate-sensitive sect</description>
-            <guid isPermaLink="false">8acef000-8b2a-3c4a-8b66-a671acb55b87</guid>
-            <link>https://finance.yahoo.com/markets/stocks/articles/us-equity-markets-end-lower-214530503.html?.tsrc=rss</link>
-            <pubDate>Tue, 15 Dec 2026 21:45:30 +0000</pubDate>
-            <title>US Equity Markets End Lower Amid Broad Declines Led by Interest-Rate Sensitive Sectors</title>
-        </item>
-        <item>
-            <description>The Dow Jones index falls Tuesday on wholesale inflation worries. Oracle stock soars after earnings.</description>
-            <guid isPermaLink="false">01175a71-c07d-3d2c-a49f-db8f8b48aa0d</guid>
-            <link>https://finance.yahoo.com/m/01175a71-c07d-3d2c-a49f-db8f8b48aa0d/stock-market-today%3A-dow-wipes.html?.tsrc=rss</link>
-            <pubDate>Tue, 15 Dec 2026 21:31:31 +0000</pubDate>
-            <title>Stock Market Today: Dow Wipes Out 2026 Gains As Nvidia Shares Drop On More China Chip News</title>
-        </item>
-        <item>
-            <description>The S&amp;P/TSX Composite Index dropped for a fourth consecutive session on Tuesday as a decline in crud</description>
-            <guid isPermaLink="false">dc52c5f9-a3e4-3309-8863-fb308779138f</guid>
-            <link>https://finance.yahoo.com/markets/world-indices/articles/tsx-closer-index-falls-fourth-212428951.html?.tsrc=rss</link>
-            <pubDate>Tue, 15 Dec 2026 21:24:28 +0000</pubDate>
-            <title>TSX Closer: Index Falls for Fourth Straight Session as Lower Oil Prices Weigh on Energy Stocks</title>
-        </item>
-        <item>
-            <description>Spot gold fell 0.5% to $3,684.82 per ounce by 22:48 ET (03:48 GMT), while U.S. Gold Futures slipped 0.9% to $3,705.67.</description>
+            <description>Spot gold fell 0.7% to $3,678.31 per ounce by 02:21 ET (07:21 GMT), while U.S. Gold Futures slipped 1% to $3,699.67.</description>
             <guid isPermaLink="false">acbe1bcd-15e0-3aa2-a5ea-8112d08df8e3</guid>
             <link>https://finance.yahoo.com/markets/commodities/articles/gold-prices-slip-dollar-strengthens-042947979.html?.tsrc=rss</link>
             <pubDate>Wed, 16 Dec 2026 04:29:47 +0000</pubDate>
             <title>Gold prices slip as dollar strengthens on Fed hike expectations</title>
+        </item>
+        <item>
+            <description>HONG KONG (AP) — Asian shares were mixed Wednesday after losses in major technology stocks deepened on Wall Street. futures and oil prices climbed.</description>
+            <guid isPermaLink="false">a882867b-135f-3da8-ac7f-820843e54199</guid>
+            <link>https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-mixed-losses-major-042800009.html?.tsrc=rss</link>
+            <pubDate>Wed, 16 Dec 2026 04:28:00 +0000</pubDate>
+            <title>Asian stocks are mixed after losses in major technology stocks deepen on Wall St</title>
+        </item>
+        <item>
+            <description>TOKYO (AP) — Japan said Wednesday it recorded its seventh straight month of trade deficits, logging a 1.5 billion) negative balance in November as costs of energy imports surged.</description>
+            <guid isPermaLink="false">d225eb8d-94bb-3b8c-b5ed-097c8b4eb2a9</guid>
+            <link>https://finance.yahoo.com/economy/articles/japans-imports-soar-energy-costs-040730297.html?.tsrc=rss</link>
+            <pubDate>Wed, 16 Dec 2026 04:07:30 +0000</pubDate>
+            <title>Japan's imports soar as energy costs rise, resulting in a bigger trade deficit</title>
         </item>
         <item>
             <description>BP targets stronger earnings growth through 2027 while increasing expected divestment proceeds and maintaining capital spending discipline.</description>
@@ -74,14 +81,14 @@
             <title>BP Eyes Double-Digit Earnings Growth as Asset Sales Accelerate</title>
         </item>
         <item>
-            <description>HONG KONG (AP) — Asian shares were mixed Wednesday after losses in major technology stocks deepened on Wall Street. futures edged lower and oil prices moved higher.</description>
-            <guid isPermaLink="false">a882867b-135f-3da8-ac7f-820843e54199</guid>
-            <link>https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-mixed-losses-major-042800009.html?.tsrc=rss</link>
-            <pubDate>Wed, 16 Dec 2026 04:28:00 +0000</pubDate>
-            <title>Asian stocks are mixed after losses in major technology stocks deepen on Wall St</title>
+            <description>Soybeans closed with losses of 11 ¾ to 15 cents in the front months, with some deferreds down 6 to 9 ½. The cmdtyView national average Cash Bean price is down 11 cents at $11.86 3/4. Soymeal futures were steady to $1.10 lower in the front months, with deferreds up...</description>
+            <guid isPermaLink="false">16db465f-a599-3529-ac0d-81c148d061e5</guid>
+            <link>https://www.barchart.com/story/news/9300475/soybeans-falls-on-tuesday-despite-strong-nopa-crush-as-traders-await-trump-xi-meeting?.tsrc=rss</link>
+            <pubDate>Tue, 15 Dec 2026 23:18:27 +0000</pubDate>
+            <title>Soybeans Falls on Tuesday Despite Strong NOPA Crush, as Traders Await Trump/Xi Meeting</title>
         </item>
         <language>en-US</language>
-        <lastBuildDate>Wed, 16 Dec 2026 04:49:51 +0000</lastBuildDate>
+        <lastBuildDate>Wed, 16 Dec 2026 08:25:13 +0000</lastBuildDate>
         <link>http://finance.yahoo.com/q/h?s=CL=F</link>
         <title>Yahoo! Finance: CL=F News</title>
     </channel>
