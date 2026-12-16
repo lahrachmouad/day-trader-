@@ -11,6 +11,20 @@
             <width>144</width>
         </image>
         <item>
+            <description>Users pay to open a virtual trading card pack and receive a random card.</description>
+            <guid isPermaLink="false">32b84d81-ef97-3205-86b8-83e800e8f77b</guid>
+            <link>https://finance.yahoo.com/m/32b84d81-ef97-3205-86b8-83e800e8f77b/coinbase-hops-on-the-trading.html?.tsrc=rss</link>
+            <pubDate>Wed, 16 Dec 2026 15:00:00 +0000</pubDate>
+            <title>Coinbase Hops on the Trading Card Trend</title>
+        </item>
+        <item>
+            <description>The estimated value of three major Trump family crypto-linked holdings fell from $4.5 billion to $540 million this year.</description>
+            <guid isPermaLink="false">18944516-82d7-3df3-8d37-77b15963285b</guid>
+            <link>https://www.ibtimes.com/trump-family-crypto-holdings-lose-four-billion-3810943?.tsrc=rss</link>
+            <pubDate>Wed, 16 Dec 2026 14:59:30 +0000</pubDate>
+            <title>Trump's Family Has Lost Nearly $4 Billion In Crypto Wealth. But They Still Made Money in a Losing Market.</title>
+        </item>
+        <item>
             <description>The Dow Jones index drops Wednesday after November retail sales. AI giants Anthropic and Nvidia rally.</description>
             <guid isPermaLink="false">e984e570-ded6-3ce1-bf95-659486a14b54</guid>
             <link>https://finance.yahoo.com/m/e984e570-ded6-3ce1-bf95-659486a14b54/stock-market-today%3A-dow-falls.html?.tsrc=rss</link>
@@ -130,20 +144,6 @@
             <title>Gemini Adds Bitcoin Sales as a Fallback for Repaying Its Planned $50 Million Yield Notes</title>
         </item>
         <item>
-            <description>Metaplanet transferred 8,410 BTC worth $381 million to Coinbase Prime, marking its largest single-day deposit. Estimated net deposits reached 21,900 BTC, representing 52% of the…</description>
-            <guid isPermaLink="false">e52429fc-762d-32da-9f5a-d22db4b8c5b5</guid>
-            <link>https://www.ccn.com/news/crypto/metaplanet-bitcoin-coinbase-deposits-sell-off-fears/?.tsrc=rss</link>
-            <pubDate>Wed, 16 Dec 2026 10:47:23 +0000</pubDate>
-            <title>Metaplanet Moves $381M in Bitcoin to Coinbase, Bringing Total Deposits to 52% of Holdings</title>
-        </item>
-        <item>
-            <description>Lee pointed to lower selling volume and a VIX peak of 40 on Nov. 20 as signs the market may have bottomed.</description>
-            <guid isPermaLink="false">1fc6c031-1170-3caa-b75b-8e07b6d26bfa</guid>
-            <link>https://stocktwits.com/news-articles/markets/cryptocurrency/tom-lee-bill-gates-bitcoin-hacking-warning-engineered-selloff/cNdGdptRaRU?.tsrc=rss</link>
-            <pubDate>Wed, 16 Dec 2026 10:13:37 +0000</pubDate>
-            <title>Tom Lee Says It’s ‘Very Reckless’ To Claim Bitcoin Can Be Hacked After Bill Gates’ AI Warning — Calls October Sell-Off ‘Engineered’</title>
-        </item>
-        <item>
             <description>Investing.com -- The Reserve Bank of India (RBI) is expected to maintain interest rates at its June monetary policy meeting while adopting a more hawkish tone, according to a new report by Bank of America (BofA) Global Research.</description>
             <guid isPermaLink="false">83ef7356-8c6b-31e9-a107-a4e3e71b5642</guid>
             <link>https://finance.yahoo.com/economy/policy/articles/rupee-under-pressure-rbi-unlikely-190501412.html?.tsrc=rss</link>
@@ -151,7 +151,7 @@
             <title>Rupee under pressure, but RBI unlikely to rush into rate hikes</title>
         </item>
         <language>en-US</language>
-        <lastBuildDate>Wed, 16 Dec 2026 15:03:11 +0000</lastBuildDate>
+        <lastBuildDate>Wed, 16 Dec 2026 15:08:29 +0000</lastBuildDate>
         <link>http://finance.yahoo.com/q/h?s=BTC-USD</link>
         <title>Yahoo! Finance: BTC-USD News</title>
     </channel>
