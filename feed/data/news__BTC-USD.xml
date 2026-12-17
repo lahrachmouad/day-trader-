@@ -11,6 +11,13 @@
             <width>144</width>
         </image>
         <item>
+            <description>The Dow Jones index rallies Thursday as Howard Lutnick testifies in front of Congress. Micron earnings are due late.</description>
+            <guid isPermaLink="false">42b5844c-8c09-33c6-9ecc-52d91fe158f8</guid>
+            <link>https://finance.yahoo.com/m/42b5844c-8c09-33c6-9ecc-52d91fe158f8/stock-market-today%3A-dow.html?.tsrc=rss</link>
+            <pubDate>Thu, 17 Dec 2026 14:53:06 +0000</pubDate>
+            <title>Stock Market Today: Dow Rallies As Lutnick Testifies; Micron Jumps With Earnings On Tap (Live Coverage)</title>
+        </item>
+        <item>
             <description>Peter Schiff warns a Bitcoin collapse could sink Strategy, the biggest corporate holder of the coin. We asked ChatGPT to test his claim against the debt deadlines, ETF outflows, and bear market history that decide whether he is right.</description>
             <guid isPermaLink="false">0375415a-3af7-3129-94d2-ec1441c389f8</guid>
             <link>https://247wallst.com/investing/cryptocurrency/2026/12/17/could-bitcoin-fall-below-10000-in-2027-chatgpt-responds-to-peter-schiffs-argument/?.tsrc=rss</link>
@@ -74,13 +81,6 @@
             <title>88% of the Trump Family’s Crypto Fortune Is Now Gone</title>
         </item>
         <item>
-            <description>The Dow Jones index rallies Thursday ahead of Howard Lutnick's Congressional testimony. Micron earnings are due late.</description>
-            <guid isPermaLink="false">42b5844c-8c09-33c6-9ecc-52d91fe158f8</guid>
-            <link>https://finance.yahoo.com/m/42b5844c-8c09-33c6-9ecc-52d91fe158f8/stock-market-today%3A-dow.html?.tsrc=rss</link>
-            <pubDate>Thu, 17 Dec 2026 14:03:14 +0000</pubDate>
-            <title>Stock Market Today: Dow Rallies Ahead Of Lutnick Testimony; Micron Jumps With Earnings On Tap (Live Coverage)</title>
-        </item>
-        <item>
             <description>The New York Stock Exchange (NYSE) provides a daily pre-market update directly from the NYSE Trading Floor. Access today's NYSE Pre-market update for market insights before trading begins.</description>
             <guid isPermaLink="false">5b2dee8f-0a6a-3867-a7f2-1a74ac7d25a4</guid>
             <link>https://finance.yahoo.com/markets/crypto/articles/onramp-issues-end-report-bitcoin-135500596.html?.tsrc=rss</link>
@@ -137,7 +137,7 @@
             <title>Rupee under pressure, but RBI unlikely to rush into rate hikes</title>
         </item>
         <language>en-US</language>
-        <lastBuildDate>Thu, 17 Dec 2026 15:03:23 +0000</lastBuildDate>
+        <lastBuildDate>Thu, 17 Dec 2026 15:08:23 +0000</lastBuildDate>
         <link>http://finance.yahoo.com/q/h?s=BTC-USD</link>
         <title>Yahoo! Finance: BTC-USD News</title>
     </channel>
