@@ -11,6 +11,13 @@
             <width>144</width>
         </image>
         <item>
+            <description>Bitcoin open interest reached a record high near 800,000 BTC across 35 derivatives exchanges. Binance leads the market with a 20.69% share, followed by CME…</description>
+            <guid isPermaLink="false">5bb68395-5184-37ed-8fe1-2b47430e57e0</guid>
+            <link>https://www.ccn.com/news/crypto/bitcoin-open-interest-record-high-800k-btc/?.tsrc=rss</link>
+            <pubDate>Fri, 18 Dec 2026 15:17:16 +0000</pubDate>
+            <title>Bitcoin Open Interest Hits Record High Near 800,000 BTC as Derivatives Market Expands</title>
+        </item>
+        <item>
             <description>A slow selloff all year, a record hack and a quantum scare have left Bitcoin worth about half what it was in January.</description>
             <guid isPermaLink="false">ddf3db99-5c5e-3946-884c-a6d2d0cc7521</guid>
             <link>https://www.thestreet.com/crypto/investing/2026-was-cryptos-worst-year-since-ftx-bitcoin-down-47?.tsrc=rss</link>
@@ -137,13 +144,6 @@
             <title>2027 Will Be a Critical (and Risky) Year for Crypto. Here's What to Expect in Q1</title>
         </item>
         <item>
-            <description>Deutsche Bank has named three conditions for the Bitcoin sell-off to end. One of these could be a real headache for Bitcoin investors.</description>
-            <guid isPermaLink="false">0a8659ad-d2fb-3753-a4b6-8ecc933ce28b</guid>
-            <link>https://www.fool.com/investing/2026/12/18/3-things-bitcoin-needs-for-a-2027-comeback/?.tsrc=rss</link>
-            <pubDate>Fri, 18 Dec 2026 11:20:02 +0000</pubDate>
-            <title>3 Things Bitcoin Needs for a 2027 Comeback</title>
-        </item>
-        <item>
             <description>Investing.com -- The Reserve Bank of India (RBI) is expected to maintain interest rates at its June monetary policy meeting while adopting a more hawkish tone, according to a new report by Bank of America (BofA) Global Research.</description>
             <guid isPermaLink="false">83ef7356-8c6b-31e9-a107-a4e3e71b5642</guid>
             <link>https://finance.yahoo.com/economy/policy/articles/rupee-under-pressure-rbi-unlikely-190501412.html?.tsrc=rss</link>
@@ -151,7 +151,7 @@
             <title>Rupee under pressure, but RBI unlikely to rush into rate hikes</title>
         </item>
         <language>en-US</language>
-        <lastBuildDate>Fri, 18 Dec 2026 15:34:00 +0000</lastBuildDate>
+        <lastBuildDate>Fri, 18 Dec 2026 15:36:49 +0000</lastBuildDate>
         <link>http://finance.yahoo.com/q/h?s=BTC-USD</link>
         <title>Yahoo! Finance: BTC-USD News</title>
     </channel>
