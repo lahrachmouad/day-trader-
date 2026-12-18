@@ -11,6 +11,13 @@
             <width>144</width>
         </image>
         <item>
+            <description>US dollar price forecast: the BoJ hikes to 1.5% as DXY holds the 105.72 pivot, EUR/USD tests 1.0735 and GBP/USD presses its falling trendline.</description>
+            <guid isPermaLink="false">93a463d1-9bc5-3a51-aa9c-12d51846be0c</guid>
+            <link>https://finance.yahoo.com/markets/currencies/articles/us-dollar-price-forecast-boj-034635668.html?.tsrc=rss</link>
+            <pubDate>Fri, 18 Dec 2026 03:46:35 +0000</pubDate>
+            <title>US Dollar Price Forecast: BoJ Hikes to 1.5%, DXY Holds 105.72 as EUR/USD, GBP/USD Rise</title>
+        </item>
+        <item>
             <description>The Governing Council looks set to deliver today a 25bp increase with a strong consensus among policymakers, while keeping its options open for 2027 as inflation risks remain tilted to the upside.</description>
             <guid isPermaLink="false">beb5cf57-2763-367a-b3d1-34a8d8c4524b</guid>
             <link>https://finance.yahoo.com/economy/policy/articles/ecb-hike-again-today-keep-123441211.html?.tsrc=rss</link>
@@ -136,15 +143,8 @@
             <pubDate>Thu, 26 Nov 2026 06:50:00 +0000</pubDate>
             <title>US Dollar Price Forecast: Yields Slide, DXY Eyes 104.08 as EUR/USD, GBP/USD Stall</title>
         </item>
-        <item>
-            <description>US dollar price forecast: the dollar steadies before PCE and GDP data as DXY holds 103.80, while EUR/USD and GBP/USD stay below their pivots.</description>
-            <guid isPermaLink="false">06fcb3be-fa81-344d-af3b-618f529d8cbf</guid>
-            <link>https://finance.yahoo.com/markets/currencies/articles/us-dollar-price-forecast-dollar-070000679.html?.tsrc=rss</link>
-            <pubDate>Wed, 25 Nov 2026 07:00:00 +0000</pubDate>
-            <title>US Dollar Price Forecast: Dollar Steadies Before PCE, DXY Holds 103.80 as EUR/USD, GBP/USD Stall Below Pivots</title>
-        </item>
         <language>en-US</language>
-        <lastBuildDate>Fri, 18 Dec 2026 08:54:02 +0000</lastBuildDate>
+        <lastBuildDate>Fri, 18 Dec 2026 08:57:17 +0000</lastBuildDate>
         <link>http://finance.yahoo.com/q/h?s=EURUSD=X</link>
         <title>Yahoo! Finance: EURUSD=X News</title>
     </channel>
