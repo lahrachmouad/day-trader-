@@ -11,6 +11,34 @@
             <width>144</width>
         </image>
         <item>
+            <description>Hedge fund manager Mark Yusko calls Bitcoin a screaming buy zone and weighs a 2027 digital recovery fund amid volatility.</description>
+            <guid isPermaLink="false">3d9208cd-fc5b-3df0-8c02-44a2ee99668a</guid>
+            <link>https://beincrypto.com/mark-yusko-bitcoin-screaming-buy-zone/?utm_source=yahoo&amp;utm_medium=syndication&amp;.tsrc=rss</link>
+            <pubDate>Fri, 18 Dec 2026 02:00:00 +0000</pubDate>
+            <title>Hedge Fund Manager Mark Yusko Calls Bitcoin “Screaming Buy Zone”</title>
+        </item>
+        <item>
+            <description>Coinbase Global recently raised its Bitcoin backed borrowing limit to US$15 million per client and widened lending caps for Ether and Solana, expanding access to larger crypto collateralised loans for eligible institutional and high net worth users. The higher lending thresholds deepen Coinbase Global's push into larger scale financing, shifting more of its product focus toward capital intensive institutional relationships rather than smaller retail traders. Attention now turns to how these...</description>
+            <guid isPermaLink="false">4d66ce26-c06a-3ebb-9a2c-509d5b6052b6</guid>
+            <link>https://finance.yahoo.com/markets/crypto/articles/coinbase-stock-focus-crypto-loan-011416806.html?.tsrc=rss</link>
+            <pubDate>Fri, 18 Dec 2026 01:14:16 +0000</pubDate>
+            <title>Coinbase Stock In Focus After Crypto Loan Limits Expanded For Bigger Clients</title>
+        </item>
+        <item>
+            <description>Mercado Bitcoin restores crypto withdrawals on Thursday after a 45-day freeze following a major security breach.</description>
+            <guid isPermaLink="false">cb572f05-03cf-3733-adba-69ff339b2de7</guid>
+            <link>https://beincrypto.com/mercado-bitcoin-restores-crypto-withdrawals-after-49m-hack/?utm_source=yahoo&amp;utm_medium=syndication&amp;.tsrc=rss</link>
+            <pubDate>Fri, 18 Dec 2026 01:00:00 +0000</pubDate>
+            <title>Brazil's Largest Crypto Exchange Resumes Withdrawals After $49 Million Hack</title>
+        </item>
+        <item>
+            <description>A state senator has filed the same crypto bill for the third December in a row, after a veto and a failed House vote.</description>
+            <guid isPermaLink="false">05ae959a-de6c-3caa-a24c-68f80c5542ca</guid>
+            <link>https://www.thestreet.com/crypto/policy/why-arizonas-bitcoin-reserve-push-feels-like-deja-vu?.tsrc=rss</link>
+            <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+            <title>Why Arizona's Bitcoin reserve push feels like déjà vu</title>
+        </item>
+        <item>
             <description>A favorable SEC development and a sharp rebound in technology stocks helped lift cryptocurrency prices, although persistent institutional outflows raise questions about the rally's staying power.</description>
             <guid isPermaLink="false">186036cd-3f25-3fe7-b152-ea3d18616c6e</guid>
             <link>https://www.fool.com/coverage/stock-market-today/2026/12/17/crypto-market-today-dec-17-crypto-rebounds-as-sec-clarifies-defi-lending-rules/?.tsrc=rss</link>
@@ -109,34 +137,6 @@
             <title>Can XRP Really Make Holders Rich Enough to Quit Their Jobs? Ripple’s David Schwartz Reacts</title>
         </item>
         <item>
-            <description>Bitcoin’s computing power is becoming a tradable market, letting companies and individuals buy mining capacity without owning a single machine.</description>
-            <guid isPermaLink="false">102671aa-fe9d-38b5-9f5d-0960e3175db3</guid>
-            <link>https://www.thestreet.com/crypto/innovation/bitcoins-computing-power-is-turning-into-a-market-of-its-own?.tsrc=rss</link>
-            <pubDate>Thu, 17 Dec 2026 19:02:14 +0000</pubDate>
-            <title>Bitcoin's computing power is turning into a market of its own</title>
-        </item>
-        <item>
-            <description>Financial stocks were higher in Thursday afternoon trading, with the NYSE Financial Index rising 1.7</description>
-            <guid isPermaLink="false">2e9c58fd-ac81-3fb2-837f-8b556ed047dd</guid>
-            <link>https://finance.yahoo.com/markets/stocks/articles/sector-financial-stocks-rise-thursday-185858317.html?.tsrc=rss</link>
-            <pubDate>Thu, 17 Dec 2026 18:58:58 +0000</pubDate>
-            <title>Sector Update: Financial Stocks Rise Thursday Afternoon</title>
-        </item>
-        <item>
-            <description>A Division of Corporation Finance statement says lending non-security crypto into permissionless pools isn't a securities transaction—the newest in a string of SEC staff memos reshaping crypto rules without binding force.</description>
-            <guid isPermaLink="false">7a5c4e0b-74ac-3a34-9627-db71f342231c</guid>
-            <link>https://decrypt.co/385310/sec-just-blessed-defi-lending-without-writing-rule?.tsrc=rss</link>
-            <pubDate>Thu, 17 Dec 2026 18:46:03 +0000</pubDate>
-            <title>The SEC Just Blessed DeFi Lending—Without Writing a Rule</title>
-        </item>
-        <item>
-            <description>Bitcoin just posted its best day in weeks. Crypto traders are still too scared to notice, and the trend indicators say they might have a point.</description>
-            <guid isPermaLink="false">4dc1c78b-fec9-30dd-a8f1-10a3da27a188</guid>
-            <link>https://decrypt.co/385303/bitcoin-bounces-fear-index-double-bottom-forming?.tsrc=rss</link>
-            <pubDate>Thu, 17 Dec 2026 18:01:58 +0000</pubDate>
-            <title>Bitcoin Bounces But Fear Index Stays Low: Is a Double Bottom Forming?</title>
-        </item>
-        <item>
             <description>Investing.com -- The Reserve Bank of India (RBI) is expected to maintain interest rates at its June monetary policy meeting while adopting a more hawkish tone, according to a new report by Bank of America (BofA) Global Research.</description>
             <guid isPermaLink="false">83ef7356-8c6b-31e9-a107-a4e3e71b5642</guid>
             <link>https://finance.yahoo.com/economy/policy/articles/rupee-under-pressure-rbi-unlikely-190501412.html?.tsrc=rss</link>
@@ -144,7 +144,7 @@
             <title>Rupee under pressure, but RBI unlikely to rush into rate hikes</title>
         </item>
         <language>en-US</language>
-        <lastBuildDate>Thu, 17 Dec 2026 23:42:39 +0000</lastBuildDate>
+        <lastBuildDate>Fri, 18 Dec 2026 02:47:16 +0000</lastBuildDate>
         <link>http://finance.yahoo.com/q/h?s=BTC-USD</link>
         <title>Yahoo! Finance: BTC-USD News</title>
     </channel>
