@@ -11,6 +11,13 @@
             <width>144</width>
         </image>
         <item>
+            <description>The essay follows his previous claim that he expected vulnerable signatures to be phased out.</description>
+            <guid isPermaLink="false">3fc9e026-40cf-3d58-b67b-99bb634ff164</guid>
+            <link>https://stocktwits.com/news-articles/markets/equity/michael-saylor-bitcoin-quantum-threat-satoshi-50-billion/cNdftA6Radq?.tsrc=rss</link>
+            <pubDate>Mon, 21 Dec 2026 02:56:37 +0000</pubDate>
+            <title>Michael Saylor Says Bitcoin’s Biggest Quantum Test May Be Satoshi’s Untouched $50B Fortune — Cracking His Keys Could Take 270 Years</title>
+        </item>
+        <item>
             <description>Morgan Creek Managing Partner admits Bitcoin’s slide caught him off guard, but he says a deeper drop would only make it a bigger bargain.</description>
             <guid isPermaLink="false">314c15c8-4e1b-3b5b-94dd-59560d791bb3</guid>
             <link>https://www.thestreet.com/crypto/markets/hedge-fund-manager-says-bitcoins-screaming-buy-zone-just-got-louder?.tsrc=rss</link>
@@ -143,15 +150,8 @@
             <pubDate>Sun, 20 Dec 2026 10:05:45 +0000</pubDate>
             <title>Jack Dorsey's Block Agrees To Nearly $1B DOJ Settlement Over Cash App's Anti-Money Laundering Failures</title>
         </item>
-        <item>
-            <description>Even if high-profile investors are selling, the fundamental thesis for Bitcoin hasn't changed.</description>
-            <guid isPermaLink="false">90495f30-54ef-3a93-8a27-fc4bb3ecc4e7</guid>
-            <link>https://www.fool.com/investing/2026/12/20/billionaires-and-long-time-bitcoin-investors-are-selling-should-you/?.tsrc=rss</link>
-            <pubDate>Sun, 20 Dec 2026 09:50:01 +0000</pubDate>
-            <title>Billionaires and Long-Time Bitcoin Investors Are Selling. Should You?</title>
-        </item>
         <language>en-US</language>
-        <lastBuildDate>Mon, 21 Dec 2026 00:48:06 +0000</lastBuildDate>
+        <lastBuildDate>Mon, 21 Dec 2026 04:17:28 +0000</lastBuildDate>
         <link>http://finance.yahoo.com/q/h?s=BTC-USD</link>
         <title>Yahoo! Finance: BTC-USD News</title>
     </channel>
