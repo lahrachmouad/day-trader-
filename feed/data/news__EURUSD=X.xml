@@ -11,6 +11,20 @@
             <width>144</width>
         </image>
         <item>
+            <description>EUR/USD weekly forecast: the pair trades near 1.0679 and stays bearish below the 1.0759 pivot, with 1.0614 next, as the Fed signals more hikes than the ECB.</description>
+            <guid isPermaLink="false">837032f2-bddd-3c7b-9226-9510f22336cd</guid>
+            <link>https://finance.yahoo.com/markets/currencies/articles/eur-usd-weekly-forecast-ecb-065900333.html?.tsrc=rss</link>
+            <pubDate>Mon, 21 Dec 2026 06:59:00 +0000</pubDate>
+            <title>EUR/USD Weekly Forecast: ECB Hike Left on Read as 1.0614 Comes Into Focus</title>
+        </item>
+        <item>
+            <description>US dollar price forecast: DXY holds the 106.25 pivot as the ECB debates its inflation forecasts, while EUR/USD stays under 1.0690 and GBP/USD sits on 1.2780.</description>
+            <guid isPermaLink="false">c07219ba-6d04-38ae-8ec7-657e89f6fb4e</guid>
+            <link>https://finance.yahoo.com/markets/currencies/articles/us-dollar-price-forecast-dxy-065900310.html?.tsrc=rss</link>
+            <pubDate>Mon, 21 Dec 2026 06:59:00 +0000</pubDate>
+            <title>US Dollar Price Forecast: DXY Holds 106.25 as ECB Spars, EUR/USD and GBP/USD Stall</title>
+        </item>
+        <item>
             <description>US dollar price forecast: the BoJ hikes to 1.5% as DXY holds the 105.72 pivot, EUR/USD tests 1.0735 and GBP/USD presses its falling trendline.</description>
             <guid isPermaLink="false">93a463d1-9bc5-3a51-aa9c-12d51846be0c</guid>
             <link>https://finance.yahoo.com/markets/currencies/articles/us-dollar-price-forecast-boj-034635668.html?.tsrc=rss</link>
@@ -129,22 +143,8 @@
             <pubDate>Mon, 30 Nov 2026 06:58:31 +0000</pubDate>
             <title>US Dollar Price Forecast: DXY Eyes 104.40 Near 20-Month High as EUR/USD, GBP/USD Slip</title>
         </item>
-        <item>
-            <description>US dollar price forecast: DXY slips below the 103.86 pivot before a near-certain Fed hike as EUR/USD eyes 1.0999 and GBP/USD tests the 1.3131 pivot.</description>
-            <guid isPermaLink="false">03b505d5-26ca-311f-8e3d-2357d218a730</guid>
-            <link>https://finance.yahoo.com/markets/currencies/articles/us-dollar-price-forecast-dxy-064317496.html?.tsrc=rss</link>
-            <pubDate>Fri, 27 Nov 2026 06:43:17 +0000</pubDate>
-            <title>US Dollar Price Forecast: DXY Slips Below 103.86 as EUR/USD, GBP/USD Weigh ECB, BoE</title>
-        </item>
-        <item>
-            <description>US dollar price forecast: DXY holds near 103.84 below 104.08 resistance as yields slide, EUR/USD stalls under 1.0999 and GBP/USD tests 1.3125.</description>
-            <guid isPermaLink="false">31fd9689-b4b7-39c4-b065-94333586a6af</guid>
-            <link>https://finance.yahoo.com/markets/currencies/articles/us-dollar-price-forecast-yields-065000519.html?.tsrc=rss</link>
-            <pubDate>Thu, 26 Nov 2026 06:50:00 +0000</pubDate>
-            <title>US Dollar Price Forecast: Yields Slide, DXY Eyes 104.08 as EUR/USD, GBP/USD Stall</title>
-        </item>
         <language>en-US</language>
-        <lastBuildDate>Mon, 21 Dec 2026 12:00:32 +0000</lastBuildDate>
+        <lastBuildDate>Mon, 21 Dec 2026 21:01:37 +0000</lastBuildDate>
         <link>http://finance.yahoo.com/q/h?s=EURUSD=X</link>
         <title>Yahoo! Finance: EURUSD=X News</title>
     </channel>
