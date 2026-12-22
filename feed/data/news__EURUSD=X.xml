@@ -11,6 +11,13 @@
             <width>144</width>
         </image>
         <item>
+            <description>US dollar price forecast: DXY holds 106.11 with 85% January hike odds, EUR/USD guards a 1.0663 double bottom and GBP/USD tests 1.2748 before US PCE.</description>
+            <guid isPermaLink="false">44a18895-d9a6-38cb-af31-f122e29aa926</guid>
+            <link>https://finance.yahoo.com/markets/currencies/articles/us-dollar-price-forecast-dxy-064624942.html?.tsrc=rss</link>
+            <pubDate>Tue, 22 Dec 2026 06:46:24 +0000</pubDate>
+            <title>US Dollar Price Forecast: DXY Holds 106.11, EUR/USD Guards 1.0663, GBP/USD Tests 1.2748</title>
+        </item>
+        <item>
             <description>EUR/USD weekly forecast: the pair trades near 1.0679 and stays bearish below the 1.0759 pivot, with 1.0614 next, as the Fed signals more hikes than the ECB.</description>
             <guid isPermaLink="false">837032f2-bddd-3c7b-9226-9510f22336cd</guid>
             <link>https://finance.yahoo.com/markets/currencies/articles/eur-usd-weekly-forecast-ecb-065900333.html?.tsrc=rss</link>
@@ -136,15 +143,8 @@
             <pubDate>Mon, 30 Nov 2026 07:00:00 +0000</pubDate>
             <title>EUR/USD Weekly Forecast: Euro Stays Cooked as Hot PCE, Fed Hike Bets Keep 1.0886 in Sight</title>
         </item>
-        <item>
-            <description>US dollar price forecast: DXY holds the 104.10 pivot near a 20-month high while EUR/USD slips below 1.0943 and GBP/USD eyes the 1.3055 support.</description>
-            <guid isPermaLink="false">30874a7e-7d27-3dd0-896f-fe9ca69760a1</guid>
-            <link>https://finance.yahoo.com/markets/currencies/articles/us-dollar-price-forecast-dxy-065831433.html?.tsrc=rss</link>
-            <pubDate>Mon, 30 Nov 2026 06:58:31 +0000</pubDate>
-            <title>US Dollar Price Forecast: DXY Eyes 104.40 Near 20-Month High as EUR/USD, GBP/USD Slip</title>
-        </item>
         <language>en-US</language>
-        <lastBuildDate>Tue, 22 Dec 2026 09:34:51 +0000</lastBuildDate>
+        <lastBuildDate>Tue, 22 Dec 2026 13:21:19 +0000</lastBuildDate>
         <link>http://finance.yahoo.com/q/h?s=EURUSD=X</link>
         <title>Yahoo! Finance: EURUSD=X News</title>
     </channel>
