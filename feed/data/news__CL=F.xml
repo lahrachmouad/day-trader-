@@ -11,6 +11,13 @@
             <width>144</width>
         </image>
         <item>
+            <description>NEW YORK (AP) — Prices as of 10:00:00 AM Tuesday, December 22.Light Sweet Crude (NYMX)1,000 bbl.</description>
+            <guid isPermaLink="false">83b6b83d-4c31-3d3b-9af2-a7223d9d8107</guid>
+            <link>https://finance.yahoo.com/markets/commodities/articles/bc-crude-oil-futures-150015959.html?.tsrc=rss</link>
+            <pubDate>Tue, 22 Dec 2026 15:00:15 +0000</pubDate>
+            <title>BC-Crude Oil Futures</title>
+        </item>
+        <item>
             <description>Energy stocks were rising in early trading Tuesday, with the State Street Energy Select Sector SPDR</description>
             <guid isPermaLink="false">b66fdee5-cb4a-3141-994b-bb894c1e2875</guid>
             <link>https://finance.yahoo.com/energy/articles/sector-energy-stocks-rise-early-143341445.html?.tsrc=rss</link>
@@ -136,15 +143,8 @@
             <pubDate>Tue, 22 Dec 2026 14:48:18 +0000</pubDate>
             <title>Fund Initiates Position in TKO Group Holdings (TKO), Citing Scarcity of Live Sports Assets</title>
         </item>
-        <item>
-            <description>Oil prices climbed as concerns over attacks in the Strait of Hormuz outweighed pressure from rising Saudi crude exports.</description>
-            <guid isPermaLink="false">55bfdaf6-1b54-3109-b5a7-bc92bbbc0fe1</guid>
-            <link>https://stocktwits.com/news-articles/markets/equity/stock-futures-mixed-after-four-day-rally-nvda-orcl-intc-vktx-in-focus/cNdhfVzRa4m?.tsrc=rss</link>
-            <pubDate>Tue, 22 Dec 2026 10:53:03 +0000</pubDate>
-            <title>Stock Futures Mixed After Four-Day Rally — NVDA, ORCL, INTC, VKTX In Focus</title>
-        </item>
         <language>en-US</language>
-        <lastBuildDate>Tue, 22 Dec 2026 15:09:54 +0000</lastBuildDate>
+        <lastBuildDate>Tue, 22 Dec 2026 15:14:10 +0000</lastBuildDate>
         <link>http://finance.yahoo.com/q/h?s=CL=F</link>
         <title>Yahoo! Finance: CL=F News</title>
     </channel>
