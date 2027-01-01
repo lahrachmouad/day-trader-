@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <rss version="2.0">
     <channel>
-        <copyright>Copyright (c) 2026 Yahoo Inc. All rights reserved.</copyright>
+        <copyright>Copyright (c) 2027 Yahoo Inc. All rights reserved.</copyright>
         <description>Latest Financial News for SI=F</description>
         <image>
             <height>45</height>
@@ -88,11 +88,25 @@
             <title>Hecla, Pan American, or First Majestic: Which Silver Miner Has the Lowest Costs Heading Into 2027?</title>
         </item>
         <item>
+            <description>Peter Schiff warns Bitcoin holders of deeper losses after a 68% crash, but silver, which he says to buy, fell as hard.</description>
+            <guid isPermaLink="false">3ffef828-9d71-3527-82b1-e94522db8819</guid>
+            <link>https://beincrypto.com/peter-schiff-bitcoin-silver-crash/?utm_source=yahoo&amp;utm_medium=syndication&amp;.tsrc=rss</link>
+            <pubDate>Fri, 01 Jan 2027 03:00:00 +0000</pubDate>
+            <title>Peter Schiff Tells Bitcoin Holders to Stop Hoping but His Own Pick Fell Just as Far</title>
+        </item>
+        <item>
             <description>Jersey Blue Vein returns 7.5 m grading 377.3 g/t AgEq. Silver Bow Mining reports its first results from the Jersey Blue, Boston and 908 veins, all outside the current Mineral Resource.BUTTE, Mont., Dec. 30, 2026 (GLOBE NEWSWIRE) -- Silver Bow Mining Corp. (NYSE American: SBMT) (“Silver Bow Mining” or the “Company”) reports assay results from surface diamond drill holes SBM26-06, SBM26-07 and SBM26-09 at its Rainbow Block Project in Butte, Montana. SBM26-09 intersected the Rainbow Vein over a dow</description>
             <guid isPermaLink="false">5c85b5a0-93a7-3322-b6e5-279dfa38f802</guid>
             <link>https://finance.yahoo.com/markets/commodities/articles/silver-bow-mining-intersects-13-112500298.html?.tsrc=rss</link>
             <pubDate>Wed, 30 Dec 2026 11:25:00 +0000</pubDate>
             <title>Silver Bow Mining Intersects 13.3 Meters Grading 337.5 g/t Silver Equivalent from the Rainbow Vein in Butte, Montana</title>
+        </item>
+        <item>
+            <description>This was a knock-on effect of President Trump's new copper tariff.</description>
+            <guid isPermaLink="false">1cff944d-7771-3c0e-bd59-21e65dc3f274</guid>
+            <link>https://www.fool.com/investing/2026/12/31/why-hycroft-mining-stock-eked-out-a-gain-on-thursday/?.tsrc=rss</link>
+            <pubDate>Fri, 01 Jan 2027 01:08:15 +0000</pubDate>
+            <title>Why Hycroft Mining Stock Eked out a Gain on Thursday</title>
         </item>
         <item>
             <description>WHEATON, Ill., December 31, 2026--First Trust Advisors L.P. ("FTA") announces the declaration of the monthly distributions for certain exchange-traded funds advised by FTA.</description>
@@ -122,22 +136,8 @@
             <pubDate>Wed, 30 Dec 2026 07:53:12 +0000</pubDate>
             <title>Hochschild delays Monte do Carmo investment decision to H2 2027</title>
         </item>
-        <item>
-            <description>TORONTO, Ontario — December 30, 2026 — Leads &amp; Copy — Orvana Minerals Corp. has announced the filing of its Annual Information Form (AIF) for the fiscal year ended September 30, 2026. The document includes updated Mineral Resource and Mineral Reserve estimates and Life-of-Mine Plans (LOMP) for...</description>
-            <guid isPermaLink="false">e5827f91-f213-315d-8b4d-4b5f5a429b24</guid>
-            <link>https://canadianmarkets.news/orvana-minerals-corp-tsxorv-files-fy2026-aif-with-updated-mineral-reserves-and-mine-plans-don-mario-ramp-up-outlook-adjusted/?.tsrc=rss</link>
-            <pubDate>Wed, 30 Dec 2026 02:11:25 +0000</pubDate>
-            <title>Orvana Minerals Corp. (TSX:ORV) Files FY2026 AIF with Updated Mineral Reserves and Mine Plans; Don Mario Ramp-Up Outlook Adjusted</title>
-        </item>
-        <item>
-            <description>The latest trading day saw Pan American Silver (PAAS) settling at $32.69, representing a -2.74% change from its previous close.</description>
-            <guid isPermaLink="false">a47b6ae1-effe-3850-adb9-4047802e1099</guid>
-            <link>https://finance.yahoo.com/markets/stocks/articles/pan-american-silver-paas-declines-221504433.html?.tsrc=rss</link>
-            <pubDate>Tue, 29 Dec 2026 22:15:04 +0000</pubDate>
-            <title>Pan American Silver (PAAS) Declines More Than Market: Some Information for Investors</title>
-        </item>
         <language>en-US</language>
-        <lastBuildDate>Thu, 31 Dec 2026 23:33:45 +0000</lastBuildDate>
+        <lastBuildDate>Fri, 01 Jan 2027 04:00:23 +0000</lastBuildDate>
         <link>http://finance.yahoo.com/q/h?s=SI=F</link>
         <title>Yahoo! Finance: SI=F News</title>
     </channel>

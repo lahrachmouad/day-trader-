@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <rss version="2.0">
     <channel>
-        <copyright>Copyright (c) 2026 Yahoo Inc. All rights reserved.</copyright>
+        <copyright>Copyright (c) 2027 Yahoo Inc. All rights reserved.</copyright>
         <description>Latest Financial News for GC=F</description>
         <image>
             <height>45</height>
@@ -10,6 +10,13 @@
             <url>https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png</url>
             <width>144</width>
         </image>
+        <item>
+            <description>A 53-year-old put $80,000 into Franco-Nevada at the end of 2013. Now 66, she collects about $3,456 a year in dividends, and her shares were worth about $503,800 as of the Dec. 24, 2026 close.</description>
+            <guid isPermaLink="false">d6b30aa7-6978-31f1-a54b-7dfb9c5381d4</guid>
+            <link>https://247wallst.com/personal-finance/2026/12/31/a-53-year-old-bought-80000-of-a-gold-stock-in-2013-that-paid-her-1414-a-year-now-66-after-13-raises-in-a-row-she-collects-3456-a-year-and-her-shares-are-worth-about-503800/?.tsrc=rss</link>
+            <pubDate>Thu, 31 Dec 2026 23:39:00 +0000</pubDate>
+            <title>A 53-Year-Old Bought $80,000 of a Gold Stock in 2013 That Paid Her $1,414 a Year. Now 66, After 13 Raises in a Row, She Collects $3,456 a Year, and Her Shares Are Worth About $503,800</title>
+        </item>
         <item>
             <description>Say you have $1 million, and you are about to live on it. In 2027, AI stocks could boom or break. Prices could cool or keep rising. No one knows which. So we tested a plain mix of stocks, Treasuries and a little gold.</description>
             <guid isPermaLink="false">f6f7f243-49c9-3a23-85be-0ccad869f2e6</guid>
@@ -95,13 +102,6 @@
             <title>Gold prices today, Thursday, December 31, 2026: Gold prices continue to move lower on the eve of the new year</title>
         </item>
         <item>
-            <description>A popular safe haven has doubled in five years, but productive assets might still be the better long-term choice.</description>
-            <guid isPermaLink="false">291879c5-26f0-357f-a516-b68bd50cecc4</guid>
-            <link>https://www.fool.com/investing/2026/12/31/warren-buffett-s-68-foot-gold-cube-is-still-the-best-argument-against-gold/?.tsrc=rss</link>
-            <pubDate>Thu, 31 Dec 2026 13:50:02 +0000</pubDate>
-            <title>Warren Buffett's 68-Foot Gold Cube Is Still the Best Argument Against Gold</title>
-        </item>
-        <item>
             <description>Lundin Gold Inc. (TSX: LUG; Nasdaq Stockholm: LUG; OTCQX: LUGDF) ("Lundin Gold" or the "Company") reports the following in accordance with the Swedish Financial Instruments Trading Act. PDF Version</description>
             <guid isPermaLink="false">a1a3994b-e597-3756-935d-d16967872fba</guid>
             <link>https://finance.yahoo.com/markets/stocks/articles/lundin-gold-share-capital-voting-220000378.html?.tsrc=rss</link>
@@ -123,11 +123,18 @@
             <title>Oil Prices Jump 6% After Trump Weighs Restarting Iran Attacks</title>
         </item>
         <item>
-            <description>Investing.com -- Canada’s benchmark stock index closed lower on Thursday, mirroring a slide in U.S. stocks. However, the gauge drove home double-digit percentage gains for a third year in a row for the first time since 2006, outpacing U.S. stocks.</description>
-            <guid isPermaLink="false">1825f0db-ae7f-3846-87f4-b9b68a0e7da4</guid>
-            <link>https://finance.yahoo.com/markets/stocks/articles/canada-futures-flat-eve-caps-132812324.html?.tsrc=rss</link>
-            <pubDate>Thu, 31 Dec 2026 13:28:12 +0000</pubDate>
-            <title>TSX posts third straight year of double-digit percentage gains, beats Wall Street</title>
+            <description>Peter Schiff warns Bitcoin holders of deeper losses after a 68% crash, but silver, which he says to buy, fell as hard.</description>
+            <guid isPermaLink="false">3ffef828-9d71-3527-82b1-e94522db8819</guid>
+            <link>https://beincrypto.com/peter-schiff-bitcoin-silver-crash/?utm_source=yahoo&amp;utm_medium=syndication&amp;.tsrc=rss</link>
+            <pubDate>Fri, 01 Jan 2027 03:00:00 +0000</pubDate>
+            <title>Peter Schiff Tells Bitcoin Holders to Stop Hoping but His Own Pick Fell Just as Far</title>
+        </item>
+        <item>
+            <description>This was a knock-on effect of President Trump's new copper tariff.</description>
+            <guid isPermaLink="false">1cff944d-7771-3c0e-bd59-21e65dc3f274</guid>
+            <link>https://www.fool.com/investing/2026/12/31/why-hycroft-mining-stock-eked-out-a-gain-on-thursday/?.tsrc=rss</link>
+            <pubDate>Fri, 01 Jan 2027 01:08:15 +0000</pubDate>
+            <title>Why Hycroft Mining Stock Eked out a Gain on Thursday</title>
         </item>
         <item>
             <description>Yahoo Finance Executive Editor Brian Sozzi looks back on the floundering restaurant industry after a year full of franchise closures and bankruptcies for various fast food brands. Slatestone Wealth Partner and Chief Market Strategist, Kace Capital Advisors Founder and CEO Kenny Polcari, joins Sozzi for a 1-on-1 to discuss the past year in the markets, a look ahead to 2027, and what investing resolutions you can make for the future.</description>
@@ -137,7 +144,7 @@
             <title>Markets wrap up trading year, restaurant bankruptcies surge in 2026</title>
         </item>
         <language>en-US</language>
-        <lastBuildDate>Thu, 31 Dec 2026 23:33:36 +0000</lastBuildDate>
+        <lastBuildDate>Fri, 01 Jan 2027 04:00:14 +0000</lastBuildDate>
         <link>http://finance.yahoo.com/q/h?s=GC=F</link>
         <title>Yahoo! Finance: GC=F News</title>
     </channel>

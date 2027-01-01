@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <rss version="2.0">
     <channel>
-        <copyright>Copyright (c) 2026 Yahoo Inc. All rights reserved.</copyright>
+        <copyright>Copyright (c) 2027 Yahoo Inc. All rights reserved.</copyright>
         <description>Latest Financial News for CL=F</description>
         <image>
             <height>45</height>
@@ -10,6 +10,13 @@
             <url>https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png</url>
             <width>144</width>
         </image>
+        <item>
+            <description>On Dec. 31, 2026, JetBlue shares tumbled as jet fuel costs climbed, with heavy short interest adding to the volatility.</description>
+            <guid isPermaLink="false">f54b79ae-10e0-3cbe-b624-0d30403f59cf</guid>
+            <link>https://www.fool.com/coverage/stock-market-today/2026/12/31/stock-market-today-dec-31-jetblue-falls-13-as-oil-spike-squeezes-airline-margins/?.tsrc=rss</link>
+            <pubDate>Thu, 31 Dec 2026 23:19:46 +0000</pubDate>
+            <title>Stock Market Today, Dec. 31: JetBlue Falls 13% as Oil Spike Squeezes Airline Margins</title>
+        </item>
         <item>
             <description>Recent conflict around the Strait of Hormuz and broader turmoil affecting Iran and Russia related routes have pushed crude shipping charter rates higher, supporting Nordic American Tankers' current operating environment and dividend payouts. The business is effectively monetizing route disruption risk, as tight vessel supply and redirected crude flows translate into stronger day rates for its tanker fleet and reinforce its dividend-focused model. We will look at how Nordic American Tankers'...</description>
             <guid isPermaLink="false">fe037b3f-ab89-3cc5-8536-4386c7aa0860</guid>
@@ -39,6 +46,13 @@
             <title>Update: US Equity Indexes Fall as Trade Tensions Escalate, Middle East Risks Resurface</title>
         </item>
         <item>
+            <description>The S&amp;P 500 Index ($SPX ) (SPY ) closed down -0.90% on Thursday, the Dow Jones Industrial Average ($DOWI ) (DIA ) closed down -0.88%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) closed down -1.06%. March E-mini S&amp;P futures (ESH27 ) fell -1.00%, and March E-mini Nasdaq futures...</description>
+            <guid isPermaLink="false">718477ad-cbe8-35a0-9f2a-b3102d572e2e</guid>
+            <link>https://www.barchart.com/story/news/9498817/stocks-settle-lower-as-crude-oil-surges-on-iran-war-fears?.tsrc=rss</link>
+            <pubDate>Thu, 31 Dec 2026 21:28:23 +0000</pubDate>
+            <title>Stocks Settle Lower as Crude Oil Surges on Iran War Fears</title>
+        </item>
+        <item>
             <description>US equity indexes ended lower Thursday as China opposed President Donald Trump's decision to enact a</description>
             <guid isPermaLink="false">579191cf-9e16-3e45-90cc-f26aef249d9a</guid>
             <link>https://finance.yahoo.com/markets/stocks/articles/us-equity-markets-end-lower-211152322.html?.tsrc=rss</link>
@@ -60,32 +74,11 @@
             <title>Prospects of Renewed Attacks on Iran Are Rising. Oil Jumped and Stocks Fell to Close the Year.</title>
         </item>
         <item>
-            <description>US chemical companies face another challenging year following a "turbulent" 2026, with earnings like</description>
-            <guid isPermaLink="false">eefc4753-8032-3b44-9e01-eed336076e77</guid>
-            <link>https://finance.yahoo.com/markets/stocks/articles/chemical-companies-face-another-tough-204120607.html?.tsrc=rss</link>
-            <pubDate>Thu, 31 Dec 2026 20:41:20 +0000</pubDate>
-            <title>Chemical Companies Face Another Tough Year Following 'Turbulent' 2026, TPH Says</title>
-        </item>
-        <item>
-            <description>(Updates with latest market prices, updated oil prices, world market index updates, and corporate eq</description>
-            <guid isPermaLink="false">a1906f39-1875-3f85-ba6d-62a9c0cd79b0</guid>
-            <link>https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-fall-amid-202608376.html?.tsrc=rss</link>
-            <pubDate>Thu, 31 Dec 2026 20:26:08 +0000</pubDate>
-            <title>Update: US Equity Indexes Fall Amid Oil Price Surge, China Trade Tensions Over Vehicle Ban</title>
-        </item>
-        <item>
-            <description>Energy stocks were mixed late Thursday afternoon with the NYSE Energy Sector Index up 0.1% and the S</description>
-            <guid isPermaLink="false">c1f5e6b3-9205-3673-b211-0493c555da16</guid>
-            <link>https://finance.yahoo.com/energy/articles/sector-energy-stocks-mixed-afternoon-200037310.html?.tsrc=rss</link>
-            <pubDate>Thu, 31 Dec 2026 20:00:37 +0000</pubDate>
-            <title>Sector Update: Energy Stocks Mixed Late Afternoon</title>
-        </item>
-        <item>
-            <description>NEW YORK (AP) — Futures trading on the New York Mercantile Exchange Thursday:Open High Low Settle Chg.'s open int 1,852,768 up 15,963  HEATING OIL  42,000 gal, cents per gal  Jan 27 304.</description>
-            <guid isPermaLink="false">aeab5124-c385-3dc4-a27c-b0a91f8c2692</guid>
-            <link>https://finance.yahoo.com/markets/commodities/articles/bc-oils-200020738.html?.tsrc=rss</link>
-            <pubDate>Thu, 31 Dec 2026 20:00:20 +0000</pubDate>
-            <title>BC-OILS</title>
+            <description>Despite renewed interest from IOCs, Libya is struggling to sustain existing production, with forced shutdowns costing the country $0.5 billion in 2026</description>
+            <guid isPermaLink="false">0f732509-409e-3a0c-9d62-97f5c9c390dc</guid>
+            <link>https://finance.yahoo.com/energy/articles/libya-oil-revival-faces-crisis-000000404.html?.tsrc=rss</link>
+            <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+            <title>Libya’s Oil Revival Faces a Crisis of Confidence</title>
         </item>
         <item>
             <description>A sharp rise in oil prices and renewed geopolitical uncertainty rattled markets, complicating the outlook for stocks heading into the new year.</description>
@@ -102,6 +95,13 @@
             <title>Stocks Slide as Oil Surges on Fresh War Worries</title>
         </item>
         <item>
+            <description>The price of its No. 1 input jumped that day.</description>
+            <guid isPermaLink="false">d33be53b-84d1-3345-ad65-9b0289f8cb4c</guid>
+            <link>https://www.fool.com/investing/2026/12/31/why-jetblue-stock-dived-by-almost-14-today/?.tsrc=rss</link>
+            <pubDate>Fri, 01 Jan 2027 01:30:35 +0000</pubDate>
+            <title>Why JetBlue Stock Dived by Almost 14% Today</title>
+        </item>
+        <item>
             <description>Bitcoin's latest pullback caps a difficult year for cryptocurrencies, with monetary policy, institutional demand, and emerging security risks shaping the outlook for 2027.</description>
             <guid isPermaLink="false">32cf51ec-c301-349e-a8a1-7e5df9996d8d</guid>
             <link>https://www.fool.com/coverage/stock-market-today/2026/12/31/crypto-market-today-dec-31-bitcoin-s-rally-fizzles-as-prices-slip-below-usd50-000-can-crypto-rebound-in-2027/?.tsrc=rss</link>
@@ -115,8 +115,15 @@
             <pubDate>Thu, 31 Dec 2026 21:56:43 +0000</pubDate>
             <title>Update: Equities Fall on Last Day of 2026 as Oil Jumps</title>
         </item>
+        <item>
+            <description>TOKYO (AP) — Market trading was closed Friday across Asia, including in Japan, China and South Korea, for the New Year’s Day holiday.Wall Street finished 2026 with a broad sell-off.</description>
+            <guid isPermaLink="false">4679a6b0-dac5-3809-ba94-58ce5a3b11dd</guid>
+            <link>https://finance.yahoo.com/markets/world-indices/articles/markets-closed-asia-set-reopen-030235213.html?.tsrc=rss</link>
+            <pubDate>Fri, 01 Jan 2027 03:02:35 +0000</pubDate>
+            <title>Markets are closed in Asia, set to reopen next week for the new year</title>
+        </item>
         <language>en-US</language>
-        <lastBuildDate>Thu, 31 Dec 2026 23:33:48 +0000</lastBuildDate>
+        <lastBuildDate>Fri, 01 Jan 2027 04:00:28 +0000</lastBuildDate>
         <link>http://finance.yahoo.com/q/h?s=CL=F</link>
         <title>Yahoo! Finance: CL=F News</title>
     </channel>

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <rss version="2.0">
     <channel>
-        <copyright>Copyright (c) 2026 Yahoo Inc. All rights reserved.</copyright>
+        <copyright>Copyright (c) 2027 Yahoo Inc. All rights reserved.</copyright>
         <description>Latest Financial News for BTC-USD</description>
         <image>
             <height>45</height>
@@ -10,6 +10,34 @@
             <url>https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png</url>
             <width>144</width>
         </image>
+        <item>
+            <description>Is a 61% discount enough to make Bitcoin a bargain? Not until one missing detail shows up.</description>
+            <guid isPermaLink="false">72d79850-476e-3c33-8b49-8ac5acb402fd</guid>
+            <link>https://www.fool.com/investing/2026/12/31/is-bitcoin-too-cheap-to-ignore-at-usd49300/?.tsrc=rss</link>
+            <pubDate>Fri, 01 Jan 2027 03:53:02 +0000</pubDate>
+            <title>Is Bitcoin Too Cheap to Ignore at $49,300?</title>
+        </item>
+        <item>
+            <description>Peter Schiff warns Bitcoin holders of deeper losses after a 68% crash, but silver, which he says to buy, fell as hard.</description>
+            <guid isPermaLink="false">3ffef828-9d71-3527-82b1-e94522db8819</guid>
+            <link>https://beincrypto.com/peter-schiff-bitcoin-silver-crash/?utm_source=yahoo&amp;utm_medium=syndication&amp;.tsrc=rss</link>
+            <pubDate>Fri, 01 Jan 2027 03:00:00 +0000</pubDate>
+            <title>Peter Schiff Tells Bitcoin Holders to Stop Hoping but His Own Pick Fell Just as Far</title>
+        </item>
+        <item>
+            <description>Riot Platforms spent the past year caught between two very different stories. On one side, analysts in late 2025 were flagging a bold AI data center pivot and rich price targets. On the other, skeptics warned about Texas concentration, Bitcoin exposure, and heavy spending before leases were signed. Investors who held Riot Platforms over the past year are up 34.2%, including dividends. If you were weighing those opposing views at the start, which signals would have deserved the most trust? The...</description>
+            <guid isPermaLink="false">8ee81f1b-b09e-3c45-85f1-fd7b6a0cc92f</guid>
+            <link>https://finance.yahoo.com/markets/stocks/articles/riot-platforms-riot-doubters-overlooked-020807711.html?.tsrc=rss</link>
+            <pubDate>Fri, 01 Jan 2027 02:08:07 +0000</pubDate>
+            <title>What Riot Platforms (RIOT) Doubters Overlooked</title>
+        </item>
+        <item>
+            <description>MicroStrategy starts daily dividends on STRF, STRK, and STRD in 2027. New MSTR share sales are funding STRC buybacks.</description>
+            <guid isPermaLink="false">af3df258-ca84-3727-bb6d-79e1a806aa24</guid>
+            <link>https://beincrypto.com/microstrategy-daily-dividends-2027-mstr-stock/?utm_source=yahoo&amp;utm_medium=syndication&amp;.tsrc=rss</link>
+            <pubDate>Fri, 01 Jan 2027 01:25:52 +0000</pubDate>
+            <title>MicroStrategy's New Financial Experiment Puts MSTR Stock on the Line</title>
+        </item>
         <item>
             <description>Bitcoin's latest pullback caps a difficult year for cryptocurrencies, with monetary policy, institutional demand, and emerging security risks shaping the outlook for 2027.</description>
             <guid isPermaLink="false">32cf51ec-c301-349e-a8a1-7e5df9996d8d</guid>
@@ -115,36 +143,8 @@
             <pubDate>Thu, 31 Dec 2026 16:38:15 +0000</pubDate>
             <title>Can Bitcoin Hold Above $50,000 Going Into 2027?</title>
         </item>
-        <item>
-            <description>Key TakeawaysA federal judge paused the CFTC’s approval of single-stock perpetual futures at Coinbase, Kalshi and Bitnomial, and Coinbase shares fell 2% on Dec. 29.</description>
-            <guid isPermaLink="false">78f0aea1-ad19-3dd9-9ec6-9d89dfe8270a</guid>
-            <link>https://www.tikr.com/blog/a-judge-halts-stock-perpetuals-finding-trumps-cftc-likely-overstepped-thats-a-setback-for-coinbase?ref=yahoofinance&amp;tlnk=yf-261231-682qcxrf&amp;.tsrc=rss</link>
-            <pubDate>Thu, 31 Dec 2026 16:36:42 +0000</pubDate>
-            <title>A Judge Halts Stock Perpetuals, Finding Trump’s CFTC Likely Overstepped. That’s a Setback for Coinbase</title>
-        </item>
-        <item>
-            <description>Applied Digital stock fell 6.4% on Wednesday, December 30, a day the S&amp;P 500 slipped 0.8%. The earnings calendar and S&amp;P index releases showed nothing for the company from December 27 to December 30, and it filed nothing with the SEC on December 30. Yet all five companies on Trefis's peer list for Applied Digital fell the same day. The drop came with its group, and the next real word on the business is its quarterly report, expected in January 2027.</description>
-            <guid isPermaLink="false">c3b21440-d27c-3800-b845-20d0a23ee6f5</guid>
-            <link>https://www.trefis.com/stock/apld/articles/640806/why-applied-digital-s-real-test-is-in-january/2026-12-31?.tsrc=rss</link>
-            <pubDate>Thu, 31 Dec 2026 16:35:35 +0000</pubDate>
-            <title>Why Applied Digital's Real Test Is In January</title>
-        </item>
-        <item>
-            <description>It's easy to picture Strategy as a lopsided bet on bitcoin, a stock that drops harder when bitcoin falls than it climbs when bitcoin rises. The daily record since January 2024 doesn't show that. On the days bitcoin rose, Strategy rose about 1.6 times as much on average, and on the days bitcoin fell, it fell about 1.5 times as much. The swing is close to even in both directions, and that even swing is the real risk in owning it, because its slumps have run much deeper than bitcoin's.</description>
-            <guid isPermaLink="false">334a247a-0d3a-3212-9edc-cb96ba538574</guid>
-            <link>https://www.trefis.com/stock/mstr/articles/640866/strategy-s-real-risk-even-1-5x-bitcoin-swings-since-2024/2026-12-31?.tsrc=rss</link>
-            <pubDate>Thu, 31 Dec 2026 16:30:04 +0000</pubDate>
-            <title>Strategy's Real Risk: Even 1.5x Bitcoin Swings Since 2024</title>
-        </item>
-        <item>
-            <description>Bitcoin got some year-end relief on Thursday after investors received a fresh signal that decentralized cryptocurrency is making progress in addressing mounting long-term securities risks.</description>
-            <guid isPermaLink="false">a20df9c7-db87-4532-8ecd-2d637502c88a</guid>
-            <link>https://finance.yahoo.com/markets/crypto/article/bitcoin-gets-some-year-end-relief-after-a-historically-brutal-2026-162432554.html?.tsrc=rss</link>
-            <pubDate>Thu, 31 Dec 2026 16:24:32 +0000</pubDate>
-            <title>Bitcoin gets some year-end relief after a historically brutal 2026</title>
-        </item>
         <language>en-US</language>
-        <lastBuildDate>Thu, 31 Dec 2026 23:33:49 +0000</lastBuildDate>
+        <lastBuildDate>Fri, 01 Jan 2027 04:00:29 +0000</lastBuildDate>
         <link>http://finance.yahoo.com/q/h?s=BTC-USD</link>
         <title>Yahoo! Finance: BTC-USD News</title>
     </channel>
